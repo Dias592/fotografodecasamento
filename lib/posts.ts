@@ -576,86 +576,81 @@ export const posts: Post[] = [
   {
     slug: 'quanto-custa-fotografo-casamento-2-horas',
     bairro: 'São Paulo',
-    title: 'Fotógrafo de Casamento por 2 Horas: Quanto Custa?',
+    title: 'Fotógrafo de Casamento: Cobertura Mínima de 5 Horas',
     description:
-      'Quanto custa contratar um fotógrafo de casamento por apenas 2 horas em São Paulo? Veja faixas de preço, o que dá para registrar nesse tempo e quando essa opção faz sentido.',
+      'Por que 5 horas é o mínimo indicado para cobertura fotográfica de casamento em São Paulo? Saiba o que é possível registrar nesse tempo e como solicitar orçamento.',
     excerpt:
-      'Cobertura de poucas horas é uma alternativa real para casamentos civis, cerimônias intimistas e orçamentos enxutos. Entenda quanto custa, o que esperar e como aproveitar bem o tempo contratado.',
+      'Coberturas abaixo de 5 horas raramente capturam os momentos essenciais de um casamento. Entenda por que 5 horas é o mínimo indicado, o que dá para registrar nesse tempo e como solicitar orçamento.',
     date: '2026-05-22',
     image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-04.webp',
     faq: [
       {
-        question: 'Quanto custa um fotógrafo de casamento por 2 horas em São Paulo?',
+        question: 'Qual o mínimo de horas indicado para cobertura de casamento?',
         answer:
-          'Em São Paulo, a cobertura fotográfica de curta duração (1 a 3 horas) costuma custar entre R$ 800 e R$ 2.500, variando conforme a experiência do profissional, o horário do evento e a quantidade de fotos editadas entregues. Esse formato é comum em casamentos civis, cerimônias religiosas simples e celebrações intimistas.',
+          '5 horas é o mínimo indicado para registrar os momentos essenciais de um casamento. Abaixo disso, há risco de perder a preparação, o ensaio do casal ou os cumprimentos. Valores sob consulta — solicite orçamento pelo WhatsApp.',
       },
       {
-        question: 'Vale a pena contratar fotógrafo por apenas 2 horas?',
+        question: 'O que é possível registrar em 5 horas de cobertura?',
         answer:
-          'Sim, principalmente para cerimônias civis rápidas, casamentos no cartório, vow renewals ou eventos com cronograma enxuto. Em 2 horas, um fotógrafo experiente consegue registrar a chegada dos noivos, a cerimônia completa, os cumprimentos e um breve ensaio do casal — o suficiente para eternizar os momentos centrais do dia.',
+          'Em 5 horas bem planejadas: preparativos finais da noiva, chegada dos convidados, cerimônia completa, cumprimentos e fotos em família, e ensaio do casal. É o tempo mínimo para contar a história do dia com qualidade. Coberturas mais longas permitem registrar a festa e os momentos espontâneos da recepção.',
       },
       {
-        question: 'O que dá para fotografar em apenas 2 horas de cobertura?',
+        question: 'Qual a diferença entre cobertura mínima e pacote completo?',
         answer:
-          'Em um cronograma bem planejado de 2 horas, é possível registrar: preparativos finais ou chegada dos noivos, a cerimônia do início ao fim, os cumprimentos de familiares e amigos logo após, e de 10 a 20 minutos de retratos do casal em um local próximo. O segredo é alinhar previamente o roteiro com o fotógrafo para não perder nenhum momento essencial.',
+          'A cobertura mínima de 5 horas foca na cerimônia e nos momentos centrais. O pacote completo inclui making of, festa e recepção — cobrindo toda a história do dia. Ambos têm valores sob consulta conforme o perfil do evento. Entre em contato para solicitar orçamento personalizado.',
       },
       {
-        question: 'Qual a diferença entre cobertura por horas e pacote fechado?',
+        question: 'Quantas fotos editadas recebo na cobertura mínima de 5 horas?',
         answer:
-          'A cobertura por horas é cobrada com base no tempo contratado, ideal para eventos curtos e objetivos. Já o pacote fechado cobre o dia inteiro — preparação, cerimônia e festa — com mais horas de trabalho, edição de mais fotos e, geralmente, serviços adicionais como álbum e segundo fotógrafo. Pacotes fechados custam mais, mas oferecem cobertura completa da história do dia.',
+          'A quantidade de fotos entregues varia conforme o fotógrafo e o pacote contratado. Sempre confirme em contrato antes de fechar. Para saber o que está incluso nos pacotes de Ivan Dias, solicite orçamento pelo WhatsApp.',
       },
       {
-        question: 'Quantas fotos editadas recebo em uma cobertura de 2 horas?',
+        question: 'Como contratar a cobertura mínima de casamento com Ivan Dias?',
         answer:
-          'A entrega costuma variar entre 60 e 150 fotos editadas, dependendo do fotógrafo e do que foi combinado em contrato. Vale sempre confirmar esse número antes de fechar negócio, já que pacotes mais curtos tendem a ter entregas proporcionalmente menores.',
-      },
-      {
-        question: 'Como aproveitar ao máximo uma cobertura fotográfica curta?',
-        answer:
-          'Defina com antecedência o roteiro do dia junto ao fotógrafo, priorizando os momentos que não podem faltar — como a entrada dos noivos e a troca de alianças. Escolha um horário com boa luz natural, avise os convidados sobre o tempo de cobertura e reserve ao menos 15 minutos só para o casal logo após a cerimônia.',
+          'Entre em contato pelo WhatsApp ou formulário de contato. Informe a data, o local e o perfil do evento para receber uma proposta personalizada. Agenda limitada — recomendamos contato com antecedência para garantir disponibilidade.',
       },
     ],
   },
   {
     slug: 'quanto-custa-book-20-fotos-casamento',
     bairro: 'São Paulo',
-    title: 'Book de 20 Fotos de Casamento: Quanto Custa?',
+    title: 'Book de 50 Fotos de Casamento: O Mínimo Indicado',
     description:
-      'Entenda quanto custa um book de 20 fotos de casamento em São Paulo, quando esse formato compacto faz sentido e o que considerar antes de escolher um pacote menor.',
+      'Entenda por que 50 fotos é o mínimo indicado para um book de casamento em São Paulo e como solicitar orçamento personalizado.',
     excerpt:
-      'Pacotes menores, com quantidade de fotos definida, são uma alternativa para casamentos simples ou orçamentos enxutos. Veja faixas de preço, vantagens e limitações desse formato.',
+      'Pacotes com quantidade de fotos definida são uma alternativa para cerimônias intimistas. Entenda por que 50 fotos é o mínimo indicado e solicite orçamento.',
     date: '2026-05-26',
     image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-07.webp',
     faq: [
       {
-        question: 'Quanto custa um book de 20 fotos de casamento em São Paulo?',
+        question: 'Qual a quantidade mínima indicada de fotos em um pacote de casamento?',
         answer:
-          'Pacotes compactos com cerca de 20 fotos editadas costumam custar entre R$ 600 e R$ 1.800 em São Paulo, dependendo da experiência do fotógrafo, do tempo de cobertura envolvido e se inclui apenas a sessão ou também parte da cerimônia. É uma opção comum para casamentos civis, ensaios rápidos e cerimônias muito intimistas.',
+          '50 fotos é o mínimo indicado para registrar os momentos essenciais de uma cerimônia com qualidade. Abaixo disso, há risco de perder momentos importantes. Valores sob consulta — solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'O que é, na prática, um book fotográfico de casamento?',
         answer:
-          'É um pacote compacto com uma quantidade definida de fotos editadas — geralmente entre 20 e 50 — em vez de uma cobertura completa do evento. Costuma envolver poucas horas de trabalho e foca nos momentos mais importantes: a cerimônia, os cumprimentos e um breve ensaio do casal.',
+          'É um pacote com uma quantidade definida de fotos editadas — 50 ou mais — focado nos momentos centrais do evento: cerimônia, cumprimentos e um breve ensaio do casal. Diferente da cobertura completa, que acompanha o dia inteiro.',
       },
       {
-        question: 'Quando um pacote de 20 fotos é suficiente?',
+        question: 'Quando um book de 50 fotos é suficiente?',
         answer:
-          'Faz sentido para casamentos no cartório, cerimônias civis sem festa, elopements (casamentos a dois) ou casais que já contrataram outro profissional para a festa e querem apenas um registro pontual e objetivo da cerimônia.',
+          'Para cerimônias intimistas e elopements, 50 fotos podem cobrir os momentos principais com qualidade. Para festas e recepções completas, coberturas mais amplas são indicadas. Consulte Ivan Dias para uma indicação personalizada conforme o seu evento.',
       },
       {
-        question: 'O que normalmente NÃO está incluso em pacotes de 20 fotos?',
+        question: 'O que normalmente NÃO está incluso em pacotes de book?',
         answer:
-          'Geralmente não incluem cobertura da festa, segundo fotógrafo, pré-wedding, álbum impresso ou edição aprofundada de grandes volumes de imagem. A entrega costuma ser apenas digital, em galeria online ou pasta compartilhada.',
+          'Geralmente não incluem cobertura da festa, segundo fotógrafo, pré-wedding ou álbum impresso. A entrega costuma ser digital. Para saber exatamente o que está incluso nos pacotes de Ivan Dias, solicite orçamento.',
       },
       {
-        question: 'Como escolher quais momentos priorizar em um book pequeno?',
+        question: 'Como escolher quais momentos priorizar no book?',
         answer:
-          'Liste com antecedência o que é insubstituível: a troca de alianças, o beijo, a assinatura (se for civil), os cumprimentos dos pais e um retrato a sós do casal. Compartilhar essa lista com o fotógrafo garante que o tempo limitado seja usado nos momentos que realmente importam para vocês.',
+          'Liste com antecedência o que é insubstituível: troca de alianças, cumprimentos dos pais e retrato do casal. Compartilhe essa lista com Ivan Dias para que o tempo seja usado nos momentos que mais importam para vocês.',
       },
       {
-        question: 'É possível ampliar o pacote depois, se eu gostar do resultado?',
+        question: 'Como contratar um book de casamento com Ivan Dias?',
         answer:
-          'Em muitos casos sim — vale perguntar ao fotógrafo se é possível adicionar fotos extras, editar imagens adicionais do material bruto ou contratar uma sessão complementar (como um ensaio pós-casamento) posteriormente, mediante um novo orçamento.',
+          'Entre em contato pelo WhatsApp ou formulário de contato com a data, o local e o perfil do evento. Ivan Dias prepara uma proposta sob consulta, sem valores fixos divulgados no site.',
       },
     ],
   },
