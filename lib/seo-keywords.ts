@@ -248,4 +248,14 @@ export const pageKeywords: Record<string, string[]> = {
   'fotografo-casamento-alto-tiete-grande-sao-paulo': [...globalKeywords, 'casamento Alto Tietê SP', 'fotógrafo Itaquaquecetuba Poá', 'casamento Grande São Paulo Leste'],
   'fotografo-casamento-regiao-mairipora-caieiras': [...globalKeywords, 'casamento região Mairiporã Caieiras', 'fotógrafo Franco da Rocha', 'casamento norte Grande SP'],
   'fotografo-casamento-serra-mantiqueira': [...globalKeywords, 'casamento Serra da Mantiqueira', 'fotógrafo casamento serra SP', 'Welucci Canto Verde serra'],
+
+  // ── KEYWORD GAPS ──────────────────────────────────────────────
+  'fotografias-de-casal-sao-paulo': [...globalKeywords, 'fotografias de casal São Paulo', 'ensaio casal SP', 'fotos casal externo São Paulo'],
+  'fotos-de-casamento-sp': [...globalKeywords, 'fotos de casamento SP', 'fotografia casamento São Paulo', 'fotos casamento portfólio'],
+  'fotografia-cerimonia-casamento-sp': [...globalKeywords, 'fotografia cerimônia casamento SP', 'foto cerimônia casamento São Paulo', 'registro cerimônia casamento'],
+  'casamento-ao-ar-livre-sp': [...globalKeywords, 'casamento ao ar livre SP', 'casamento externo São Paulo', 'fotógrafo casamento chácara SP'],
+  'fotos-de-noiva-sp': [...globalKeywords, 'fotos de noiva São Paulo', 'fotografia noiva SP', 'making of noiva SP'],
+  'fotos-de-noivado-sp': [...globalKeywords, 'fotos de noivado SP', 'ensaio noivado São Paulo', 'fotografia noivado SP'],
+  'ensaio-fotografico-casal-sp': [...globalKeywords, 'ensaio fotográfico casal SP', 'ensaios fotográficos São Paulo', 'sessão foto casal SP'],
+  'fotografia-perto-de-mim-sp': [...globalKeywords, 'fotografia perto de mim SP', 'fotógrafo casamento perto de mim São Paulo', 'photography near me São Paulo'],
 }

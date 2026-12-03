@@ -9135,6 +9135,305 @@ export const posts: Post[] = [
       { question: 'Quanto custa fotógrafo para casamento no interior de SP?', answer: 'Os valores são sob consulta.' },
     ],
   },
+
+  {
+    slug: 'fotografias-de-casal-sao-paulo',
+    bairro: 'Fotografias de Casal',
+    title: 'Fotografias de Casal em São Paulo: Ensaio e Pré-Wedding',
+    description: 'Fotografias de casal em São Paulo com Ivan Dias — ensaios externos, pré-wedding e retratos de casal em locações naturais e urbanas. Solicite orçamento.',
+    excerpt: 'Fotografias de casal que contam uma história real: cada sessão com Ivan Dias começa pelo entendimento de quem são os dois — antes de qualquer pose. O resultado são retratos autênticos, seja em um parque da cidade, na Serra ou em uma rua da capital paulista.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-1.webp',
+    sections: [
+      {
+        h2: 'O que são fotografias de casal e por que fazê-las',
+        content: '<p>Fotografias de casal — também chamadas de ensaio externo ou pré-wedding — são sessões fotográficas realizadas antes ou depois do casamento, em locação escolhida pelo casal. O objetivo vai além de criar imagens bonitas: é o momento em que o casal aprende a se movimentar na frente da câmera de Ivan Dias antes do grande dia.</p><p>Casais que fazem o ensaio chegam ao casamento mais relaxados, sabem como se posicionar e confiam no fotógrafo. Isso se traduz em fotos mais naturais e espontâneas na cerimônia e na festa — que são os registros definitivos do dia.</p>',
+      },
+      {
+        h2: 'Locações em São Paulo para fotos de casal',
+        content: '<p>São Paulo oferece uma variedade de cenários para ensaios de casal — de parques arborizados a ruelas históricas, de telhados com skyline à Mata Atlântica. Ivan Dias conhece os melhores horários e ângulos de cada locação para aproveitar a luz natural ao máximo.</p>',
+        h3s: [
+          { title: 'Parques e áreas verdes', content: '<p>Ibirapuera, Villa-Lobos, Trianon, Parque Estadual da Cantareira — locações com árvores e luz filtrada que criam fundos orgânicos e atemporais para fotos de casal.</p>' },
+          { title: 'Arquitetura e ruas paulistanas', content: '<p>Bexiga, Vila Madalena, Liberdade, ruelas históricas do centro — a cidade tem cantos com personalidade que combinam com casais que gostam de fotografia urbana e autoral.</p>' },
+          { title: 'Locações externas à cidade', content: '<p>Serra da Mantiqueira, litoral paulista, campos de lavanda em Cunha — para ensaios com cenários mais amplos e natureza mais densa, Ivan atende em toda a região de SP e destinos no estado. <a href="/blog/fotografo-casamento-serra-mantiqueira/">Veja o guia da Serra da Mantiqueira.</a></p>' },
+        ],
+      },
+      {
+        h2: 'Como funciona a sessão de fotografias de casal com Ivan Dias',
+        content: '<p>A sessão começa com uma conversa sobre o estilo de cada casal, as locações que fazem sentido para a história de vocês e o horário ideal de luz para o dia escolhido. No dia da sessão, o objetivo é criar um ambiente descontraído — sem poses rígidas, sem contagem regressiva. Ivan conduz a sessão com sugestões de movimento e interação que resultam em fotos autênticas.</p><p>O tempo de sessão varia conforme o pacote escolhido. As imagens entregues passam por seleção e edição individual, garantindo que cada foto tenha a mesma qualidade do restante do portfólio. <a href="/contato/">Solicite orçamento para ensaio de casal em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'Qual a diferença entre ensaio de casal e pré-wedding?', answer: 'São a mesma coisa na prática — uma sessão fotográfica de casal em locação externa, realizada geralmente antes do casamento. O nome "pré-wedding" é mais usado no mercado de casamentos, enquanto "ensaio de casal" pode ser feito a qualquer momento, independente de haver um casamento planejado.' },
+      { question: 'Onde fazer ensaio de casal em São Paulo?', answer: 'Ivan Dias trabalha em parques (Ibirapuera, Villa-Lobos, Cantareira), ruas com personalidade (Bexiga, Vila Madalena, centro histórico) e locações externas como Serra da Mantiqueira e litoral paulista. A locação é escolhida em conjunto com o casal.' },
+      { question: 'O ensaio de casal é incluído no pacote de casamento?', answer: 'Depende do pacote contratado. Alguns pacotes incluem o ensaio de casal, outros oferecem como complemento. Consulte a disponibilidade e as condições no momento do orçamento.' },
+      { question: 'Quanto custa um ensaio fotográfico de casal em SP?', answer: 'Os valores são sob consulta. Entre em contato pelo WhatsApp para obter um orçamento personalizado com data, locação e duração.' },
+      { question: 'É preciso fazer maquiagem para o ensaio?', answer: 'Não é obrigatório, mas muitos casais optam por um visual cuidado para o ensaio. Ivan Dias trabalha com a naturalidade de cada casal — o importante é que vocês se sintam confortáveis.' },
+    ],
+  },
+
+  {
+    slug: 'fotos-de-casamento-sp',
+    bairro: 'Fotos de Casamento',
+    title: 'Fotos de Casamento em SP: Portfólio e Estilo Documental',
+    description: 'Fotos de casamento em São Paulo com estilo documental e olhar artístico. Veja o portfólio completo de Ivan Dias e entenda como cada detalhe do seu casamento será registrado.',
+    excerpt: 'Fotos de casamento que preservam o real — não o encenado. Ivan Dias registra a cerimônia, a festa, os detalhes e os bastidores com olhar documental e sensibilidade artística. Mais de 700 casamentos em SP e região.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp',
+    sections: [
+      {
+        h2: 'O que define boas fotos de casamento',
+        content: '<p>Fotos de casamento de qualidade vão além de técnica e equipamento — elas dependem de presença, timing e relacionamento. O fotógrafo precisa estar no lugar certo no momento certo sem chamar atenção para si mesmo. Ivan Dias trabalha com abordagem documental: observar, antecipar e registrar sem interromper o fluxo do dia.</p><p>O resultado são imagens que transportam o casal de volta àquele momento — não uma reprodução de poses que viram no Pinterest, mas o riso genuíno da mãe durante a valsa, o olhar do noivo quando vê a noiva pela primeira vez, a criança dormindo no colo do avô durante a festa.</p>',
+      },
+      {
+        h2: 'O que Ivan Dias registra no seu casamento',
+        h3s: [
+          { title: 'Making of', content: '<p>A preparação da noiva (e do noivo, quando contratado) é registrada com atenção aos detalhes — vestido, véu, sapatos, buquê, joias — além dos momentos de emoção com família e amigos antes da cerimônia começar.</p>' },
+          { title: 'Cerimônia', content: '<p>Entrada, votos, troca de alianças, primeiro beijo como casados — cada momento da cerimônia é coberto com múltiplos ângulos, garantindo que nenhum registro importante se perca. <a href="/blog/fotografia-cerimonia-casamento-sp/">Saiba mais sobre fotografia de cerimônia.</a></p>' },
+          { title: 'Fotos externas do casal', content: '<p>No intervalo entre cerimônia e festa, Ivan conduz uma sessão rápida com o casal em locação externa ou no próprio espaço — 15 a 30 minutos para criar as imagens icônicas do álbum. <a href="/blog/pre-wedding/">Veja o guia de pré-wedding.</a></p>' },
+          { title: 'Festa e recepção', content: '<p>Entrada dos noivos, primeiro dance, valsa, brinde, corte do bolo, bouquet toss e os momentos espontâneos na pista de dança. Ivan registra a festa com flash de forma a preservar a atmosfera do espaço.</p>' },
+          { title: 'Detalhes', content: '<p>Mesa posta, decoração, convites, lembranças, bolo — os detalhes contam a história do projeto visual do casamento. Ivan reserva tempo específico para esses registros antes dos convidados chegarem.</p>' },
+        ],
+      },
+      {
+        h2: 'Formato de entrega das fotos de casamento',
+        content: '<p>As fotos de casamento são entregues em galeria online protegida por senha, com download em alta resolução. A edição é individual — sem filtros genéricos ou edição em massa. O prazo e o volume de imagens são definidos no contrato. <a href="/contato/">Solicite orçamento para fotos do seu casamento em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'Quantas fotos são entregues em um casamento?', answer: 'O volume varia conforme a duração da cobertura e o formato do evento. Ivan Dias seleciona e edita individualmente cada foto entregue — a prioridade é qualidade, não quantidade. O número exato é definido no contrato.' },
+      { question: 'Como são entregues as fotos de casamento?', answer: 'Em galeria online com download em alta resolução, protegida por senha. O casal recebe o link por e-mail dentro do prazo contratado.' },
+      { question: 'Posso ver um casamento completo no portfólio antes de contratar?', answer: 'Sim — Ivan Dias disponibiliza galerias completas de casamentos anteriores para casais que estão avaliando a contratação. Entre em contato para solicitar.' },
+      { question: 'As fotos têm marca d\'água?', answer: 'Não. As fotos entregues ao casal não têm marca d\'água e podem ser usadas livremente para uso pessoal.' },
+      { question: 'Ivan Dias usa filme ou digital?', answer: 'Ivan Dias trabalha com câmeras digitais full-frame profissionais, que oferecem desempenho superior em condições de baixa luminosidade — frequentes em casamentos com iluminação ambiente de salões e igrejas.' },
+      { question: 'Quanto custa contratar fotógrafo para casamento em SP?', answer: 'Os valores são sob consulta. Cada casamento é único — data, duração e formato determinam o orçamento. Solicite no WhatsApp ou pelo formulário de contato.' },
+    ],
+  },
+
+  {
+    slug: 'fotografia-cerimonia-casamento-sp',
+    bairro: 'Fotografia de Cerimônia',
+    title: 'Fotografia de Cerimônia de Casamento em São Paulo',
+    description: 'Fotografia de cerimônia de casamento em SP: como Ivan Dias registra entrada, votos, troca de alianças e primeiro beijo com abordagem documental. Mais de 700 cerimônias fotografadas.',
+    excerpt: 'A cerimônia é o coração do casamento — e os 20 a 60 minutos que ela dura são irrepetíveis. Ivan Dias registra cada momento com abordagem discreta e documental, sem interromper a emoção do rito para posar os noivos.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-1.webp',
+    sections: [
+      {
+        h2: 'Como Ivan Dias fotografa a cerimônia de casamento',
+        content: '<p>A fotografia de cerimônia exige uma abordagem completamente diferente da fotografia de estúdio ou de ensaios externos. Não há poses, não há retomadas: cada momento acontece uma vez. A cerimônia exige que o fotógrafo antecipe emoções, leia o ambiente em tempo real e esteja posicionado antes que o momento aconteça.</p><p>Ivan Dias trabalha com abordagem documental na cerimônia: câmeras silenciosas, sem flash direto nos momentos mais íntimos, com movimentação discreta que preserva o ambiente sagrado do rito. O resultado são fotos que parecem ter sido tiradas por um observador invisível — porque é exatamente assim que Ivan trabalha.</p>',
+      },
+      {
+        h2: 'Momentos-chave que Ivan registra na cerimônia',
+        h3s: [
+          { title: 'Entrada dos noivos', content: '<p>A entrada da noiva é o momento mais antecipado da cerimônia. Ivan se posiciona para capturar tanto a noiva na entrada quanto a reação do noivo ao altar — dois ângulos simultâneos que contam a história completa daquele instante.</p>' },
+          { title: 'Votos e declarações', content: '<p>Palavras que não se repetem. Ivan registra os votos com enquadramentos que incluem tanto quem fala quanto quem ouve — a reação de um para o outro é frequentemente a foto mais emocionante do álbum.</p>' },
+          { title: 'Troca de alianças', content: '<p>As mãos juntas com as alianças são o símbolo visual do casamento. Ivan registra esse momento com atenção ao detalhe — close das mãos, expressões e o olhar do celebrante como contexto.</p>' },
+          { title: 'Primeiro beijo', content: '<p>O beijo como casados é o clímax visual da cerimônia. Ivan antecipa o timing, posiciona a câmera e garante o registro com múltiplos ângulos e diferentes distâncias focais.</p>' },
+          { title: 'Reações dos convidados', content: '<p>Os risos, as lágrimas e os olhares dos familiares durante a cerimônia são parte inseparável da história do dia. Ivan alterna entre noivos e convidados para criar uma narrativa visual completa.</p>' },
+        ],
+      },
+      {
+        h2: 'Cerimônias religiosas e celebradas: diferenças fotográficas',
+        content: '<p>Cerimônias em igrejas impõem restrições fotográficas que variam de paróquia para paróquia — algumas proíbem flash, outras restringem a movimentação do fotógrafo. Ivan Dias conhece as regras dos principais templos de SP e adapta a cobertura para garantir o máximo de registros dentro dos limites estabelecidos. Cerimônias celebradas em espaços de eventos ou ao ar livre oferecem mais liberdade de movimentação e são fotograficamente mais flexíveis. <a href="/contato/">Solicite orçamento para fotografia de cerimônia em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'O fotógrafo pode usar flash na cerimônia religiosa?', answer: 'Depende da paróquia ou templo. Muitas igrejas permitem flash discreto nas primeiras fileiras e proíbem próximo ao altar durante os momentos litúrgicos. Ivan Dias verifica as regras com antecedência e usa equipamento de alto desempenho em baixa luz para cobrir cerimônias sem flash quando necessário.' },
+      { question: 'Quantas câmeras são usadas na cerimônia?', answer: 'Ivan Dias trabalha com dois corpos de câmera na cerimônia, o que permite alternar entre lentes grande-angular para o ambiente geral e teleobjetiva para closes de expressões e detalhes sem movimentação perceptível.' },
+      { question: 'O fotógrafo pode se mover durante a cerimônia?', answer: 'Em cerimônias religiosas, a movimentação é acordada previamente com o celebrante. Em cerimônias celebradas, Ivan tem liberdade de posicionamento e aproveita múltiplos ângulos. Em ambos os casos, a discrição é prioridade.' },
+      { question: 'Como garantir que a fotografia na cerimônia seja boa mesmo com pouca luz?', answer: 'Com câmeras full-frame de alta sensibilidade ISO, lentes rápidas (f/1.4 e f/1.8) e experiência em ambientes escuros. Ivan Dias fotografou igrejas históricas com vitrais, capelas sem janelas e celebrações noturnas ao ar livre — a gestão de luz em condições adversas faz parte do trabalho profissional.' },
+      { question: 'A cerimônia ao ar livre tem desafios fotográficos específicos?', answer: 'Sim — luz solar direta cria sombras duras no rosto dos noivos, especialmente no meio do dia. Ivan Dias posiciona os noivos de costas para o sol e usa reflector ou flash de compensação para equilibrar a exposição. Para cerimônias ao ar livre, o horário ideal fotográfico é entre 16h e 18h.' },
+    ],
+  },
+
+  {
+    slug: 'casamento-ao-ar-livre-sp',
+    bairro: 'Casamento ao Ar Livre',
+    title: 'Casamento ao Ar Livre em São Paulo: Fotografia e Planejamento',
+    description: 'Casamento ao ar livre em SP: os melhores espaços, desafios fotográficos e como Ivan Dias registra celebrações em jardins, chácaras e espaços naturais na Grande São Paulo.',
+    excerpt: 'Casamentos ao ar livre têm uma fotografia única: luz natural, cenários abertos e a energia de uma celebração integrada com a natureza. Ivan Dias tem experiência em espaços externos de toda a Grande SP — de chácaras em Cotia a jardins no interior e celebrações na Serra.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-30.webp',
+    sections: [
+      {
+        h2: 'Por que casamento ao ar livre é diferente fotograficamente',
+        content: '<p>Casamentos ao ar livre oferecem luz natural, fundos orgânicos e uma sensação de amplitude que espaços fechados não conseguem replicar. São também os casamentos fotográficos mais desafiadores: o sol muda de posição ao longo do dia, nuvens alteram a temperatura de cor, chuva é uma variável real e o fotógrafo precisa adaptar o plano de cobertura em tempo real.</p><p>Ivan Dias começou sua carreira com casamentos ao ar livre e acumulou experiência em jardins, chácaras, fazendas e espaços semi-abertos de toda a Grande São Paulo. O conhecimento das peculiaridades da luz paulistana em cada estação do ano — chuvas de verão no fim da tarde, névoa matinal na Serra — faz parte do planejamento de cada cobertura.</p>',
+      },
+      {
+        h2: 'Tipos de casamento ao ar livre em SP e região',
+        h3s: [
+          { title: 'Chácaras e fazendas', content: '<p>Propriedades rurais nos arredores de SP — Cotia, Embu-Guaçu, São Roque, Mairiporã — com área verde generosa, árvores antigas e espaço para tendas e decorações naturais. Ideal para casamentos com identidade rústica ou bohemian. <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Veja o guia de casamento no campo perto de SP.</a></p>' },
+          { title: 'Jardins e espaços de eventos externos', content: '<p>Espaços de eventos com área externa bem estruturada — jardins iluminados, varandas e terraços. Combinam a praticidade de um espaço de eventos com a fotografia de luz natural. São Paulo e Grande SP têm dezenas de opções nesse formato.</p>' },
+          { title: 'Destinos naturais no estado de SP', content: '<p>Serra da Mantiqueira (<a href="/blog/fotografo-casamento-serra-mantiqueira/">guia</a>), litoral paulista (<a href="/blog/fotografo-de-casamento-ubatuba/">Ubatuba</a>, <a href="/blog/fotografo-de-casamento-ilhabela/">Ilhabela</a>, <a href="/blog/fotografo-de-casamento-guaruja/">Guarujá</a>) e interior (<a href="/blog/fotografo-de-casamento-atibaia/">Atibaia</a>) oferecem cenários naturais de alto impacto fotográfico para casamentos ao ar livre.</p>' },
+        ],
+      },
+      {
+        h2: 'Planejamento fotográfico para casamento ao ar livre',
+        content: '<p>O horário da cerimônia é a decisão mais importante para a fotografia de casamentos ao ar livre. A luz das 16h às 18h — a chamada "hora dourada" — cria condições ideais: luz lateral suave, tons quentes e fundos com profundidade. Cerimônias ao meio-dia com sol a pino criam desafios de luz dura que requerem soluções de compensação.</p><p>Para chuva, Ivan Dias mantém equipamento impermeável e tem experiência em adaptar o roteiro de cobertura — uma chuva leve durante o cocktail frequentemente cria oportunidades fotográficas únicas que se tornam as imagens mais memoráveis do álbum. <a href="/contato/">Solicite orçamento para casamento ao ar livre em SP.</a></p>',
+        table: {
+          caption: 'Casamento ao ar livre — horários e qualidade de luz',
+          headers: ['Horário', 'Qualidade da luz', 'Desafio fotográfico', 'Indicação'],
+          rows: [
+            ['10h–12h', 'Dura, zenithal', 'Sombras nos olhos, superexposição', 'Pouco recomendado'],
+            ['12h–15h', 'Muito dura', 'Contraste extremo', 'Não recomendado'],
+            ['15h–17h', 'Lateral, mais suave', 'Gerenciável com posicionamento', 'Aceitável'],
+            ['17h–18h30', 'Hora dourada', 'Mínimo — luz ideal', 'Ideal'],
+            ['18h30–19h30', 'Pôr do sol / azul', 'Curta duração, transição rápida', 'Muito bom'],
+          ],
+        },
+      },
+    ],
+    faq: [
+      { question: 'O que acontece com as fotos se chover no casamento ao ar livre?', answer: 'Ivan Dias mantém equipamento impermeável e adapta o roteiro de cobertura. Uma chuva leve pode criar oportunidades fotográficas únicas — reflexos, guarda-chuvas coloridos, o casal se abraçando sob a chuva. Para chuvas fortes, o fotógrafo segue para as áreas cobertas do espaço e continua a cobertura sem interrupção.' },
+      { question: 'Qual é o melhor horário para cerimônia de casamento ao ar livre?', answer: 'Entre 16h e 18h — a hora dourada oferece luz lateral suave, tons quentes e condições fotográficas ideais. Cerimônias ao meio-dia com sol a pino são as mais desafiadoras fotograficamente.' },
+      { question: 'Ivan Dias conhece espaços de casamento ao ar livre em SP?', answer: 'Sim — Ivan fotografou casamentos ao ar livre em chácaras na região de Cotia, Embu-Guaçu, São Roque e Mairiporã, além de destinos como Serra da Mantiqueira, Ubatuba, Ilhabela e Atibaia.' },
+      { question: 'Casamento ao ar livre precisa de iluminação especial para a festa?', answer: 'Para a festa noturna ao ar livre, iluminação ambiente é essencial — tanto para a experiência dos convidados quanto para a fotografia. Catenárias, lanternas e iluminação direcionada criam ambientes fotogenicos. Ivan Dias usa flash externo de forma a complementar a iluminação existente sem destruir a atmosfera.' },
+      { question: 'Quanto custa fotógrafo para casamento ao ar livre?', answer: 'Os valores são sob consulta. Para casamentos em locações distantes de SP, pode haver custo de deslocamento incluído no orçamento. Entre em contato para obter uma proposta personalizada.' },
+    ],
+  },
+
+  {
+    slug: 'fotos-de-noiva-sp',
+    bairro: 'Fotos de Noiva',
+    title: 'Fotos de Noiva em São Paulo: Making Of e Preparativos',
+    description: 'Fotos de noiva em São Paulo: Ivan Dias registra os preparativos, o making of e os primeiros momentos da noiva no dia do casamento com sensibilidade e olhar documental.',
+    excerpt: 'As fotos de noiva no dia do casamento são muito mais que registros de vestido e maquiagem — são a memória viva de horas únicas, compartilhadas com as pessoas mais próximas antes de uma das maiores emoções da vida.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-1.webp',
+    sections: [
+      {
+        h2: 'O making of da noiva: uma das partes mais emocionantes do casamento',
+        content: '<p>O making of começa com os detalhes — o vestido pendurado, as alianças sobre a mesa, o buquê em close, os sapatos, as joias. São registros que contextualizam a identidade visual do casamento antes de qualquer pessoa aparecer nas fotos. Ivan Dias chega com antecedência calculada para cobrir esses detalhes com calma antes que o ambiente fique movimentado.</p><p>À medida que a noiva se prepara, o ambiente muda: risos, lágrimas discretas, abraços entre mãe e filha, amigas segurando o véu. Ivan Dias documenta esse ambiente com câmera discreta, misturado ao grupo, sem poses forçadas que interrompam o fluxo emocional dos momentos.</p>',
+      },
+      {
+        h2: 'Detalhes que Ivan registra antes da cerimônia',
+        h3s: [
+          { title: 'Itens da noiva', content: '<p>Vestido, véu, sapatos, buquê, alianças, joias, convites, perfume — cada detalhe do projeto visual do casamento é registrado em composições cuidadosas, frequentemente antes de a noiva acordar ou enquanto ela está na cadeira da maquiagem.</p>' },
+          { title: 'Momentos com a família', content: '<p>O primeiro olhar da mãe ao ver a filha pronta, o abraço do pai antes de saírem para a cerimônia, as amigas ajustando o véu — são momentos que não se repetem e que ficam entre as fotos mais guardadas do álbum.</p>' },
+          { title: 'Retratos da noiva', content: '<p>Retratos individuais da noiva — no espelho, na janela com luz natural, sentada com o vestido espalhado — são o registro oficial da noiva pronta antes de a cerimônia começar. Ivan conduz esses retratos rapidamente, dentro da timeline do dia.</p>' },
+        ],
+      },
+      {
+        h2: 'Quanto tempo durar o making of da noiva?',
+        content: '<p>Ivan Dias chega ao local do making of com 60 a 90 minutos de antecedência em relação ao horário de saída para a cerimônia. Esse tempo garante cobertura completa dos detalhes, do processo de preparação e dos retratos finais sem pressionar o timing do dia. O horário de chegada é definido em conjunto com a noiva no planejamento pré-casamento. <a href="/contato/">Solicite orçamento para cobertura completa do seu casamento em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'O fotógrafo também cobre o making of do noivo?', answer: 'Sim, quando contratado como parte do pacote. O making of do noivo é feito em paralelo ao da noiva, geralmente por um segundo fotógrafo. Ivan Dias pode indicar profissionais parceiros de confiança para cobertura simultânea.' },
+      { question: 'Onde deve ser feito o making of da noiva para ter boas fotos?', answer: 'Ambientes com janelas grandes e luz natural proporcionam as melhores condições fotográficas. Ivan Dias trabalha com qualquer ambiente, mas recomenda que a cadeira de maquiagem fique próxima a uma janela quando possível.' },
+      { question: 'As fotos do vestido são feitas antes ou depois da noiva vesti-lo?', answer: 'Ambas. Ivan registra o vestido ainda pendurado ou deitado sobre a cama logo ao chegar, e depois faz retratos com a noiva já vestida. As duas perspectivas compõem o álbum de forma complementar.' },
+      { question: 'É possível fazer sessão de fotos de noiva separada do dia do casamento?', answer: 'Sim — uma sessão de noiva (ou "trash the dress" após o casamento) é uma opção para noivas que querem mais tempo e liberdade para explorar locações e looks sem a pressão do cronograma do dia. Consulte disponibilidade e orçamento.' },
+      { question: 'Quanto tempo antes Ivan Dias chega para o making of?', answer: 'Entre 60 e 90 minutos antes do horário de saída para a cerimônia. O horário exato é definido no planejamento pré-casamento, levando em conta o número de pessoas no making of e a distância até o local da cerimônia.' },
+    ],
+  },
+
+  {
+    slug: 'fotos-de-noivado-sp',
+    bairro: 'Fotos de Noivado',
+    title: 'Fotos de Noivado em São Paulo: Ensaio Pós-Pedido de Casamento',
+    description: 'Fotos de noivado em SP: sessão fotográfica para registrar o período de noivado com autenticidade. Ivan Dias cria retratos de casal que capturam a emoção do começo de uma nova fase.',
+    excerpt: 'O noivado é um período único — de expectativa, planejamento e amor novo confirmado. Fotos de noivado criam um registro dessa fase antes de o casamento absorver toda a atenção. Ivan Dias conduz sessões descontraídas que mostram o casal como realmente é.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-5.webp',
+    sections: [
+      {
+        h2: 'O que são fotos de noivado e por que fazê-las',
+        content: '<p>Fotos de noivado — também chamadas de ensaio de noivado ou engagement session — são sessões fotográficas realizadas após o pedido de casamento, geralmente meses antes da data do evento. Elas registram o casal em um momento específico: já noivos, ainda no processo de planejamento, com a emoção do sim ainda presente.</p><p>Além de criar registros emocionalmente únicos desse período, o ensaio de noivado serve como "ensaio geral" para o casamento: o casal aprende a interagir com a câmera, entende o estilo de trabalho de Ivan Dias e chega ao dia do casamento com muito mais confiança e naturalidade nas fotos.</p>',
+      },
+      {
+        h2: 'Locações para ensaio de noivado em SP',
+        content: '<p>A locação ideal para fotos de noivado é aquela que tem significado para o casal — o lugar do pedido, o parque onde costumam caminhar, o bairro onde se conheceram ou um cenário que combina com a personalidade de ambos. Ivan Dias discute as opções com cada casal antes de confirmar a locação.</p><p>São Paulo oferece diversidade de cenários: Ibirapuera e outros parques para luz natural e verde, o centro histórico para arquitetura com personalidade, Vila Madalena e Pinheiros para ambiente urbano e descontraído, e destinos externos como Serra da Mantiqueira e litoral para cenários mais amplos.</p>',
+      },
+      {
+        h2: 'Como funciona a sessão de noivado com Ivan Dias',
+        content: '<p>A sessão de noivado dura entre 1h e 2h, dependendo do pacote. Não há script: Ivan conduz a sessão com sugestões de movimento — caminhar juntos, conversar, abraçar — que criam fotos com aparência natural, não posada. Ao longo da sessão, o casal relaxa progressivamente e as melhores fotos costumam vir nos últimos 30 minutos, quando a timidez inicial já passou. <a href="/contato/">Solicite orçamento para ensaio de noivado em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'Fotos de noivado são o mesmo que pré-wedding?', answer: 'Sim — os termos se sobrepõem. "Fotos de noivado" costuma se referir a sessões feitas logo após o pedido, enquanto "pré-wedding" é mais usado para ensaios realizados próximos à data do casamento. Na prática, o formato da sessão é o mesmo.' },
+      { question: 'Quando fazer o ensaio de noivado?', answer: 'Qualquer momento entre o pedido e o casamento funciona. Muitos casais fazem logo após o noivado, quando a emoção ainda está viva. Outros preferem fazer próximo ao casamento, quando já têm o visual definido (penteado, estilo de roupa). Ambas as abordagens têm vantagens.' },
+      { question: 'O que vestir no ensaio de noivado?', answer: 'Roupas com as quais vocês se sintam confortáveis e que combinem entre si (sem necessariamente ser idênticas). Paletas neutras e tons complementares fotografam melhor do que estampas muito chamativas. Ivan Dias pode orientar sobre cores e estilos na conversa de planejamento.' },
+      { question: 'As fotos de noivado são entregues em quanto tempo?', answer: 'O prazo de entrega é definido no contrato. Ivan Dias edita individualmente cada foto entregue.' },
+      { question: 'Quanto custa um ensaio de noivado em SP?', answer: 'Os valores são sob consulta. Entre em contato para obter orçamento com locação, duração e formato da sessão.' },
+    ],
+  },
+
+  {
+    slug: 'ensaio-fotografico-casal-sp',
+    bairro: 'Ensaio Fotográfico',
+    title: 'Ensaio Fotográfico de Casal em São Paulo',
+    description: 'Ensaio fotográfico de casal em SP com Ivan Dias — ensaios externos em parques, ruas e destinos naturais. Registros autênticos de casais em São Paulo e Grande SP.',
+    excerpt: 'Ensaio fotográfico de casal não é sobre poses — é sobre presença. Ivan Dias conduz sessões descontraídas onde cada casal mostra quem realmente é. O resultado são fotografias que envelhecem bem porque capturam algo verdadeiro.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-15.webp',
+    sections: [
+      {
+        h2: 'O que é um ensaio fotográfico de casal',
+        content: '<p>Ensaio fotográfico de casal é uma sessão dedicada exclusivamente ao registro do casal — sem o contexto de um casamento ou evento. Pode ser realizado em qualquer momento da vida a dois: noivado, aniversário de relacionamento, comemorações especiais ou simplesmente porque querem ter fotos bonitas juntos.</p><p>Ivan Dias trabalha com ensaios externos — em locação pré-definida ao ar livre ou em ambientes urbanos com personalidade — onde a luz natural e o ambiente criam o contexto visual. A abordagem é documental: observar e registrar momentos autênticos, não construir cenas artificiais.</p>',
+      },
+      {
+        h2: 'Tipos de ensaio fotográfico de casal',
+        h3s: [
+          { title: 'Pré-wedding', content: '<p>O ensaio feito antes do casamento, que serve tanto como registro do período de noivado quanto como preparação do casal para o dia oficial. <a href="/blog/pre-wedding/">Guia completo de pré-wedding.</a></p>' },
+          { title: 'Pós-wedding', content: '<p>Realizado após o casamento, frequentemente em locação especial ou destino — a lua de mel, por exemplo. Permite mais liberdade criativa sem a pressão do cronograma do casamento. <a href="/blog/pos-wedding/">Saiba mais sobre pós-wedding.</a></p>' },
+          { title: 'Trash the dress', content: '<p>Versão radical do pós-wedding: a noiva veste o vestido do casamento em locação inusitada — praia, campo, piscina. Cria imagens icônicas e inesquecíveis.</p>' },
+          { title: 'Ensaio de casal sem casamento', content: '<p>Simplesmente um registro profissional de um casal — seja para presentear, decorar a casa, celebrar um aniversário de relacionamento ou preservar um momento da vida a dois.</p>' },
+        ],
+      },
+      {
+        h2: 'Quanto custa um ensaio fotográfico de casal em São Paulo',
+        content: '<p>Os valores são sob consulta e variam conforme duração, locação e pacote. Para ensaios em locações externas a SP (Serra da Mantiqueira, litoral, interior), pode haver custo de deslocamento incluído no orçamento. <a href="/contato/">Solicite orçamento para ensaio de casal em SP.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'Qual a duração de um ensaio fotográfico de casal?', answer: 'Entre 1h e 2h, dependendo do pacote. Para ensaios em múltiplas locações, pode ser mais longo. O tempo é definido na contratação.' },
+      { question: 'O ensaio precisa ser feito antes do casamento?', answer: 'Não. Ensaio de casal pode ser feito a qualquer momento — antes do casamento (pré-wedding), após (pós-wedding) ou completamente independente de um evento.' },
+      { question: 'Como se preparar para o ensaio?', answer: 'Escolham roupas que combinem entre si e com as quais se sintam à vontade. Evitem estampas muito chamativas. Cheguem descansados. Ivan Dias conduz a sessão de forma que o nervosismo inicial desaparece rapidamente.' },
+      { question: 'Ivan Dias faz ensaios fora de SP?', answer: 'Sim — Serra da Mantiqueira, litoral paulista, interior e outros destinos no Brasil. Para locações fora da Grande SP, consulte disponibilidade e condições de deslocamento.' },
+      { question: 'Quanto tempo para receber as fotos do ensaio?', answer: 'O prazo de entrega é definido no contrato. Ivan Dias edita individualmente cada foto.' },
+      { question: 'Quanto custa ensaio fotográfico de casal em SP?', answer: 'Os valores são sob consulta. Entre em contato pelo WhatsApp ou formulário de contato para orçamento.' },
+    ],
+  },
+
+  {
+    slug: 'fotografia-perto-de-mim-sp',
+    bairro: 'Fotografia Perto de Mim',
+    title: 'Fotografia de Casamento Perto de Mim — São Paulo e Região',
+    description: 'Procurando "fotografia perto de mim" em São Paulo? Ivan Dias atende toda a Grande SP, interior e litoral. Fotógrafo de casamento com 15+ anos e 700+ casamentos em SP.',
+    excerpt: 'Se você buscou "fotografia perto de mim" e está em São Paulo ou Grande SP, encontrou. Ivan Dias atende toda a capital, região metropolitana, interior e litoral paulista — e a localização nunca deveria ser o único critério para escolher o fotógrafo do seu casamento.',
+    date: '2026-12-01',
+    updatedDate: '2026-12-01',
+    image: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp',
+    sections: [
+      {
+        h2: 'Ivan Dias: fotografia de casamento em toda a Grande São Paulo',
+        content: '<p>Com base em São Paulo, Ivan Dias atende casamentos em toda a capital — de Pinheiros e Itaim Bibi a Santana e Tatuapé, de Moema e Vila Mariana ao Morumbi — além de toda a Grande SP: Santo André, São Bernardo do Campo, São Caetano do Sul, Guarulhos, Osasco, Diadema, Mauá, Suzano e demais cidades da região metropolitana.</p><p>Para o interior, Ivan atende regularmente Campinas, Sorocaba, Jundiaí, Atibaia, Itu e outras cidades até 160 km de SP. Para o litoral: Guarujá, Santos, Ubatuba, Ilhabela e Caraguatatuba. Para a Serra da Mantiqueira e destinos turísticos, consulte disponibilidade.</p>',
+      },
+      {
+        h2: 'Por que "perto de mim" não é o único critério que importa',
+        content: '<p>Buscar fotógrafo de casamento perto de casa é natural — parece mais fácil, mais barato e mais seguro. Mas o fotógrafo que mora no seu bairro pode não ter o estilo que você busca, e o fotógrafo ideal para o seu casamento pode estar em outro extremo da cidade — ou em outra cidade.</p><p>Ivan Dias atende toda a Grande SP com a mesma dedicação, independente do bairro ou cidade. Para o interior e litoral, o custo de deslocamento é incluído no orçamento quando aplicável. O que nunca muda é a qualidade do trabalho e o relacionamento com o casal — que são os dois fatores que mais impactam o resultado final.</p>',
+      },
+      {
+        h2: 'Como contratar Ivan Dias para o seu casamento',
+        content: '<p>O processo começa com uma conversa: data, local do casamento, formato do evento e o que vocês imaginam para as fotos. Ivan Dias responde dentro de 24 horas e envia uma proposta personalizada com base nesses dados. Para reservar a data, é necessário apenas assinar o contrato e pagar o sinal. <a href="/contato/">Entre em contato agora e garanta sua data.</a></p>',
+      },
+    ],
+    faq: [
+      { question: 'Ivan Dias atende casamentos em toda a Grande São Paulo?', answer: 'Sim — toda a capital SP e região metropolitana, incluindo Santo André, São Bernardo, São Caetano, Guarulhos, Osasco, Diadema, Mauá, Suzano e demais cidades da Grande SP.' },
+      { question: 'Ivan Dias atende casamentos fora de SP?', answer: 'Sim — interior de SP (Campinas, Sorocaba, Jundiaí, Atibaia, Itu, São José dos Campos e outras cidades), litoral (Guarujá, Santos, Ubatuba, Ilhabela) e outros destinos no Brasil mediante consulta.' },
+      { question: 'Há taxa de deslocamento?', answer: 'Para a Grande SP geralmente não há taxa adicional. Para destinos no interior, litoral e fora do estado, o custo de deslocamento é incluído no orçamento previamente.' },
+      { question: 'Posso encontrar um fotógrafo apenas no meu bairro?', answer: 'É possível, mas limitar a busca por proximidade geográfica frequentemente significa perder acesso a profissionais com portfólio e estilo mais alinhados com o que você busca. Vale comparar por estilo e portfólio primeiro — a localização é resolvida com logística.' },
+      { question: 'Como reservar Ivan Dias para o meu casamento?', answer: 'Entre em contato pelo WhatsApp ou formulário de contato com a data e local do casamento. Ivan confirma disponibilidade em até 24 horas e envia uma proposta personalizada.' },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string): Post | undefined {
