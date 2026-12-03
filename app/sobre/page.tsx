@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Footer from '@/components/Footer';
 import SchemaOrg from '@/components/SchemaOrg';
-import { getBreadcrumbListSchema } from '@/lib/schema';
+import { getBreadcrumbListSchema, getFAQPageSchema } from '@/lib/schema';
 import { SHIMMER_BLUR_DATA_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
@@ -26,6 +26,14 @@ export default function SobrePage() {
         schema={getBreadcrumbListSchema([
           { name: 'Início', url: '/' },
           { name: 'Sobre', url: '/sobre/' },
+        ])}
+      />
+      <SchemaOrg
+        schema={getFAQPageSchema([
+          { question: 'Are you available for my wedding date?', answer: 'Dates fill up fast — send a message on WhatsApp or use the contact form and Ivan will confirm availability within 24 hours.' },
+          { question: 'Do you travel outside São Paulo?', answer: 'Yes. Ivan regularly covers weddings in Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso, and other destinations across Brazil.' },
+          { question: 'How do I get a quote?', answer: 'Every wedding is unique, so pricing is custom. Share your date, venue, and what you\'re looking for — Ivan will prepare a personalised proposal.' },
+          { question: 'Wedding photographer near me in São Paulo — is Ivan available?', answer: 'Ivan Dias is based in São Paulo and covers the entire Greater SP area and beyond. Search "wedding photographer near me São Paulo" and you will find him — or contact directly for availability.' },
         ])}
       />
 
@@ -88,6 +96,34 @@ export default function SobrePage() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="bg-cream py-24 md:py-32">
+        <div className="mx-auto max-w-4xl px-6 md:px-12">
+          <h2 className="font-heading text-3xl font-bold tracking-tightest text-blue-deep md:text-4xl">
+            Wedding Photographer in São Paulo — Found You
+          </h2>
+          <p className="mt-6 font-body text-base leading-relaxed text-blue-deep/70 md:text-lg">
+            If you searched for <em>photographer near me</em> or <em>wedding photographer near me</em> and landed here, you&apos;re in the right place. Ivan Dias is based in São Paulo and covers weddings across the entire Greater SP area, the coast, and destination venues throughout Brazil.
+          </p>
+          <p className="mt-4 font-body text-base leading-relaxed text-blue-deep/70 md:text-lg">
+            Proximity matters less than connection. Many couples travel from other states — or countries — to work with Ivan because the style, the story, and the trust are what truly make wedding photos last a lifetime.
+          </p>
+          <dl className="mt-10 flex flex-col gap-8">
+            <div>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Are you available for my wedding date?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Dates fill up fast — send a message on WhatsApp or use the contact form and Ivan will confirm availability within 24 hours.</dd>
+            </div>
+            <div>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Do you travel outside São Paulo?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Yes. Ivan regularly covers weddings in Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso, and other destinations across Brazil.</dd>
+            </div>
+            <div>
+              <dt className="font-heading text-lg font-bold text-blue-deep">How do I get a quote?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Every wedding is unique, so pricing is custom. Share your date, venue, and what you&apos;re looking for — Ivan will prepare a personalised proposal.</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
