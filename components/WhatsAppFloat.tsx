@@ -1,5 +1,13 @@
+'use client';
+
 const WHATSAPP_URL =
   'https://wa.me/5511953025177?text=Ol%C3%A1%20Ivan!%20Vi%20seu%20site%20e%20quero%20saber%20sobre%20fotografia%20de%20casamento.';
+
+function trackWhatsApp(label: string) {
+  if (typeof window === 'undefined') return;
+  (window as any).dataLayer = (window as any).dataLayer || [];
+  (window as any).dataLayer.push({ event: 'conversion_whatsapp', event_label: label });
+}
 
 export default function WhatsAppFloat() {
   return (
@@ -7,6 +15,7 @@ export default function WhatsAppFloat() {
       href={WHATSAPP_URL}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() => trackWhatsApp('whatsapp_float')}
       aria-label="Conversar com Ivan Dias no WhatsApp"
       data-cursor-hover
       className="group fixed bottom-6 right-6 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] shadow-xl shadow-black/20 transition-transform duration-300 hover:scale-110 focus-visible-ring md:bottom-10 md:right-10"

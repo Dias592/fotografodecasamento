@@ -1,4 +1,22 @@
 /** @type {import('next-sitemap').IConfig} */
+const { posts } = require('./lib/posts');
+const postDateMap = Object.fromEntries(
+  posts.map((p) => [`/blog/${p.slug}/`, p.updatedDate || p.date])
+);
+
+// Atualizar manualmente quando o conteúdo da página mudar de fato
+const PAGE_LASTMODS = {
+  '/': '2026-07-14',
+  '/sobre/': '2026-07-14',
+  '/contato/': '2026-07-14',
+  '/portfolio/': '2026-07-14',
+  '/blog/': '2026-07-28',
+  '/servicos/': '2026-07-14',
+  '/fotografo-de-casamento-santo-andre/': '2026-07-14',
+  '/fotografo-de-casamento-sao-bernardo-do-campo/': '2026-07-14',
+  '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-07-14',
+};
+
 module.exports = {
   siteUrl: 'https://ivandiasfotografo.com.br',
   generateRobotsTxt: true,
@@ -47,9 +65,11 @@ module.exports = {
       loc: path,
       changefreq,
       priority,
-      lastmod: path.startsWith('/blog/') && path !== '/blog/'
-        ? undefined
-        : new Date().toISOString(),
+      lastmod: postDateMap[path]
+        ? new Date(postDateMap[path]).toISOString()
+        : PAGE_LASTMODS[path]
+          ? new Date(PAGE_LASTMODS[path]).toISOString()
+          : undefined,
     };
   },
   robotsTxtOptions: {
@@ -71,5 +91,6 @@ module.exports = {
       { userAgent: 'WhatsApp', allow: '/' },
       { userAgent: '*', allow: '/', disallow: ['/_next/static/', '/_next/image/'] },
     ],
+    // Host: removido — diretiva não padrão do Google
   },
 };
