@@ -728,4 +728,1083 @@ export const galleryItems: GalleryItem[] = [
     "category": "Pré-Wedding",
     "height": "tall"
   }
+,
+  {
+    "id": "104",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-61.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "105",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-62.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "106",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-63.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "107",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-64.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "108",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-65.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "109",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-66.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "110",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-67.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "111",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-68.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "112",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-69.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "113",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-70.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "114",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-71.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "115",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-72.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "116",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-73.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "117",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-74.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "118",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-75.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "119",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-76.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "120",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-77.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "121",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-78.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "122",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-79.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "123",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-80.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "124",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-81.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "125",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-82.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "126",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-83.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "127",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-84.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "128",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-85.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "129",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-86.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "130",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-87.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "131",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-88.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "132",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-89.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "133",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-90.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "134",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-26.webp",
+    "alt": "Ensaio pré-wedding de casal em São Paulo por Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "135",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-27.webp",
+    "alt": "Fotografia de casal em sessão pré-wedding em São Paulo",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "136",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-28.webp",
+    "alt": "Ensaio externo pré-wedding — fotógrafo Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "137",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-29.webp",
+    "alt": "Casal em sessão fotográfica pré-casamento em SP",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "138",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-30.webp",
+    "alt": "Pré-wedding em locação natural — Ivan Dias Fotografia",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "139",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-31.webp",
+    "alt": "Ensaio pré-wedding de casal em São Paulo por Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "140",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-32.webp",
+    "alt": "Fotografia de casal em sessão pré-wedding em São Paulo",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "141",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-33.webp",
+    "alt": "Ensaio externo pré-wedding — fotógrafo Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "142",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-34.webp",
+    "alt": "Casal em sessão fotográfica pré-casamento em SP",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "143",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-35.webp",
+    "alt": "Pré-wedding em locação natural — Ivan Dias Fotografia",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "144",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-36.webp",
+    "alt": "Ensaio pré-wedding de casal em São Paulo por Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "145",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-37.webp",
+    "alt": "Fotografia de casal em sessão pré-wedding em São Paulo",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "146",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-38.webp",
+    "alt": "Ensaio externo pré-wedding — fotógrafo Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "147",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-39.webp",
+    "alt": "Casal em sessão fotográfica pré-casamento em SP",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "148",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-40.webp",
+    "alt": "Pré-wedding em locação natural — Ivan Dias Fotografia",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "149",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-41.webp",
+    "alt": "Ensaio pré-wedding de casal em São Paulo por Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "150",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-42.webp",
+    "alt": "Fotografia de casal em sessão pré-wedding em São Paulo",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "151",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-43.webp",
+    "alt": "Ensaio externo pré-wedding — fotógrafo Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "152",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-44.webp",
+    "alt": "Casal em sessão fotográfica pré-casamento em SP",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "153",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-45.webp",
+    "alt": "Pré-wedding em locação natural — Ivan Dias Fotografia",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "154",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-46.webp",
+    "alt": "Ensaio pré-wedding de casal em São Paulo por Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "155",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-47.webp",
+    "alt": "Fotografia de casal em sessão pré-wedding em São Paulo",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "156",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-48.webp",
+    "alt": "Ensaio externo pré-wedding — fotógrafo Ivan Dias",
+    "category": "Pré-Wedding",
+    "height": "medium"
+  },
+  {
+    "id": "157",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-49.webp",
+    "alt": "Casal em sessão fotográfica pré-casamento em SP",
+    "category": "Pré-Wedding",
+    "height": "short"
+  },
+  {
+    "id": "158",
+    "src": "/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-50.webp",
+    "alt": "Pré-wedding em locação natural — Ivan Dias Fotografia",
+    "category": "Pré-Wedding",
+    "height": "tall"
+  },
+  {
+    "id": "159",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-41.webp",
+    "alt": "Fotografia de festa de casamento em São Paulo por Ivan Dias",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "160",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-42.webp",
+    "alt": "Momento da festa do casamento registrado por Ivan Dias",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "161",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-43.webp",
+    "alt": "Recepção do casamento em São Paulo — Ivan Dias Fotógrafo",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "162",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-44.webp",
+    "alt": "Festa de casamento em SP fotografada com luz ambiente",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "163",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-45.webp",
+    "alt": "Cobertura completa de casamento — festa em São Paulo",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "164",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-46.webp",
+    "alt": "Fotografia de festa de casamento em São Paulo por Ivan Dias",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "165",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-47.webp",
+    "alt": "Momento da festa do casamento registrado por Ivan Dias",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "166",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-48.webp",
+    "alt": "Recepção do casamento em São Paulo — Ivan Dias Fotógrafo",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "167",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-49.webp",
+    "alt": "Festa de casamento em SP fotografada com luz ambiente",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "168",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-50.webp",
+    "alt": "Cobertura completa de casamento — festa em São Paulo",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "169",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-51.webp",
+    "alt": "Fotografia de festa de casamento em São Paulo por Ivan Dias",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "170",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-52.webp",
+    "alt": "Momento da festa do casamento registrado por Ivan Dias",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "171",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-53.webp",
+    "alt": "Recepção do casamento em São Paulo — Ivan Dias Fotógrafo",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "172",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-54.webp",
+    "alt": "Festa de casamento em SP fotografada com luz ambiente",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "173",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-55.webp",
+    "alt": "Cobertura completa de casamento — festa em São Paulo",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "174",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-56.webp",
+    "alt": "Fotografia de festa de casamento em São Paulo por Ivan Dias",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "175",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-57.webp",
+    "alt": "Momento da festa do casamento registrado por Ivan Dias",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "176",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-58.webp",
+    "alt": "Recepção do casamento em São Paulo — Ivan Dias Fotógrafo",
+    "category": "Festa",
+    "height": "tall"
+  },
+  {
+    "id": "177",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-59.webp",
+    "alt": "Festa de casamento em SP fotografada com luz ambiente",
+    "category": "Festa",
+    "height": "medium"
+  },
+  {
+    "id": "178",
+    "src": "/images/galeria/festa/casamento-sao-paulo-festa-60.webp",
+    "alt": "Cobertura completa de casamento — festa em São Paulo",
+    "category": "Festa",
+    "height": "short"
+  },
+  {
+    "id": "179",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-57.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "180",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-58.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "181",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-59.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "182",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-60.webp",
+    "alt": "Fotografia macro de detalhe em casamento paulistano",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "183",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-61.webp",
+    "alt": "Detalhe de casamento em SP — Ivan Dias Fotógrafo",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "184",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-62.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "185",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-63.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "186",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-64.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "187",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-65.webp",
+    "alt": "Fotografia macro de detalhe em casamento paulistano",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "188",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-66.webp",
+    "alt": "Detalhe de casamento em SP — Ivan Dias Fotógrafo",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "189",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-67.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "190",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-68.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "191",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-69.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "192",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-70.webp",
+    "alt": "Fotografia macro de detalhe em casamento paulistano",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "193",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-71.webp",
+    "alt": "Detalhe de casamento em SP — Ivan Dias Fotógrafo",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "194",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-72.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "195",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-73.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "196",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-74.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "197",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-75.webp",
+    "alt": "Fotografia macro de detalhe em casamento paulistano",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "198",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-76.webp",
+    "alt": "Detalhe de casamento em SP — Ivan Dias Fotógrafo",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "199",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-77.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "200",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-78.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "201",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-79.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "202",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-80.webp",
+    "alt": "Fotografia macro de detalhe em casamento paulistano",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "203",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-81.webp",
+    "alt": "Detalhe de casamento em SP — Ivan Dias Fotógrafo",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "204",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-82.webp",
+    "alt": "Detalhe fotográfico de casamento em São Paulo — Ivan Dias",
+    "category": "Detalhes",
+    "height": "medium"
+  },
+  {
+    "id": "205",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-83.webp",
+    "alt": "Fotografia de detalhe: alianças, buquê e decoração do casamento",
+    "category": "Detalhes",
+    "height": "short"
+  },
+  {
+    "id": "206",
+    "src": "/images/galeria/detalhes/casamento-sao-paulo-detalhes-84.webp",
+    "alt": "Detalhe artístico do casamento registrado por Ivan Dias",
+    "category": "Detalhes",
+    "height": "tall"
+  },
+  {
+    "id": "207",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-91.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "208",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-92.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "209",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-93.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "210",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-94.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "211",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-95.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "212",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-96.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "213",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-97.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "214",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-98.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "215",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-99.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "216",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-100.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "217",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-101.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "218",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-102.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "219",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-103.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "220",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-104.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "221",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-105.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "222",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-106.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "223",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-107.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "224",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-108.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "225",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-109.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "226",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-110.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "227",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-111.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "228",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-112.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "229",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-113.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "230",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-114.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "231",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-115.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "232",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-116.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "233",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-117.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "234",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-118.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "235",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-119.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "236",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-120.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "237",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-121.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "238",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-122.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "239",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-123.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "240",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-124.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "241",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-125.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "242",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-126.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "243",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-127.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "244",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-128.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "245",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-129.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "246",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-130.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "247",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-131.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "248",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-132.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "249",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-133.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "250",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-134.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "251",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-135.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "252",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-136.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "253",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-137.webp",
+    "alt": "Fotografia documental de cerimônia de casamento em SP",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "254",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-138.webp",
+    "alt": "Fotografia de casamento em São Paulo — cerimônia emocionante capturada por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "tall"
+  },
+  {
+    "id": "255",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-139.webp",
+    "alt": "Noivos durante a cerimônia de casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "medium"
+  },
+  {
+    "id": "256",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-140.webp",
+    "alt": "Momento especial da cerimônia fotografado por Ivan Dias",
+    "category": "Cerimônia",
+    "height": "short"
+  },
+  {
+    "id": "257",
+    "src": "/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-141.webp",
+    "alt": "Casal no altar durante casamento em São Paulo",
+    "category": "Cerimônia",
+    "height": "tall"
+  }
 ];
