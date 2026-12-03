@@ -523,18 +523,18 @@ export const posts: Post[] = [
   {
     slug: 'quanto-custa-fotografo-casamento-sao-paulo',
     bairro: 'São Paulo',
-    title: 'Quanto Custa Fotógrafo de Casamento em SP 2026?',
+    title: 'Quanto Custa Fotógrafo de Casamento em SP 2027?',
     description:
-      'Quanto custa um fotógrafo de casamento em São Paulo em 2026? Tabela completa com faixas de preço, o que está incluso em cada pacote e como economizar sem abrir mão da qualidade.',
+      'Quanto custa um fotógrafo de casamento em São Paulo em 2027? Veja o que está incluso em cada pacote, por que os valores variam e como pedir orçamento.',
     excerpt:
-      'Em São Paulo, o valor de um fotógrafo de casamento varia entre R$ 2.000 e R$ 20.000. Veja a tabela de preços por faixa, o que costuma estar incluso, por que os valores variam tanto e como comparar orçamentos de forma justa.',
+      'Em São Paulo, o valor de um fotógrafo de casamento varia conforme experiência, duração da cobertura e serviços incluídos. Veja o que costuma estar incluso, por que os valores variam tanto e como comparar orçamentos de forma justa.',
     date: '2026-05-18',
     image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-03.webp',
     faq: [
       {
         question: 'Quanto custa em média um fotógrafo de casamento em São Paulo?',
         answer:
-          'Em São Paulo, o valor médio de um fotógrafo de casamento varia entre R$ 3.500 e R$ 15.000, dependendo da experiência do profissional, duração da cobertura e serviços incluídos. Fotógrafos iniciantes cobram entre R$ 2.000 e R$ 4.000; profissionais de nível médio, entre R$ 5.000 e R$ 9.000; e fotógrafos premium e autorais, acima de R$ 10.000.',
+          'O valor varia conforme experiência do profissional, duração da cobertura e serviços incluídos. Solicite orçamento diretamente com cada fotógrafo — os preços são sob consulta e dependem do perfil do seu evento.',
       },
       {
         question: 'O que está incluso no preço de um fotógrafo de casamento?',
