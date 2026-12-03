@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: 'Blog | Dicas de Fotografia de Casamento | Ivan Dias',
   description: 'Dicas, inspirações e guias sobre fotografia de casamento em São Paulo. Tudo que você precisa saber para escolher o fotógrafo ideal para o seu grande dia.',
   alternates: { canonical: 'https://ivandiasfotografo.com.br/blog/' },
-  openGraph: { url: '/blog/' },
+  openGraph: { url: '/blog/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
 };
 
 export default function BlogPage() {

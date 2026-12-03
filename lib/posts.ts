@@ -1,4 +1,4 @@
-export type FAQ = {
+﻿export type FAQ = {
   question: string;
   answer: string;
 };
@@ -89,15 +89,15 @@ export const posts: Post[] = [
       {
         h2: 'Quanto custa fotógrafo de casamento em SP em 2026',
         content:
-          '<p>O mercado paulistano tem uma das maiores faixas de variação de preço do Brasil — de R$ 1.500 até R$ 20.000 ou mais, dependendo do profissional e do pacote. Essa amplitude reflete diferenças reais de experiência, equipamento, número de fotógrafos na equipe e diferenciais como drone e vídeo. A tabela abaixo organiza as faixas praticadas no mercado em 2026:</p>',
+          '<p>O mercado paulistano tem uma das maiores variações de perfis profissionais do Brasil — diferenças reais de experiência, equipamento, número de fotógrafos na equipe e diferenciais como drone e vídeo. A tabela abaixo organiza os perfis praticados no mercado em 2026. Valores sob consulta — solicite orçamento pelo WhatsApp:</p>',
         table: {
-          caption: 'Faixas de preço — fotógrafo de casamento em SP (2026)',
-          headers: ['Faixa', 'Valor estimado', 'Perfil do profissional', 'O que costuma incluir'],
+          caption: 'Perfis de fotógrafo de casamento em SP',
+          headers: ['Faixa', 'Perfil do profissional', 'O que costuma incluir'],
           rows: [
-            ['Iniciante', 'R$ 1.500–2.800', 'Menos de 3 anos de experiência', '4–6h de cobertura, 1 fotógrafo, galeria digital'],
-            ['Intermediária', 'R$ 3.000–5.500', '3–10 anos, portfólio sólido', '8–10h, 2 fotógrafos, pré-wedding, edição profissional'],
-            ['Avançada', 'R$ 5.500–10.000', 'Referência em SP, agenda cheia', 'Cobertura completa, drone, álbum impresso, vídeo'],
-            ['Premium', 'R$ 10.000–20.000+', 'Premiados, publicações nacionais', 'Equipe dedicada, múltiplos dias, entregável exclusivo'],
+            ['Iniciante', 'Menos de 3 anos de experiência', '4–6h de cobertura, 1 fotógrafo, galeria digital'],
+            ['Intermediária', '3–10 anos, portfólio sólido', '8–10h, 2 fotógrafos, pré-wedding, edição profissional'],
+            ['Avançada', 'Referência em SP, agenda cheia', 'Cobertura completa, drone, álbum impresso, vídeo'],
+            ['Premium', 'Premiados, publicações nacionais', 'Equipe dedicada, múltiplos dias, entregável exclusivo'],
           ],
         },
       },
@@ -125,7 +125,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa fotógrafo de casamento em SP?',
         answer:
-          'Os pacotes variam de R$ 1.500 (iniciantes) a R$ 20.000 ou mais (fotógrafos premiados). Para coberturas completas com profissional experiente em SP, a faixa mais comum é entre R$ 3.000 e R$ 8.000. Os pacotes de Ivan Dias para São Paulo partem de R$ 3.200, com cobertura completa do making of à festa e entrega em galeria digital de alta resolução.',
+          'O investimento varia conforme o profissional, o pacote e o perfil do evento. Os valores de Ivan Dias são sob consulta — solicite orçamento personalizado pelo WhatsApp com a data e o local do seu casamento.',
       },
       {
         question: 'Com quanto tempo de antecedência devo contratar o fotógrafo de casamento em SP?',
@@ -186,7 +186,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento no Itaim Bibi?',
         answer:
-          'Os pacotes para casamentos no Itaim Bibi partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings no Itaim Bibi?',
@@ -227,7 +227,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento nos Jardins?',
         answer:
-          'Os pacotes para casamentos nos Jardins partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings nos Jardins?',
@@ -282,13 +282,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa um fotógrafo de casamento em Moema',
         content: '<p>Os valores abaixo são referência para o mercado atual de Moema. Para entender o que cada faixa inclui — horas de cobertura, número de fotos, álbum físico e entregáveis digitais — consulte o guia completo de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Moema (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico'],
+          caption: 'Formatos de cobertura — Moema',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento'],
           rows: [
-            ['Civil + jantar intimista', '2–4h', 'R$ 3.200–R$ 5.500'],
-            ['Mini wedding (até 60 pax)', '4–6h', 'R$ 4.500–R$ 8.000'],
-            ['Casamento completo', '8–10h', 'R$ 6.000–R$ 12.000'],
-            ['Cobertura com segundo fotógrafo', '8–10h', 'R$ 8.000–R$ 15.000'],
+            ['Civil + jantar intimista', '2–4h', 'sob consulta'],
+            ['Mini wedding (até 60 pax)', '4–6h', 'sob consulta'],
+            ['Casamento completo', '8–10h', 'sob consulta'],
+            ['Cobertura com segundo fotógrafo', '8–10h', 'sob consulta'],
           ],
         },
       },
@@ -321,7 +321,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Moema?',
         answer:
-          'Os pacotes partem de R$ 3.200 para coberturas de 2 a 4 horas. Para casamentos completos com 8 a 10 horas, a faixa fica entre R$ 6.000 e R$ 12.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
       {
         question: 'Você faz pré-wedding no Ibirapuera e casamento em Moema no mesmo dia?',
@@ -359,7 +359,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Pinheiros?',
         answer:
-          'Os pacotes para casamentos em Pinheiros partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings em Pinheiros?',
@@ -397,7 +397,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento na Vila Mariana?',
         answer:
-          'Os pacotes para casamentos na Vila Mariana partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings na Vila Mariana?',
@@ -435,7 +435,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Perdizes?',
         answer:
-          'Os pacotes para casamentos em Perdizes partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings em Perdizes?',
@@ -473,7 +473,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento no Tatuapé?',
         answer:
-          'Os pacotes para casamentos no Tatuapé partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings no Tatuapé?',
@@ -511,7 +511,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Santana?',
         answer:
-          'Os pacotes para casamentos em Santana partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings em Santana?',
@@ -790,7 +790,7 @@ export const posts: Post[] = [
       {
         question: 'O que acontece se a festa ultrapassar o tempo contratado?',
         answer:
-          'A maioria dos fotógrafos cobra uma taxa de hora extra, que costuma variar entre R$ 300 e R$ 800 por hora adicional em São Paulo. Por isso, é fundamental alinhar previamente o que acontece em caso de atraso e deixar essa cláusula clara no contrato — assim você evita surpresas no fim da noite.',
+          'A maioria dos fotógrafos cobra uma taxa de hora extra em São Paulo — valor sob consulta conforme o profissional. É fundamental alinhar previamente o que acontece em caso de atraso e deixar essa cláusula clara no contrato — assim você evita surpresas no fim da noite.',
       },
       {
         question: 'Vale a pena contratar mais horas "por garantia"?',
@@ -1181,7 +1181,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa adicionar um segundo fotógrafo ao pacote?',
         answer:
-          'Em São Paulo, esse serviço costuma ser cobrado entre R$ 800 e R$ 2.500 a mais, dependendo da duração da cobertura e da experiência do profissional adicional. Alguns pacotes mais completos já incluem o segundo fotógrafo no valor total.',
+          'Em São Paulo, o custo do segundo fotógrafo varia conforme a duração da cobertura e a experiência do profissional adicional — valor sob consulta. Alguns pacotes mais completos já incluem o segundo fotógrafo. Solicite orçamento pelo WhatsApp para saber as opções disponíveis.',
       },
       {
         question: 'Um casamento pequeno realmente precisa de segundo fotógrafo?',
@@ -1819,7 +1819,7 @@ export const posts: Post[] = [
       {
         question: 'O pré-wedding tem custo adicional?',
         answer:
-          'Geralmente sim — é cobrado à parte ou incluso em pacotes mais completos. O valor costuma variar entre R$ 1.200 e R$ 4.000 em São Paulo, dependendo da experiência do fotógrafo, da duração da sessão e se há deslocamento envolvido. Em negociações de pacotes maiores, muitos fotógrafos oferecem o pré-wedding com desconto ou como cortesia.',
+          'Geralmente sim — é cobrado à parte ou incluso em pacotes mais completos. O valor varia conforme a duração da sessão, o local e o deslocamento envolvido — sob consulta. Em pacotes maiores, muitos fotógrafos oferecem o pré-wedding com desconto ou como cortesia.',
       },
       {
         question: 'As fotos do pré-wedding ficam diferentes das do casamento?',
@@ -1926,7 +1926,7 @@ export const posts: Post[] = [
       {
         question: 'Qual custa mais: fotógrafo ou videógrafo?',
         answer:
-          'Em geral, a filmagem tende a ser igual ou mais cara do que a fotografia, especialmente quando envolve edição de vídeo com cor, trilha sonora e exportação em alta qualidade. Em São Paulo, pacotes de filmagem de casamento costumam variar entre R$ 4.000 e R$ 15.000, dependendo do nível do profissional e dos produtos entregues (teaser, filme completo, highlights).',
+          'Em geral, a filmagem tende a ser igual ou mais cara do que a fotografia, especialmente quando envolve edição de vídeo com cor, trilha sonora e exportação em alta qualidade. O investimento varia conforme o nível do profissional e os produtos entregues (teaser, filme completo, highlights) — sob consulta.',
       },
       {
         question: 'Se o orçamento for limitado, devo priorizar foto ou vídeo?',
@@ -2050,7 +2050,7 @@ export const posts: Post[] = [
       {
         question: 'O álbum impresso é obrigatório nos pacotes?',
         answer:
-          'Não — geralmente é um item opcional ou exclusivo dos pacotes mais completos. Álbuns fine art (com papel de alta gramatura, capa personalizada e encadernação artesanal) têm produção cara e custam entre R$ 1.500 e R$ 5.000 à parte. São um produto incrível para guardar, mas não são essenciais para quem tem boa estrutura de armazenamento digital.',
+          'Não — geralmente é um item opcional ou exclusivo dos pacotes mais completos. Álbuns fine art (com papel de alta gramatura, capa personalizada e encadernação artesanal) têm produção especializada com valor sob consulta. São um produto incrível para guardar, mas não são essenciais para quem tem boa estrutura de armazenamento digital.',
       },
       {
         question: 'Por quanto tempo as fotos ficam disponíveis na galeria online?',
@@ -2174,7 +2174,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa adicionar drone à cobertura fotográfica do casamento?',
         answer:
-          'Em São Paulo, o serviço de drone para casamentos costuma custar entre R$ 800 e R$ 2.500 adicionais, dependendo da duração do voo, do número de locações e se o piloto é da equipe do fotógrafo ou um profissional terceirizado. Pacotes que incluem vídeo editado com as imagens aéreas costumam ter valores mais altos.',
+          'Em São Paulo, o drone para casamentos é cobrado conforme a duração do voo, o número de locações e se o piloto é da equipe do fotógrafo ou terceirizado — valor sob consulta. Solicite orçamento pelo WhatsApp informando o local do evento para verificar viabilidade de voo.',
       },
       {
         question: 'O fotógrafo principal também opera o drone?',
@@ -2346,7 +2346,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um álbum de casamento em São Paulo?',
         answer:
-          'O valor varia conforme tamanho, número de spreads e tipo de acabamento. Em São Paulo, álbuns fine art costumam custar entre R$ 1.500 e R$ 5.000 — modelos maiores (30x30cm ou 40x30cm) com mais páginas e capa personalizada ficam na faixa mais alta. Álbuns mais simples com papel fotográfico convencional podem ser encontrados a partir de R$ 600.',
+          'O valor varia conforme tamanho, número de spreads e tipo de acabamento — sob consulta. Para saber as opções disponíveis nos pacotes de Ivan Dias, solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'Quais tipos de impressão o fotógrafo costuma oferecer?',
@@ -2509,15 +2509,15 @@ export const posts: Post[] = [
       },
       {
         h2: 'Quanto custa fotografar um casamento em Sorocaba',
-        content: '<p>Para eventos em Sorocaba, Ivan Dias inclui taxa de deslocamento no orçamento — geralmente entre R$ 300 e R$ 500, dependendo da data e do horário de retorno. Em casamentos que se estendem até a madrugada, pode ser necessário incluir hospedagem no pacote. Tudo é detalhado no contrato antes da confirmação.</p>',
+        content: '<p>Para eventos em Sorocaba, Ivan Dias inclui taxa de deslocamento no orçamento. Em casamentos que se estendem até a madrugada, pode ser necessário incluir hospedagem no pacote. Tudo é detalhado no contrato antes da confirmação. Valores sob consulta — solicite orçamento pelo WhatsApp.</p>',
         table: {
-          caption: 'Faixas de mercado — Sorocaba (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Deslocamento'],
+          caption: 'Formatos de cobertura — Sorocaba',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', '+ R$ 300–R$ 500'],
-            ['Casamento em buffet Welucci', '8–10h', 'R$ 6.000–R$ 12.000', '+ R$ 300–R$ 500'],
-            ['Casamento em fazenda', '8–10h', 'R$ 5.500–R$ 11.000', '+ R$ 300–R$ 500'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', '+ R$ 400–R$ 600'],
+            ['Civil + recepção', '4–6h', 'sob consulta'],
+            ['Casamento em buffet Welucci', '8–10h', 'sob consulta'],
+            ['Casamento em fazenda', '8–10h', 'sob consulta'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta'],
           ],
         },
       },
@@ -2531,7 +2531,7 @@ export const posts: Post[] = [
       {
         question: 'Vale trazer fotógrafo de SP para casar em Sorocaba?',
         answer:
-          'Sim — a diferença de portfólio e experiência é significativa. O custo de deslocamento (R$ 300–R$ 500) é pequeno frente à diferença de resultado. Muitos casais de Sorocaba optam por fotógrafos da capital exatamente por isso.',
+          'Sim — a diferença de portfólio e experiência é significativa. O custo de deslocamento é incluído no orçamento e costuma ser pequeno frente à diferença de resultado. Muitos casais de Sorocaba optam por fotógrafos da capital exatamente por isso.',
       },
       {
         question: 'Qual a melhor rota de SP para Sorocaba em dia de casamento?',
@@ -2551,7 +2551,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Sorocaba?',
         answer:
-          'Para casamentos em buffet com 8 a 10 horas, o pacote fica entre R$ 6.000 e R$ 12.000 + deslocamento (R$ 300–R$ 500). Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
+          'Os valores são sob consulta conforme o formato e a duração do evento — deslocamento incluso no orçamento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
     ],
   },
@@ -2579,7 +2579,7 @@ export const posts: Post[] = [
       {
         question: 'Vale a pena trazer um fotógrafo de São Paulo para um casamento em Campinas?',
         answer:
-          'Sim, especialmente se você tem um estilo específico em mente que encontrou em um profissional paulistano. Campinas fica a cerca de 90 km da capital pela Rodovia Anhanguera, um deslocamento relativamente simples. A taxa de deslocamento costuma variar entre R$ 300 e R$ 700, dependendo do profissional.',
+          'Sim, especialmente se você tem um estilo específico em mente que encontrou em um profissional paulistano. Campinas fica a cerca de 90 km da capital pela Rodovia Anhanguera — deslocamento incluído no orçamento sob consulta.',
       },
       {
         question: 'Campinas tem boas locações para ensaio pré-wedding?',
@@ -2622,7 +2622,7 @@ export const posts: Post[] = [
       {
         question: 'Vale trazer fotógrafo de São Paulo para um casamento em Santos?',
         answer:
-          'Sim — Santos fica a cerca de 80 km da capital pela Via Anchieta ou Imigrantes. Muitos casais optam por fotógrafos da capital por terem encontrado um estilo específico. A taxa de deslocamento varia entre R$ 300 e R$ 600, e em eventos noturnos pode ser necessária hospedagem, especialmente no fim de semana com trânsito intenso na descida da serra.',
+          'Sim — Santos fica a cerca de 80 km da capital pela Via Anchieta ou Imigrantes. Muitos casais optam por fotógrafos da capital por terem encontrado um estilo específico. Deslocamento e eventual hospedagem são incluídos no orçamento sob consulta.',
       },
       {
         question: 'Casamentos na praia têm alguma particularidade fotográfica?',
@@ -2701,13 +2701,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento em Guarulhos',
         content: '<p>Os valores abaixo são referência para o mercado atual de Guarulhos. Para entender o que cada faixa inclui em horas, álbum e entregáveis, consulte o guia completo de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Guarulhos (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — Guarulhos',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', 'Sem segundo fotógrafo'],
-            ['Casamento em buffet médio', '8–10h', 'R$ 5.500–R$ 10.000', 'Segundo fotógrafo opcional'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', 'Com segundo fotógrafo'],
-            ['Chácara / espaço ao ar livre', '8–10h', 'R$ 5.500–R$ 11.000', 'Drone a confirmar (GRU)'],
+            ['Civil + recepção', '4–6h', 'sob consulta', 'Sem segundo fotógrafo'],
+            ['Casamento em buffet médio', '8–10h', 'sob consulta', 'Segundo fotógrafo opcional'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
+            ['Chácara / espaço ao ar livre', '8–10h', 'sob consulta', 'Drone a confirmar (GRU)'],
           ],
         },
       },
@@ -2805,13 +2805,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento em Santo André',
         content: '<p>Os valores abaixo são referência para o mercado atual de Santo André e ABCDM. Para análise completa do que cada faixa inclui, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Santo André e ABCDM (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — Santo André e ABCDM',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', 'Sem segundo fotógrafo'],
-            ['Casamento em buffet', '8–10h', 'R$ 5.500–R$ 10.000', 'Segundo fotógrafo opcional'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', 'Com segundo fotógrafo'],
-            ['Cobertura ABCDM combinada', '8–12h', 'R$ 5.500–R$ 14.000', 'Sem taxa de deslocamento'],
+            ['Civil + recepção', '4–6h', 'sob consulta', 'Sem segundo fotógrafo'],
+            ['Casamento em buffet', '8–10h', 'sob consulta', 'Segundo fotógrafo opcional'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
+            ['Cobertura ABCDM combinada', '8–12h', 'sob consulta', 'Sem taxa de deslocamento'],
           ],
         },
       },
@@ -2848,7 +2848,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Santo André?',
         answer:
-          'Para casamentos em buffet com 8 a 10 horas de cobertura, a faixa fica entre R$ 5.500 e R$ 10.000. Para coberturas de 4 a 6 horas (civil + recepção), o ponto de partida é R$ 3.200. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
       {
         question: 'Os casamentos em Santo André têm alguma característica especial?',
@@ -2935,7 +2935,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende Mogi das Cruzes?',
         answer:
-          'Sim — Mogi fica a cerca de 60 km da capital pelo Corredor Ayrton Senna / Rodovia Índio Tibiriçá. O deslocamento é tranquilo em condições normais, mas o fotógrafo deve sair com boa antecedência nos fins de semana. A taxa de deslocamento geralmente varia entre R$ 200 e R$ 500.',
+          'Sim — Mogi fica a cerca de 60 km da capital pelo Corredor Ayrton Senna / Rodovia Índio Tibiriçá. O deslocamento é tranquilo em condições normais, mas o fotógrafo deve sair com boa antecedência nos fins de semana. Taxa de deslocamento sob consulta — incluída no orçamento.',
       },
       {
         question: 'Como é a luz para fotografia em Mogi das Cruzes?',
@@ -3089,13 +3089,13 @@ export const posts: Post[] = [
         h2: 'Logística desde São Paulo e quanto custa',
         content: '<p>Jundiaí fica a 60–70 km de São Paulo pelas rodovias Anhanguera (SP-330) ou Bandeirantes (SP-348). Em sábados de manhã o trajeto leva 45–55 minutos; à tarde pode estender para 1h20–1h45. Vinhedo fica a mais 15 minutos de Jundiaí na direção de Campinas. Ivan Dias inclui taxa de deslocamento no orçamento para toda a região de Jundiaí/Vinhedo.</p>',
         table: {
-          caption: 'Faixas de mercado — Jundiaí e Vinhedo (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote', 'Deslocamento'],
+          caption: 'Formatos de cobertura — Jundiaí e Vinhedo',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', '+ R$ 200–R$ 400'],
-            ['Casamento Welucci Kratos', '8–10h', 'R$ 6.000–R$ 12.000', '+ R$ 200–R$ 400'],
-            ['Casamento em vinícula / fazenda', '8–10h', 'R$ 5.500–R$ 11.000', '+ R$ 200–R$ 400'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', '+ R$ 300–R$ 500'],
+            ['Civil + recepção', '4–6h', 'sob consulta'],
+            ['Casamento Welucci Kratos', '8–10h', 'sob consulta'],
+            ['Casamento em vinícula / fazenda', '8–10h', 'sob consulta'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta'],
           ],
         },
       },
@@ -3114,7 +3114,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende Jundiaí e Vinhedo?',
         answer:
-          'Sim — Jundiaí fica a 60 km da capital pela Anhanguera ou Bandeirantes. A taxa de deslocamento varia de R$ 200 a R$ 400 dependendo do horário de retorno. Ivan Dias atende a região regularmente.',
+          'Sim — Jundiaí fica a 60 km da capital pela Anhanguera ou Bandeirantes. Taxa de deslocamento incluída no orçamento sob consulta. Ivan Dias atende a região regularmente.',
       },
       {
         question: 'A Serra do Japi é boa para pré-wedding?',
@@ -3129,7 +3129,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Jundiaí ou Vinhedo?',
         answer:
-          'Para casamentos com 8 a 10 horas de cobertura, a faixa fica entre R$ 5.500 e R$ 12.000 + deslocamento (R$ 200–R$ 400). Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
+          'Os valores são sob consulta conforme o formato e a duração do evento — deslocamento incluído no orçamento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
     ],
   },
@@ -3152,7 +3152,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende Suzano sem dificuldade?',
         answer:
-          'Sim — Suzano fica a cerca de 50 km da capital pelo Corredor Ayrton Senna, um dos acessos mais rápidos do estado. Nos fins de semana, o trânsito é bastante tranquilo e o deslocamento leva em média 45 minutos. A taxa de deslocamento costuma ser acessível, entre R$ 150 e R$ 400.',
+          'Sim — Suzano fica a cerca de 50 km da capital pelo Corredor Ayrton Senna, um dos acessos mais rápidos do estado. Nos fins de semana, o trânsito é bastante tranquilo e o deslocamento leva em média 45 minutos. Taxa de deslocamento incluída no orçamento sob consulta.',
       },
       {
         question: 'A região do Alto Tietê tem particularidades fotográficas?',
@@ -3243,7 +3243,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende Atibaia facilmente?',
         answer:
-          'Sim — Atibaia é uma das cidades fora da capital mais frequentemente atendidas por fotógrafos paulistanos. A Rodovia Dom Pedro I permite um acesso rápido e confortável. Muitos profissionais já têm portfólio de casamentos em Atibaia e cobram taxa de deslocamento entre R$ 200 e R$ 500.',
+          'Sim — Atibaia é uma das cidades fora da capital mais frequentemente atendidas por fotógrafos paulistanos. A Rodovia Dom Pedro I permite um acesso rápido e confortável. Taxa de deslocamento incluída no orçamento sob consulta.',
       },
       {
         question: 'Como as flores de Atibaia aparecem nas fotos de casamento?',
@@ -3329,7 +3329,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo ou Campinas atende Indaiatuba?',
         answer:
-          'Ambos atendem com facilidade. A cidade fica praticamente equidistante das duas capitais regionais, o que dá ao casal acesso a um mercado fotográfico bastante amplo. Fotógrafos de São Paulo costumam cobrar taxa de deslocamento entre R$ 400 e R$ 700; profissionais de Campinas geralmente têm taxas menores para Indaiatuba.',
+          'Ambos atendem com facilidade. A cidade fica praticamente equidistante das duas capitais regionais, o que dá ao casal acesso a um mercado fotográfico bastante amplo. Taxas de deslocamento de SP ou Campinas são incluídas no orçamento sob consulta.',
       },
       {
         question: 'Qual a melhor época para casar em Indaiatuba?',
@@ -3420,7 +3420,7 @@ export const posts: Post[] = [
       {
         question: 'O custo do fotógrafo em Ilhabela é muito maior?',
         answer:
-          'Sim — além da taxa de deslocamento, há o custo da travessia de balsa, da hospedagem (quase sempre necessária) e do tempo extra de deslocamento. Esses custos adicionais costumam variar entre R$ 800 e R$ 2.000, dependendo da duração do evento e da distância percorrida na ilha. Mas para um casamento num paraíso como Ilhabela, muitos casais consideram totalmente justificado.',
+          'Sim — além do deslocamento, há o custo da travessia de balsa e da hospedagem (quase sempre necessária). Esses custos adicionais são detalhados no orçamento sob consulta. Para um casamento em Ilhabela, muitos casais consideram totalmente justificado.',
       },
       {
         question: 'Qual a melhor época para casar em Ilhabela?',
@@ -3458,7 +3458,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende Piracicaba?',
         answer:
-          'Sim — Piracicaba fica a cerca de 160 km de São Paulo pela Rodovia do Açúcar (SP-308) ou pela Anhanguera, com acesso relativamente tranquilo. Para eventos à noite, a hospedagem quase sempre é necessária. A taxa de deslocamento costuma variar entre R$ 400 e R$ 800, dependendo do profissional.',
+          'Sim — Piracicaba fica a cerca de 160 km de São Paulo pela Rodovia do Açúcar (SP-308) ou pela Anhanguera, com acesso relativamente tranquilo. Para eventos à noite, a hospedagem quase sempre é necessária. Deslocamento e hospedagem incluídos no orçamento sob consulta.',
       },
       {
         question: 'A identidade universitária de Piracicaba influencia os casamentos?',
@@ -3523,13 +3523,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento em São Bernardo',
         content: '<p>Os valores abaixo refletem o mercado atual de São Bernardo e ABCDM. Para análise detalhada, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — São Bernardo do Campo (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — São Bernardo do Campo',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', 'Sem segundo fotógrafo'],
-            ['Casamento em buffet', '8–10h', 'R$ 5.500–R$ 10.000', 'Segundo fotógrafo opcional'],
-            ['Casamento em chácara (Riacho Grande)', '8–10h', 'R$ 5.500–R$ 11.000', 'Drone disponível'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', 'Com segundo fotógrafo'],
+            ['Civil + recepção', '4–6h', 'sob consulta', 'Sem segundo fotógrafo'],
+            ['Casamento em buffet', '8–10h', 'sob consulta', 'Segundo fotógrafo opcional'],
+            ['Casamento em chácara (Riacho Grande)', '8–10h', 'sob consulta', 'Drone disponível'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
           ],
         },
       },
@@ -3567,7 +3567,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em São Bernardo?',
         answer:
-          'Para casamentos em buffet com 8 a 10 horas, a faixa fica entre R$ 5.500 e R$ 10.000. Para chácaras em Riacho Grande com drone, entre R$ 5.500 e R$ 11.000. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
     ],
   },
@@ -3600,7 +3600,7 @@ export const posts: Post[] = [
       {
         question: 'Como funciona a logística do fotógrafo em Trancoso?',
         answer:
-          'Trancoso fica a cerca de 500 km de Salvador, com acesso por voo para Porto Seguro + 1 hora de carro. O fotógrafo precisa de passagem aérea, hospedagem (geralmente 2 a 3 noites) e diária de trabalho diferenciada para destinos. O custo adicional de deslocamento costuma variar entre R$ 3.000 e R$ 8.000, dependendo da época e da duração da estadia.',
+          'Trancoso fica a cerca de 500 km de Salvador, com acesso por voo para Porto Seguro + 1 hora de carro. O fotógrafo precisa de passagem aérea, hospedagem (geralmente 2 a 3 noites) e diária diferenciada para destinos. Custos adicionais de deslocamento incluídos no orçamento sob consulta.',
       },
       {
         question: 'Qual a melhor época para fotografar casamentos em Trancoso?',
@@ -3681,7 +3681,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende São José dos Campos?',
         answer:
-          'Sim — SJC fica a cerca de 90 km da capital pela Rodovia Presidente Dutra, um dos acessos mais rápidos do estado. O deslocamento leva em média 1h a 1h30, dependendo do tráfego. Muitos fotógrafos paulistanos têm portfólio de casamentos em SJC e cobram taxa de deslocamento entre R$ 200 e R$ 600.',
+          'Sim — SJC fica a cerca de 90 km da capital pela Rodovia Presidente Dutra, um dos acessos mais rápidos do estado. O deslocamento leva em média 1h a 1h30, dependendo do tráfego. Taxa de deslocamento incluída no orçamento sob consulta.',
       },
       {
         question: 'A identidade tecnológica de SJC influencia o perfil dos casamentos?',
@@ -3764,13 +3764,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento em Mairiporã',
         content: '<p>Casamentos em chácaras de Mairiporã tendem a ter coberturas mais longas pelo ritmo do evento. Os valores abaixo são referência para 2025–2026. Para análise completa, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Mairiporã e Serra da Cantareira (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — Mairiporã e Serra da Cantareira',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Mini wedding / intimista', '4–6h', 'R$ 4.500–R$ 8.000', 'Até 80 convidados'],
-            ['Casamento em chácara', '8–10h', 'R$ 5.500–R$ 11.000', 'Drone disponível na região'],
-            ['Casamento em buffet (Callegari)', '8–10h', 'R$ 5.500–R$ 10.000', 'Segundo fotógrafo opcional'],
-            ['Casamento grande (150+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', 'Com segundo fotógrafo'],
+            ['Mini wedding / intimista', '4–6h', 'sob consulta', 'Até 80 convidados'],
+            ['Casamento em chácara', '8–10h', 'sob consulta', 'Drone disponível na região'],
+            ['Casamento em buffet (Callegari)', '8–10h', 'sob consulta', 'Segundo fotógrafo opcional'],
+            ['Casamento grande (150+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
           ],
         },
       },
@@ -3808,7 +3808,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Mairiporã?',
         answer:
-          'Para casamentos em chácara com 8 a 10 horas de cobertura, a faixa fica entre R$ 5.500 e R$ 11.000. Para mini weddings de 4 a 6 horas, entre R$ 4.500 e R$ 8.000. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
     ],
   },
@@ -3879,7 +3879,7 @@ export const posts: Post[] = [
       {
         question: 'Vale a pena pagar taxa de deslocamento para trazer fotógrafo de outra cidade?',
         answer:
-          'Na maioria das vezes, sim. A taxa de deslocamento para cidades próximas costuma variar entre R$ 200 e R$ 800 — um valor pequeno dentro do orçamento total do casamento. Se você encontrou um fotógrafo com portfólio e estilo que te emocionam, e ele fica em outra cidade, não deixe o frete te impedir de contratá-lo.',
+          'Na maioria das vezes, sim. A taxa de deslocamento para cidades próximas é incluída no orçamento — um valor pequeno dentro do orçamento total do casamento. Se você encontrou um fotógrafo com portfólio e estilo que te emocionam, e ele fica em outra cidade, não deixe o frete te impedir de contratá-lo.',
       },
       {
         question: 'O que avaliar além da localização ao escolher fotógrafo de casamento?',
@@ -4165,7 +4165,7 @@ export const posts: Post[] = [
       {
         question: 'Qual o preço médio de um fotógrafo de casamento em São Paulo em 2026?',
         answer:
-          'Em 2026, os pacotes de fotografia de casamento em SP variam de R$ 2.500 (cobertura básica, um fotógrafo, entrega digital) a R$ 20.000 ou mais (pacote completo com dois fotógrafos, dois cinegrafistas, álbum premium, drone e Same Day Edit). O valor médio para uma cobertura completa de qualidade fica entre R$ 6.000 e R$ 12.000.',
+          'Os valores de fotografia de casamento em SP variam conforme o pacote e o perfil do profissional. Para saber o investimento nos pacotes de Ivan Dias, solicite orçamento personalizado pelo WhatsApp.',
       },
       {
         question: 'O que está incluso no pacote completo de fotógrafo de casamento?',
@@ -4208,12 +4208,12 @@ export const posts: Post[] = [
       {
         question: 'Drone e Same Day Edit fazem parte da cobertura completa de casamento?',
         answer:
-          'Normalmente não. Drone e Same Day Edit são considerados adicionais e cobrados separadamente. O drone exige autorização da ANAC e piloto habilitado. O Same Day Edit é um vídeo editado e exibido ainda durante a festa — um diferencial poderoso, mas com custo adicional de R$ 1.500 a R$ 3.000.',
+          'Normalmente não. Drone e Same Day Edit são adicionais cobrados separadamente. O drone exige autorização da ANAC e piloto habilitado. O Same Day Edit é um vídeo editado e exibido ainda durante a festa — diferencial poderoso com valor sob consulta.',
       },
       {
         question: 'Quantas horas dura uma cobertura completa de casamento em SP?',
         answer:
-          'Uma cobertura completa dura em média 10 a 14 horas, desde o making of da noiva até o encerramento da festa. Casamentos mais longos ou com cerimônia e festa em locais diferentes podem exigir horas extras, que geralmente são cobradas separadamente (entre R$ 300 e R$ 600 por hora extra por fotógrafo).',
+          'Uma cobertura completa dura em média 10 a 14 horas, desde o making of da noiva até o encerramento da festa. Casamentos mais longos podem exigir horas extras, cobradas separadamente com valor sob consulta.',
       },
       {
         question: 'Dois fotógrafos são realmente necessários no casamento?',
@@ -4289,7 +4289,7 @@ export const posts: Post[] = [
       {
         question: 'Fotografia autoral de casamento é mais cara?',
         answer:
-          'Em geral, sim. Fotógrafos com estilo autoral reconhecido investem anos desenvolvendo técnica, olhar e identidade visual. Esse posicionamento de nicho se reflete no preço — e no resultado. Em SP, fotógrafos autorais experientes cobram entre R$ 8.000 e R$ 20.000 por cobertura completa.',
+          'Em geral, sim. Fotógrafos com estilo autoral reconhecido investem anos desenvolvendo técnica, olhar e identidade visual. Esse posicionamento de nicho se reflete no preço — e no resultado. Valores sob consulta conforme o perfil do profissional e do evento.',
       },
       {
         question: 'Como saber se o estilo autoral do fotógrafo combina com meu casamento?',
@@ -4360,7 +4360,7 @@ export const posts: Post[] = [
       {
         question: 'O filme de casamento em 4K vale a pena?',
         answer:
-          'Sim, especialmente para casamentos com orçamento mais alto. O vídeo em 4K oferece qualidade de imagem superior, ideal para exibição em telas grandes e futuras gerações de TVs. A diferença de preço em relação ao Full HD costuma ser de R$ 500 a R$ 1.500, dependendo do estúdio.',
+          'Sim, especialmente para casamentos com orçamento mais alto. O vídeo em 4K oferece qualidade de imagem superior, ideal para exibição em telas grandes e futuras gerações de TVs. Diferença de investimento em relação ao Full HD sob consulta conforme o estúdio.',
       },
       {
         question: 'Fotógrafo e cinegrafista disputam espaço durante o casamento?',
@@ -4566,7 +4566,7 @@ export const posts: Post[] = [
       {
         question: 'Pacote de fotografia de mini wedding é mais barato que casamento completo?',
         answer:
-          'Geralmente sim, mas não proporcionalmente. Um mini wedding com 5 horas de cobertura custa menos que um casamento de 12 horas, mas o custo por hora pode ser similar, pois o fotógrafo tem os mesmos custos fixos de equipamento, edição e deslocamento. Em média, pacotes de mini wedding variam de R$ 3.000 a R$ 8.000 em SP.',
+          'Geralmente sim, mas não proporcionalmente. Um mini wedding com 5 horas de cobertura custa menos que um casamento de 12 horas, mas o custo por hora pode ser similar, pois o fotógrafo tem os mesmos custos fixos de equipamento, edição e deslocamento. Valores sob consulta — solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'Quais espaços em SP são melhores para mini wedding com boas fotos?',
@@ -4604,7 +4604,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa contratar fotógrafo só para casamento civil em SP?',
         answer:
-          'Sessões focadas em casamento civil costumam ter pacotes menores, de 2 a 4 horas, com valor entre R$ 1.200 e R$ 3.500 em SP, dependendo do fotógrafo e do que está incluso (entrega digital, álbum). Alguns fotógrafos combinam o civil com um ensaio externo na mesma tarde.',
+          'Sessões focadas em casamento civil costumam ter pacotes menores, de 2 a 4 horas. O investimento varia conforme o fotógrafo e o que está incluso (entrega digital, álbum) — sob consulta. Alguns fotógrafos combinam o civil com um ensaio externo na mesma tarde.',
       },
       {
         question: 'É possível fazer ensaio de casal antes ou depois do cartório em SP?',
@@ -4632,7 +4632,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um ensaio pré-wedding em São Paulo?',
         answer:
-          'Em SP, os preços variam de R$ 1.200 a R$ 4.500, dependendo do fotógrafo, das horas de sessão, da locação e dos produtos inclusos (álbum, fotos tratadas, vídeo). Fotógrafos com posicionamento premium cobram entre R$ 2.500 e R$ 5.000 por sessão completa.',
+          'Em SP, o investimento varia conforme o fotógrafo, as horas de sessão, a locação e os produtos inclusos (álbum, fotos tratadas, vídeo) — sob consulta. Solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'Onde fazer pré-wedding em São Paulo: quais são as melhores locações?',
@@ -4675,7 +4675,7 @@ export const posts: Post[] = [
       {
         question: 'O fotógrafo precisa se deslocar até a praia? Há taxa adicional?',
         answer:
-          'Sim, o deslocamento até o litoral paulista geralmente implica custo adicional: combustível, pedágio e hospedagem do fotógrafo se a sessão for em Ubatuba ou Ilhabela. Para Guarujá e Litoral Sul, a taxa costuma ser mais acessível, entre R$ 200 e R$ 600.',
+          'Sim, o deslocamento até o litoral paulista geralmente implica custo adicional: combustível, pedágio e eventualmente hospedagem. Esses custos são incluídos no orçamento sob consulta — solicite informando a cidade do ensaio.',
       },
     ],
   },
@@ -4731,7 +4731,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa contratar fotógrafo para bodas de ouro em SP?',
         answer:
-          'Pacotes de ensaio para bodas de ouro em SP variam de R$ 1.500 a R$ 5.000, dependendo da duração, locação, produtos inclusos (álbum, quadros) e do fotógrafo. Para festas de bodas com cobertura completa, o valor se aproxima de um pacote de casamento.',
+          'O investimento em ensaio para bodas varia conforme a duração, locação e produtos inclusos (álbum, quadros) — sob consulta. Para festas de bodas com cobertura completa, o valor se aproxima de um pacote de casamento. Solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'Qual locação é boa para fotos de bodas de ouro em SP?',
@@ -4884,7 +4884,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa o Same Day Edit em São Paulo?',
         answer:
-          'Em SP, o Same Day Edit é cobrado como adicional ao pacote de vídeo, variando de R$ 1.500 a R$ 3.000. O valor inclui a equipe de edição presente no evento e o arquivo final do vídeo entregue após o casamento.',
+          'Em SP, o Same Day Edit é cobrado como adicional ao pacote de vídeo — valor sob consulta. Inclui a equipe de edição presente no evento e o arquivo final do vídeo entregue após o casamento.',
       },
       {
         question: 'O Same Day Edit substitui o filme de casamento completo?',
@@ -5220,12 +5220,12 @@ export const posts: Post[] = [
       {
         question: 'O preço do pré-wedding inclui álbum impresso?',
         answer:
-          'Depende do pacote. Alguns fotógrafos incluem álbum no pré-wedding, outros entregam apenas as fotos digitais tratadas. Álbuns adicionam entre R$ 800 e R$ 3.000 ao valor, dependendo do tamanho e da qualidade de impressão. Pergunte sempre o que está incluso antes de comparar preços.',
+          'Depende do pacote. Alguns fotógrafos incluem álbum no pré-wedding, outros entregam apenas as fotos digitais tratadas. Álbuns têm valor adicional sob consulta conforme tamanho e qualidade de impressão. Pergunte sempre o que está incluso antes de comparar preços.',
       },
       {
         question: 'É mais caro fazer pré-wedding fora de São Paulo?',
         answer:
-          'Sim. Sessões em outras cidades ou na praia geralmente incluem taxa de deslocamento e hospedagem do fotógrafo, adicionando R$ 300 a R$ 1.500 ao custo, dependendo da distância. Algumas pessoas preferem ir ao litoral (Guarujá, Ubatuba) pela beleza das imagens, mesmo com o custo adicional.',
+          'Sim. Sessões em outras cidades ou na praia geralmente incluem taxa de deslocamento e eventualmente hospedagem — incluídos no orçamento sob consulta. Algumas pessoas preferem ir ao litoral (Guarujá, Ubatuba) pela beleza das imagens, mesmo com o custo adicional.',
       },
       {
         question: 'Faz diferença contratar o mesmo fotógrafo do casamento para o pré-wedding?',
@@ -5367,7 +5367,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um after session (pós-wedding) em São Paulo?',
         answer:
-          'Os preços de after session em SP são semelhantes aos do pré-wedding: de R$ 1.200 a R$ 4.500, dependendo do fotógrafo, duração e locação. Casais que já contrataram o mesmo fotógrafo para o casamento costumam ter condições especiais de preço para o pós-wedding.',
+          'O investimento em after session é semelhante ao do pré-wedding — sob consulta conforme fotógrafo, duração e locação. Casais que já contrataram o mesmo fotógrafo para o casamento costumam ter condições especiais.',
       },
     ],
   },
@@ -5461,7 +5461,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa ensaio gestante em SP?',
         answer:
-          'Ensaios gestantes em SP variam de R$ 900 a R$ 3.500, dependendo do fotógrafo, duração, locação (estúdio ou externo) e produtos inclusos. Fotógrafos que também fotografam casamentos geralmente têm pacotes de ensaio gestante bem estruturados.',
+          'O investimento em ensaio gestante varia conforme fotógrafo, duração, locação (estúdio ou externo) e produtos inclusos — sob consulta. Fotógrafos que também fotografam casamentos geralmente têm pacotes de ensaio gestante bem estruturados.',
       },
       {
         question: 'Ensaio gestante pode ser feito em estúdio ou só em locação externa?',
@@ -5489,7 +5489,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um álbum de casamento de qualidade em SP?',
         answer:
-          'Álbuns de qualidade para casamento em SP variam de R$ 800 (fotolivro básico) a R$ 6.000 (álbum FineArt 40x40 cm com capa personalizada e estojo). Álbuns flush mount de 30x30 cm com 60 a 100 páginas custam entre R$ 2.000 e R$ 4.000. O preço depende do tamanho, número de páginas e qualidade dos materiais.',
+          'Álbuns de qualidade para casamento em SP variam conforme o tipo (fotolivro, fine art, flush mount), o tamanho e a quantidade de páginas — sob consulta. Para saber as opções disponíveis nos pacotes de Ivan Dias, solicite orçamento pelo WhatsApp.',
       },
       {
         question: 'É melhor incluir o álbum no pacote do fotógrafo ou comprar separado?',
@@ -5499,7 +5499,7 @@ export const posts: Post[] = [
       {
         question: 'Mini-álbum para família: o que é e vale a pena?',
         answer:
-          'Mini-álbuns são versões menores (15x15 ou 20x20 cm) do álbum principal, com seleção dos melhores momentos, geralmente presenteados para os pais dos noivos. São um gesto muito emotivo e valorizado pelas famílias. O custo adicional por mini-álbum varia de R$ 300 a R$ 800, dependendo do tamanho e acabamento.',
+          'Mini-álbuns são versões menores (15x15 ou 20x20 cm) do álbum principal, geralmente presenteados para os pais dos noivos. São um gesto muito emotivo e valorizado pelas famílias. Custo adicional sob consulta conforme tamanho e acabamento.',
       },
     ],
   },
@@ -5711,13 +5711,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa um casamento na Vila Olímpia',
         content: '<p>Os valores abaixo refletem o mercado atual da região para espaços e fotografia de casamento. Para entender o que cada faixa fotográfica inclui em termos de horas, número de fotos e entregáveis, consulte o guia completo de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>. Para cerimônias civis rápidas, o guia sobre <a href="/blog/quanto-custa-fotografo-casamento-2-horas/">cobertura fotográfica por 2 horas</a> também é relevante para o perfil do bairro.</p>',
         table: {
-          caption: 'Faixas de mercado — Vila Olímpia e região (2025–2026)',
-          headers: ['Tipo de espaço', 'Capacidade', 'Custo do espaço/buffet', 'Pacote fotográfico'],
+          caption: 'Perfil de espaços — Vila Olímpia e região',
+          headers: ['Tipo de espaço', 'Capacidade', 'Pacote fotográfico'],
           rows: [
-            ['Rooftop corporativo', 'até 80 pax', 'R$ 12.000–R$ 25.000', 'R$ 5.500–R$ 12.000'],
-            ['Salão/hotel grande porte', '80–300 pax', 'R$ 20.000–R$ 50.000', 'R$ 6.500–R$ 15.000'],
-            ['Restaurante exclusivo', 'até 60 pax', 'R$ 8.000–R$ 18.000', 'R$ 4.500–R$ 9.000'],
-            ['Civil + jantar intimista', 'até 40 pax', 'R$ 3.000–R$ 8.000', 'R$ 3.200–R$ 6.000'],
+            ['Rooftop corporativo', 'até 80 pax', 'sob consulta'],
+            ['Salão/hotel grande porte', '80–300 pax', 'sob consulta'],
+            ['Restaurante exclusivo', 'até 60 pax', 'sob consulta'],
+            ['Civil + jantar intimista', 'até 40 pax', 'sob consulta'],
           ],
         },
       },
@@ -5780,7 +5780,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento na Vila Olímpia?',
         answer:
-          'Os pacotes para casamentos na Vila Olímpia partem de R$ 3.200. Para eventos em rooftops ou salões corporativos de maior porte, o pacote costuma incluir segundo fotógrafo, elevando a faixa para R$ 7.000 a R$ 12.000. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do espaço e do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
       {
         question: 'O Parque do Povo é bom para pré-wedding?',
@@ -5836,13 +5836,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento no Brooklin',
         content: '<p>Os valores abaixo são referência para o mercado atual do Brooklin e adjacências. Para casamentos civis ou mini weddings com menos horas de cobertura, consulte também o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Brooklin e região (2025–2026)',
-          headers: ['Formato do casamento', 'Horas de cobertura', 'Faixa do pacote fotográfico'],
+          caption: 'Formatos de cobertura — Brooklin e região',
+          headers: ['Formato do casamento', 'Horas de cobertura', 'Investimento'],
           rows: [
-            ['Civil + jantar intimista', '2–4h', 'R$ 3.200–R$ 5.500'],
-            ['Mini wedding (até 50 pax)', '4–6h', 'R$ 4.500–R$ 8.000'],
-            ['Casamento médio (até 120 pax)', '8–10h', 'R$ 6.000–R$ 12.000'],
-            ['Casamento com segundo fotógrafo', '8–10h', 'R$ 8.000–R$ 15.000'],
+            ['Civil + jantar intimista', '2–4h', 'sob consulta'],
+            ['Mini wedding (até 50 pax)', '4–6h', 'sob consulta'],
+            ['Casamento médio (até 120 pax)', '8–10h', 'sob consulta'],
+            ['Casamento com segundo fotógrafo', '8–10h', 'sob consulta'],
           ],
         },
       },
@@ -5887,7 +5887,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento civil no Brooklin?',
         answer:
-          'Para coberturas de 2 a 4 horas, os pacotes partem de R$ 3.200. Para mini weddings com até 6 horas de cobertura, a faixa fica entre R$ 4.500 e R$ 8.000. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
       {
         question: 'O Brooklin é perto de Itaim Bibi e Vila Olímpia?',
@@ -5963,19 +5963,19 @@ export const posts: Post[] = [
       },
       {
         h2: 'Por que contratar um fotógrafo de São Paulo capital para um casamento em Diadema',
-        content: '<p>A principal vantagem de contratar um fotógrafo de SP para um casamento em Diadema é o portfólio amplo: profissionais baseados na capital fotografam casamentos em dezenas de tipos de espaço, com grande variedade de condições de luz, e trazem essa bagagem para cada novo evento. Fotógrafos estritamente locais podem ter menos experiência com certos cenários e formatos.</p><p>O custo de deslocamento raramente é um obstáculo. A maioria dos fotógrafos profissionais de São Paulo atende o ABCDM sem taxa adicional ou com um valor pequeno (R$ 80 a R$ 150). Esse valor é irrelevante frente à diferença de resultado que um portfólio mais amplo e técnica mais desenvolvida entregam.</p>',
+        content: '<p>A principal vantagem de contratar um fotógrafo de SP para um casamento em Diadema é o portfólio amplo: profissionais baseados na capital fotografam casamentos em dezenas de tipos de espaço, com grande variedade de condições de luz, e trazem essa bagagem para cada novo evento. Fotógrafos estritamente locais podem ter menos experiência com certos cenários e formatos.</p><p>O custo de deslocamento raramente é um obstáculo. A maioria dos fotógrafos profissionais de São Paulo atende o ABCDM sem taxa adicional. Confirme no orçamento — o custo de deslocamento é irrelevante frente à diferença de resultado que um portfólio mais amplo e técnica mais desenvolvida entregam.</p>',
       },
       {
         h2: 'Quanto custa fotografar um casamento em Diadema',
         content: '<p>Os valores abaixo são referência para o mercado atual de Diadema e região do ABCDM. Para uma análise completa do que cada faixa inclui, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Diadema e ABCDM (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — Diadema e ABCDM',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', 'Sem segundo fotógrafo'],
-            ['Casamento médio', '8–10h', 'R$ 5.500–R$ 10.000', 'Com segundo fotógrafo opcional'],
-            ['Casamento grande (150+ pax)', '10–12h', 'R$ 8.000–R$ 14.000', 'Com segundo fotógrafo'],
-            ['Chácara/casamento ao ar livre', '8–10h', 'R$ 5.500–R$ 11.000', 'Com drone opcional'],
+            ['Civil + recepção', '4–6h', 'sob consulta', 'Sem segundo fotógrafo'],
+            ['Casamento médio', '8–10h', 'sob consulta', 'Com segundo fotógrafo opcional'],
+            ['Casamento grande (150+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
+            ['Chácara/casamento ao ar livre', '8–10h', 'sob consulta', 'Com drone opcional'],
           ],
         },
       },
@@ -5989,7 +5989,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de SP cobra taxa de deslocamento para Diadema?',
         answer:
-          'Depende do profissional. A maioria dos fotógrafos de SP atende o ABCDM sem taxa adicional ou com um valor entre R$ 80 e R$ 150. Confirme isso no orçamento e inclua em contrato para evitar surpresas.',
+          'Depende do profissional. A maioria dos fotógrafos de SP atende o ABCDM sem taxa adicional. Confirme no orçamento e inclua em contrato para evitar surpresas.',
       },
       {
         question: 'Diadema tem chácaras para casamento ao ar livre?',
@@ -6087,13 +6087,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento em Mauá',
         content: '<p>Os valores abaixo refletem o mercado atual de Mauá e região do ABCDM. Para casamentos em chácaras com uso de drone, confirme com o fotógrafo a habilitação ANAC e se o valor está incluso no pacote ou é cobrado à parte.</p>',
         table: {
-          caption: 'Faixas de mercado — Mauá e ABCDM (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico', 'Observação'],
+          caption: 'Formatos de cobertura — Mauá e ABCDM',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Civil + recepção', '4–6h', 'R$ 3.200–R$ 6.000', 'Sem segundo fotógrafo'],
-            ['Casamento em salão', '8–10h', 'R$ 5.500–R$ 10.000', 'Segundo fotógrafo opcional'],
-            ['Casamento em chácara', '8–10h', 'R$ 5.500–R$ 11.000', 'Drone à parte (R$ 800–R$ 1.500)'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.500–R$ 15.000', 'Com segundo fotógrafo'],
+            ['Civil + recepção', '4–6h', 'sob consulta', 'Sem segundo fotógrafo'],
+            ['Casamento em salão', '8–10h', 'sob consulta', 'Segundo fotógrafo opcional'],
+            ['Casamento em chácara', '8–10h', 'sob consulta', 'Drone sob consulta'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta', 'Com segundo fotógrafo'],
           ],
         },
       },
@@ -6102,7 +6102,7 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de São Paulo atende casamentos em Mauá?',
         answer:
-          'Sim. Mauá fica a 25 km do centro de SP e é plenamente atendida por fotógrafos profissionais da capital. A maioria não cobra taxa adicional de deslocamento para o ABCDM ou cobra um valor entre R$ 80 e R$ 150. Verifique isso no orçamento.',
+          'Sim. Mauá fica a 25 km do centro de SP e é plenamente atendida por fotógrafos profissionais da capital. A maioria não cobra taxa adicional de deslocamento para o ABCDM. Verifique no orçamento.',
       },
       {
         question: 'Mauá tem chácaras para casamentos ao ar livre?',
@@ -6132,7 +6132,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento em Mauá?',
         answer:
-          'Os pacotes para casamentos em Mauá partem de R$ 3.200 para coberturas de 4 a 6 horas. Para casamentos em chácara com 8 a 10 horas, a faixa fica entre R$ 5.500 e R$ 11.000, dependendo de segundo fotógrafo e drone. Solicite orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o formato e a duração do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
       {
         question: 'Você atende casamentos na divisa de Mauá com Ribeirão Pires?',
@@ -6171,7 +6171,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento na Zona Oeste da Grande SP?',
         answer:
-          'Os pacotes para casamentos na Zona Oeste da Grande SP partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Drone funciona bem em casamentos na Zona Oeste da Grande SP?',
@@ -6209,7 +6209,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento no Alto Tietê?',
         answer:
-          'Os pacotes para casamentos no Alto Tietê partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Pode haver taxa de deslocamento dependendo da cidade — solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento e da cidade. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Você atende mini weddings no Alto Tietê?',
@@ -6242,12 +6242,12 @@ export const posts: Post[] = [
       {
         question: 'Fotógrafo de SP tem taxa de deslocamento para essa região?',
         answer:
-          'Depende do profissional e da cidade. Mairiporã normalmente não tem taxa adicional para fotógrafos que atuam na Grande SP. Para Caieiras, Franco da Rocha e Francisco Morato, a taxa varia de R$ 0 a R$ 150 — pergunte sempre antes de fechar o contrato.',
+          'Depende do profissional e da cidade. Mairiporã normalmente não tem taxa adicional para fotógrafos que atuam na Grande SP. Para Caieiras, Franco da Rocha e Francisco Morato confirme no orçamento antes de fechar o contrato.',
       },
       {
         question: 'Quanto custa um fotógrafo de casamento na região de Mairiporã?',
         answer:
-          'Os pacotes para casamentos na região de Mairiporã, Caieiras e Francisco Morato partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
       {
         question: 'Drone funciona bem nessa região serrana?',
@@ -6325,13 +6325,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento no Morumbi',
         content: '<p>Os valores abaixo são referência para o mercado atual do Morumbi e Zona Oeste. Para análise detalhada do que cada faixa inclui, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa um fotógrafo de casamento em São Paulo</a>.</p>',
         table: {
-          caption: 'Faixas de mercado — Morumbi e Zona Oeste SP (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote fotográfico'],
+          caption: 'Perfis de casamento — Morumbi e Zona Oeste SP',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento'],
           rows: [
-            ['Civil + jantar intimista', '2–4h', 'R$ 3.200–R$ 5.500'],
-            ['Casamento em espaço Welucci', '8–10h', 'R$ 6.000–R$ 13.000'],
-            ['Casamento em chácara urbana', '8–10h', 'R$ 5.500–R$ 11.000'],
-            ['Casamento grande (200+ pax)', '10–12h', 'R$ 8.000–R$ 15.000'],
+            ['Casamento intimista', '2–4h', 'sob consulta'],
+            ['Casamento em espaço Welucci', '8–10h', 'sob consulta'],
+            ['Casamento em chácara urbana', '8–10h', 'sob consulta'],
+            ['Casamento grande (200+ pax)', '10–12h', 'sob consulta'],
           ],
         },
       },
@@ -6360,7 +6360,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento no Morumbi?',
         answer:
-          'Para casamentos com 8 a 10 horas em espaço Welucci ou chácara, a faixa fica entre R$ 5.500 e R$ 13.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
+          'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp com a data e o local — resposta em até 24 horas.',
       },
     ],
   },
@@ -6411,13 +6411,13 @@ export const posts: Post[] = [
         h2: 'Quanto custa fotografar um casamento na Mantiqueira',
         content: '<p>Casamentos na Serra da Mantiqueira exigem planejamento de hospedagem e deslocamento que são incluídos no orçamento. O valor abaixo é referência para 2025–2026 — sempre solicite cotação específica para a data e o espaço.</p>',
         table: {
-          caption: 'Faixas de mercado — Serra da Mantiqueira (2025–2026)',
-          headers: ['Formato', 'Horas de cobertura', 'Faixa do pacote', 'Observação'],
+          caption: 'Perfis de casamento — Serra da Mantiqueira',
+          headers: ['Formato', 'Horas de cobertura', 'Investimento', 'Observação'],
           rows: [
-            ['Mini wedding íntimo', '4–6h', 'R$ 5.500–R$ 9.000', '+ hospedagem incluída'],
-            ['Casamento Welucci Canto Verde', '8–10h', 'R$ 7.000–R$ 13.000', '+ hospedagem incluída'],
-            ['Casamento em pousada/fazenda', '8–10h', 'R$ 6.500–R$ 12.000', '+ hospedagem incluída'],
-            ['Casamento grande (150+ pax)', '10–12h', 'R$ 9.000–R$ 15.000', '+ hospedagem incluída'],
+            ['Mini wedding íntimo', '4–6h', 'sob consulta', '+ hospedagem incluída'],
+            ['Casamento Welucci Canto Verde', '8–10h', 'sob consulta', '+ hospedagem incluída'],
+            ['Casamento em pousada/fazenda', '8–10h', 'sob consulta', '+ hospedagem incluída'],
+            ['Casamento grande (150+ pax)', '10–12h', 'sob consulta', '+ hospedagem incluída'],
           ],
         },
       },
@@ -6446,7 +6446,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa um fotógrafo de casamento na Serra da Mantiqueira?',
         answer:
-          'Para casamentos de 8 a 10 horas, o pacote fica entre R$ 6.500 e R$ 13.000, com hospedagem incluída. Solicite orçamento personalizado pelo WhatsApp para a data e o espaço específico.',
+          'Os valores são sob consulta com hospedagem incluída. Solicite orçamento personalizado pelo WhatsApp com a data e o espaço — resposta em até 24 horas.',
       },
     ],
   },
@@ -6468,7 +6468,7 @@ export const posts: Post[] = [
         { title: 'Contraste urbano como narrativa', content: '<p>A tensão entre o espaço histórico e o contexto urbano ao redor cria oportunidades narrativas únicas — especialmente em fotos externas onde a selva de pedra aparece ao fundo. É um cenário que conta a história de São Paulo em um único enquadramento.</p>' },
       ]},
       { h2: 'Planejamento fotográfico no Espaço Quintal', content: '<p>Ivan Dias realiza visita técnica no Espaço Quintal antes de cada casamento — mapeando os pontos de entrada de luz natural no horário exato do evento, os ângulos mais favoráveis para a cerimônia e os espaços disponíveis para o ensaio do casal. Em patrimônios tombados, o posicionamento preciso faz toda a diferença: a mesma cena fotografada de ângulos diferentes pode parecer dois espaços completamente distintos. <a href="/contato/">Agende uma conversa para planejar o casamento no Espaço Quintal.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Espaço Quintal, os pacotes partem de R$ 6.500 para coberturas de 8 a 10 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Para o Espaço Quintal, os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp. Consulte também o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Espaço Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Rustic Wedding — patrimônio tombado'], ['Estilo fotográfico', 'Luz natural, texturas históricas'], ['Cobertura recomendada', '8-10 horas'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias para o Espaço Quintal', content: '<p>Com 15 anos de experiência e mais de 700 casamentos, Ivan Dias domina a fotografia em patrimônios históricos — luz natural, ausência de flash, preservação da atmosfera. Essa experiência transforma o Espaço Quintal em um álbum à altura do cenário. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6478,7 +6478,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos no Espaço Quintal?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Grupo Quintal, incluindo o Espaço Quintal. Entre em contato para verificar disponibilidade de data.' },
       { question: 'O que é o conceito Rustic Wedding do Espaço Quintal?', answer: 'É um casamento que usa a própria história e textura do espaço como cenário — pedra, madeira e vegetação nativa como elementos principais. Diferente de uma decoração temática, aqui o rústico é real e foi construído ao longo de décadas.' },
       { question: 'Qual o diferencial fotográfico do Espaço Quintal em relação aos outros espaços do Grupo?', answer: 'O patrimônio tombado cria texturas e uma qualidade de luz impossíveis de replicar em espaços modernos. Para casais que querem fotos com caráter histórico e profundidade visual, o Espaço Quintal é o mais fotogenicamente único do grupo.' },
-      { question: 'Quanto custa fotografar no Espaço Quintal?', answer: 'Os pacotes partem de R$ 6.500 para 8 a 10 horas de cobertura. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Quintal?', answer: 'Os valores são sob consulta conforme o perfil do evento. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
       { question: 'Como reservar Ivan Dias para o Espaço Quintal?', answer: 'Entre em contato pelo WhatsApp ou formulário de contato com a data e o nome do espaço. Ivan Dias verifica disponibilidade e envia proposta personalizada em até 24 horas.' },
     ],
   },
@@ -6499,7 +6499,7 @@ export const posts: Post[] = [
         { title: 'Comportamento espontâneo dos convidados', content: '<p>Em ambientes que parecem casas, as pessoas se comportam de forma diferente — mais desinibidas, mais presentes, mais elas mesmas. Para o fotógrafo, isso significa uma densidade maior de momentos genuínos ao longo de todo o evento.</p>' },
       ]},
       { h2: 'Como Ivan Dias planeja a cobertura na Casa Quintal', content: '<p>Para casamentos na Casa Quintal, Ivan Dias adota uma abordagem mais discreta e próxima — câmera sempre pronta, movimentação silenciosa, sem direcionamentos frequentes. O objetivo é ser invisível o suficiente para que os momentos aconteçam de forma natural, e presente o suficiente para não perder nenhum. <a href="/contato/">Agende uma conversa para planejar a cobertura.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para a Casa Quintal, os pacotes partem de R$ 5.000 para 6 a 8 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Casa Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Comfort Wedding — residencial'], ['Formato', 'Até 100 convidados'], ['Estilo fotográfico', 'Documental, intimista'], ['Cobertura', '6-8 horas'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias', content: '<p>Com 15 anos e 700+ casamentos, Ivan Dias domina a abordagem documental que o Comfort Wedding exige. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6509,7 +6509,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos na Casa Quintal?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Grupo Quintal, incluindo a Casa Quintal. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual a capacidade da Casa Quintal?', answer: 'A Casa Quintal é indicada para casamentos de até aproximadamente 100 convidados — consulte o espaço para confirmar capacidade atual.' },
       { question: 'A abordagem fotográfica muda na Casa Quintal?', answer: 'Sim — Ivan Dias adota uma postura mais documental e discreta neste espaço, aproveitando a espontaneidade que o ambiente residencial proporciona. Menos posado, mais real.' },
-      { question: 'Quanto custa fotografar na Casa Quintal?', answer: 'Os pacotes partem de R$ 5.000 para 6 a 8 horas. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar na Casa Quintal?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
       { question: 'Como reservar Ivan Dias para a Casa Quintal?', answer: 'Entre em contato pelo WhatsApp com a data e o espaço. Ivan Dias envia proposta em até 24 horas.' },
     ],
   },
@@ -6530,7 +6530,7 @@ export const posts: Post[] = [
         { title: 'Paleta visual coesa para o álbum', content: '<p>A curadoria estética da Casinha cria uma coerência de cores e texturas que facilita a edição fotográfica e resulta em um álbum visualmente unificado — sem as inconsistências visuais que espaços com decoração variável produzem.</p>' },
       ]},
       { h2: 'Cobertura fotográfica em mini weddings', content: '<p>Ivan Dias planeja coberturas de mini wedding com a mesma seriedade de casamentos grandes — a diferença está no ritmo, não na qualidade. Com menos convidados e eventos mais curtos, cada minuto é aproveitado com mais intensidade. O briefing pré-evento é ainda mais importante: definir os momentos prioritários e as pessoas que precisam aparecer nas fotos garante que nada importante seja perdido numa cobertura compacta. <a href="/contato/">Agende a conversa para planejar o mini wedding na Casinha Quintal.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para a Casinha Quintal, os pacotes de mini wedding partem de R$ 4.500 para 4 a 6 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Para a Casinha Quintal, os valores são sob consulta. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Casinha Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Mini Wedding — estética francesa'], ['Formato', 'Até 50 convidados'], ['Estilo fotográfico', 'Detalhes editoriais, intimista'], ['Cobertura', '4-6 horas'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias', content: '<p>Com 15 anos e 700+ casamentos — incluindo mini weddings intimistas — Ivan Dias domina a cobertura compacta sem perder profundidade. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6540,7 +6540,7 @@ export const posts: Post[] = [
       { question: 'Preciso de segundo fotógrafo na Casinha Quintal?', answer: 'Não necessariamente — com até 50 convidados, um fotógrafo experiente cobre todos os momentos com atenção individual. Ivan Dias recomenda avaliar conforme o cronograma do evento.' },
       { question: 'Ivan Dias atende mini weddings na Casinha Quintal?', answer: 'Sim — Ivan Dias tem pacotes específicos para mini weddings de 4 a 6 horas, com a mesma qualidade fotográfica de coberturas completas.' },
       { question: 'O que é o estilo francês da Casinha Quintal?', answer: 'Uma estética refinada e delicada — flores bem escolhidas, mesa posta com atenção, decoração coesa e uma atmosfera que remete a celebrações europeias íntimas. Para fotografia, isso cria detalhes editoriais em todo o espaço.' },
-      { question: 'Quanto custa fotografar na Casinha Quintal?', answer: 'Os pacotes de mini wedding partem de R$ 4.500 para 4 a 6 horas. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar na Casinha Quintal?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
       { question: 'Como reservar Ivan Dias para a Casinha Quintal?', answer: 'Entre em contato pelo WhatsApp com a data. Ivan Dias verifica disponibilidade e envia proposta em até 24 horas.' },
     ],
   },
@@ -6561,7 +6561,7 @@ export const posts: Post[] = [
         { title: 'Transição dia/noite com duas atmosferas distintas', content: '<p>Durante o dia, a luz natural cria uma paleta quente e dourada. À noite, a iluminação cálida planejada para o espaço cria um calor visual diferente mas igualmente bonito. O álbum final tem duas identidades visuais complementares dentro do mesmo espaço.</p>' },
       ]},
       { h2: 'Ensaio do casal no Celeiro Quintal', content: '<p>Ivan Dias reserva sempre 20 a 30 minutos para o ensaio do casal na estrutura do celeiro — especificamente no ângulo onde a luz lateral é mais intensa. Esse momento, geralmente posicionado 1 hora antes do início da festa, produz as imagens de maior impacto visual do álbum. O planejamento desse horário no cronograma do dia é parte do briefing que Ivan Dias faz com cada casal. <a href="/servicos/pre-wedding/">Veja também como funciona o pré-wedding com Ivan Dias.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Celeiro Quintal, os pacotes partem de R$ 6.000 para 8 a 10 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Celeiro Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Farm Wedding — celeiro rústico'], ['Destaque fotográfico', 'Luz lateral em feixes, madeira'], ['Cobertura', '8-10 horas'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias', content: '<p>Com 15 anos e 700+ casamentos, Ivan Dias domina a fotografia com luz natural em ambientes rústicos — o tipo de habilidade que o Farm Wedding exige. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6571,7 +6571,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos no Celeiro Quintal?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Grupo Quintal. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual a melhor hora para o ensaio do casal no Celeiro Quintal?', answer: 'A hora antes do início da festa, quando a luz lateral ainda entra com intensidade mas a iluminação interna começa a ganhar peso. Ivan Dias planeja esse momento no cronograma do dia.' },
       { question: 'O conceito Farm Wedding combina com qual estilo fotográfico?', answer: 'Com abordagens que valorizam luz natural e textura — fotografia documental ou editorial com viés artesanal. Ivan Dias adapta a abordagem ao conceito do espaço.' },
-      { question: 'Quanto custa fotografar no Celeiro Quintal?', answer: 'Os pacotes partem de R$ 6.000 para 8 a 10 horas. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Celeiro Quintal?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
       { question: 'Como reservar Ivan Dias para o Celeiro Quintal?', answer: 'Entre em contato pelo WhatsApp com a data. Ivan Dias verifica disponibilidade e envia proposta em até 24 horas.' },
     ],
   },
@@ -6592,7 +6592,7 @@ export const posts: Post[] = [
         { title: 'Iluminação suave que favorece a pele', content: '<p>A iluminação do conceito Romantic foi pensada para criar uma luz envolvente e suave — exatamente a que fotógrafos buscam para retratos de noivos. Menos contraste, mais meios-tons, e uma qualidade de luz que a maioria dos salões não consegue replicar.</p>' },
       ]},
       { h2: 'Pós-produção alinhada ao conceito Romantic', content: '<p>Ivan Dias adapta a edição fotográfica ao conceito de cada espaço Quintal. Para o Chalé Quintal, a paleta de edição é mais suave, com contraste reduzido e tons ligeiramente desaturados — alinhada com a estética romántica do espaço. Isso garante que as fotos entregues dialoguem com o conceito escolhido pelo casal e com a experiência visual do dia. <a href="/contato/">Agende uma conversa para planejar a cobertura no Chalé Quintal.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Chalé Quintal, os pacotes partem de R$ 5.000 para 6 a 8 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Chalé Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Romantic Wedding — conto de fadas'], ['Destaque fotográfico', 'Paleta pastel, tecidos, coerência visual'], ['Cobertura', '6-8 horas'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias', content: '<p>Com 15 anos e 700+ casamentos, Ivan Dias adapta a edição ao conceito do espaço — paleta pastel e suave para o Romantic Wedding, mantendo coerência visual do primeiro ao último frame. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6602,7 +6602,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos no Chalé Quintal?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Grupo Quintal. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual a capacidade do Chalé Quintal?', answer: 'O Chalé Quintal é indicado para até aproximadamente 100 convidados — confirme com o espaço para capacidade atual.' },
       { question: 'A iluminação do Chalé Quintal é boa para fotografia noturna?', answer: 'Sim — a iluminação suave do conceito Romantic cria uma atmosfera noturna favorável para fotografia, com uma qualidade de luz que Ivan Dias complementa com flash difuso nas áreas de menor intensidade.' },
-      { question: 'Quanto custa fotografar no Chalé Quintal?', answer: 'Os pacotes partem de R$ 5.000 para 6 a 8 horas. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Chalé Quintal?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
       { question: 'Como reservar Ivan Dias para o Chalé Quintal?', answer: 'Entre em contato pelo WhatsApp com a data. Ivan Dias verifica disponibilidade e envia proposta em até 24 horas.' },
     ],
   },
@@ -6623,7 +6623,7 @@ export const posts: Post[] = [
         { title: 'Coerência visual do ambiente externo ao interno', content: '<p>A integração entre área externa e interna cria uma continuidade visual ao longo de todo o evento: as fotos da cerimônia, do ensaio e da festa têm a mesma paleta natural como fio condutor do álbum.</p>' },
       ]},
       { h2: 'Golden hour no Botânico Quintal', content: '<p>Para Ivan Dias, o golden hour no Botânico Quintal é um dos momentos mais preciosos do seu calendário de casamentos. Com 20 a 30 minutos reservados no cronograma do evento para o ensaio externo do casal, esse momento produz as imagens de maior impacto visual do álbum — luz dourada, vegetação viva e a emoção do dia no auge. Planejar esse horário no roteiro do casamento é parte do briefing que Ivan faz com cada casal. <a href="/contato/">Agende uma conversa para planejar o casamento no Botânico Quintal.</a></p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Botânico Quintal, os pacotes partem de R$ 6.000 para 8 a 10 horas. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>',
         table: { caption: 'Botânico Quintal — referência rápida', headers: ['Item', 'Referência'], rows: [['Grupo', 'Quintal (6 unidades)'], ['Conceito', 'Fresh Wedding — primavera o ano inteiro'], ['Destaque fotográfico', 'Melhor luz do grupo, reflexos verdes'], ['Cobertura', '8-10 horas'], ['Drone', 'Verificar viabilidade com o espaço'], ['Categoria', 'Campo']] },
       },
       { h2: 'Por que escolher Ivan Dias', content: '<p>Com 15 anos e 700+ casamentos, Ivan Dias domina a fotografia com luz natural filtrada pela vegetação — exatamente o que o Fresh Wedding do Botânico oferece. A luz verde suave que elimina sombras duras é o recurso que transforma fotos boas em fotos memoráveis. <a href="/blog/fotografo-casamento-grupo-quintal/">Guia do Grupo Quintal.</a> <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Casamento no campo.</a> <a href="/contato/">Solicite orçamento.</a></p>' },
@@ -6633,7 +6633,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos no Botânico Quintal?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Grupo Quintal. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual é o diferencial fotográfico do Botânico em relação aos outros espaços Quintal?', answer: 'É o espaço com mais luz natural e vegetação viva — o que cria uma qualidade de luz verde-dourada que apenas ambientes com muitas plantas conseguem produzir. Para álbuns com identidade natural e fresca, é o mais indicado do grupo.' },
       { question: 'A vegetação do Botânico Quintal aparece nas fotos de forma natural?', answer: 'Sim — Ivan Dias incorpora ativamente a vegetação nos enquadramentos: flores em close, perspectivas entre arbustos e retratos emoldurados pela vegetação fazem parte do planejamento fotográfico para este espaço.' },
-      { question: 'Quanto custa fotografar no Botânico Quintal?', answer: 'Os pacotes partem de R$ 6.000 para 8 a 10 horas. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Botânico Quintal?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
       { question: 'Como reservar Ivan Dias para o Botânico Quintal?', answer: 'Entre em contato pelo WhatsApp com a data. Ivan Dias verifica disponibilidade e envia proposta em até 24 horas.' },
     ],
   },
@@ -6694,12 +6694,12 @@ export const posts: Post[] = [
           caption: 'Faixas de mercado — Grupo Quintal (2025–2026)',
           headers: ['Unidade / conceito', 'Formato típico', 'Horas de cobertura', 'Faixa do pacote'],
           rows: [
-            ['Casinha Quintal (Mini Wedding)', 'Até 50 convidados', '4–6h', 'R$ 4.500–R$ 8.000'],
-            ['Casa Quintal (Comfort)', 'Até 100 convidados', '6–8h', 'R$ 5.000–R$ 9.500'],
-            ['Chalé Quintal (Romantic)', 'Até 100 convidados', '6–8h', 'R$ 5.000–R$ 9.500'],
-            ['Botânico Quintal (Fresh)', 'Até 120 convidados', '8–10h', 'R$ 6.000–R$ 11.000'],
-            ['Celeiro Quintal (Farm)', 'Até 150 convidados', '8–10h', 'R$ 6.000–R$ 11.000'],
-            ['Espaço Quintal (Rustic)', 'Até 200 convidados', '8–12h', 'R$ 6.500–R$ 13.000'],
+            ['Casinha Quintal (Mini Wedding)', 'Até 50 convidados', '4–6h', 'sob consulta'],
+            ['Casa Quintal (Comfort)', 'Até 100 convidados', '6–8h', 'sob consulta'],
+            ['Chalé Quintal (Romantic)', 'Até 100 convidados', '6–8h', 'sob consulta'],
+            ['Botânico Quintal (Fresh)', 'Até 120 convidados', '8–10h', 'sob consulta'],
+            ['Celeiro Quintal (Farm)', 'Até 150 convidados', '8–10h', 'sob consulta'],
+            ['Espaço Quintal (Rustic)', 'Até 200 convidados', '8–12h', 'sob consulta'],
           ],
         },
       },
@@ -6737,7 +6737,7 @@ export const posts: Post[] = [
       {
         question: 'Quanto custa fotografar um casamento no Grupo Quintal?',
         answer:
-          'Os pacotes partem de R$ 4.500 para mini weddings na Casinha Quintal. Para eventos completos nas unidades de maior capacidade, a faixa fica entre R$ 6.000 e R$ 13.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
+          'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.',
       },
     ],
   },
@@ -6797,7 +6797,7 @@ export const posts: Post[] = [
       { question: 'Os espelhos d\'água aparecem nas fotos?', answer: 'Sim — posicionando a câmera na altura correta, os espelhos criam reflexos que dobram visualmente o casal e a arquitetura, produzindo composições com profundidade e simetria únicas.' },
       { question: 'Qual o melhor horário para cerimônia no Estaiada?', answer: 'O fim de tarde oferece a melhor combinação: cerimônia com luz natural, ensaio no golden hour e festa com skyline iluminada. Ivan Dias planeja o cronograma para aproveitar todas as fases de luz.' },
       { question: 'Drone funciona no Welucci Estaiada?', answer: 'A região da Cidade Monções tem regulamentação urbana densa. Ivan Dias verifica a viabilidade e a regulamentação antes de cada evento — em muitos casos, os ângulos das áreas elevadas do próprio espaço compensam a ausência de drone.' },
-      { question: 'Quanto custa fotografar no Welucci Estaiada?', answer: 'Os pacotes para o Estaiada partem de R$ 7.500 para cobertura completa (10-12h). Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Welucci Estaiada?', answer: 'Os valores são sob consulta.500 para cobertura completa (10-12h). Solicite orçamento personalizado pelo WhatsApp.' },
     ],
   },
 
@@ -6848,7 +6848,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias atende casamentos no Welucci Single?', answer: 'Sim — Ivan Dias atende todas as unidades do Grupo Welucci, incluindo o Single em Moema. Entre em contato para verificar disponibilidade.' },
       { question: 'O Welucci Single é indicado para mini wedding?', answer: 'Sim — a escala do espaço o torna ideal para celebrações intimistas. A proximidade entre fotógrafo e convidados produz registros com profundidade emocional que casamentos grandes raramente permitem.' },
       { question: 'Qual a vantagem de casar em Moema para a fotografia?', answer: 'Moema fica a 5 minutos do Parque Ibirapuera — opção excelente para ensaio externo do casal no mesmo dia. A região é arborizada e tem luz urbana agradável para registros de transição.' },
-      { question: 'Quanto custa fotografar no Welucci Single?', answer: 'Os pacotes partem de R$ 6.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Single?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
       { question: 'Preciso de segundo fotógrafo no Single?', answer: 'Em casamentos intimistas, geralmente não — um fotógrafo experiente cobre todos os momentos com qualidade. Para eventos maiores no espaço, o segundo fotógrafo pode ser incluído no pacote.' },
       { question: 'O ensaio pré-wedding pode ser feito no próprio espaço?', answer: 'Confirme diretamente com o espaço a disponibilidade para ensaios prévios. O acabamento premium do Single produz imagens bonitas para pré-wedding em estúdio sofisticado.' },
     ],
@@ -6903,7 +6903,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Welucci Sansu?', answer: 'Sim — Ivan Dias atende todas as unidades do Grupo Welucci, incluindo o Sansu em Araçoiaba da Serra (região de Sorocaba). Entre em contato para verificar disponibilidade.' },
       { question: 'O jardim japonês aparece nas fotos?', answer: 'Sim — o jardim é o ponto fotográfico principal do espaço. Ivan Dias reserva tempo no cronograma para fotos do casal nesse cenário, aproveitando a melhor luz do dia.' },
       { question: 'O estilo zen combina com casamentos festivos?', answer: 'Sim — o espaço acolhe diferentes estilos de celebração. A fotografia se adapta: mais contemplativa nos jardins, mais dinâmica na festa. Ambos coexistem perfeitamente no álbum.' },
-      { question: 'Quanto custa fotografar no Welucci Sansu?', answer: 'Os pacotes partem de R$ 7.000 para cobertura completa. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Welucci Sansu?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
       { question: 'Como é o deslocamento de SP até o Sansu?', answer: 'Cerca de 100 km pela Castelo Branco (SP-280). Ivan Dias prevê margem de 1h30 para o trajeto e sai de SP com antecedência calibrada para o horário do evento.' },
       { question: 'Pré-wedding nos jardins do Sansu é possível?', answer: 'Confirme com o espaço a disponibilidade para ensaios prévios. Os jardins zen são cenários excepcionais para pré-wedding — especialmente no fim de tarde, quando a luz é mais suave.' },
     ],
@@ -6929,13 +6929,13 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias planeja a cobertura no Welucci Fontana', content: '<p>Ivan Dias mapeia os pontos de água do Fontana antes do evento para definir os ângulos ideais em cada horário do dia. A variação de luz entre cerimônia (tarde) e festa (noite) exige ajustes técnicos específicos que garantem qualidade consistente em toda a cobertura. <a href="/contato/">Agende uma conversa para planejar.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci Fontana: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> e <a href="/servicos/drone/">fotografia com drone</a> — o drone captura os reflexos de água de uma perspectiva aérea única.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Fontana partem de R$ 7.000. Veja mais referências no guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.000. Veja mais referências no guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Qual a categoria do Welucci Fontana?', answer: 'O Welucci Fontana fica na região de Sorocaba e faz parte da categoria Interior. Veja o guia completo de casamento no interior de SP.' },
       { question: 'Ivan Dias fotografa casamentos no Welucci Fontana?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Fontana. Entre em contato para verificar disponibilidade.' },
       { question: 'As fontes aparecem bem nas fotos noturnas?', answer: 'Sim — com a iluminação correta, as fontes e reflexos noturnos ficam especialmente bonitos nas fotos. Ivan Dias reserva tempo específico para esses registros.' },
-      { question: 'Quanto custa fotografar no Welucci Fontana?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Fontana?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -6959,13 +6959,13 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias trabalha no Welucci Kratos', content: '<p>Para o Welucci Kratos, Ivan Dias combina fotografia documental com composições mais elaboradas nos pontos de destaque arquitetônico. A grandiosidade do espaço pede imagens à altura — e o planejamento prévio garante que nenhuma oportunidade seja perdida. <a href="/contato/">Converse para planejar a cobertura.</a></p>' },
       { h2: 'Serviços para casamentos no Welucci Kratos', content: '<p>Conheça os pacotes disponíveis: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/drone/">fotografia com drone</a> — especialmente indicado para capturar a escala do espaço de cima — e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a>.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Kratos partem de R$ 7.500 para coberturas completas. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.500 para coberturas completas. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Kratos?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Kratos. Entre em contato para verificar disponibilidade.' },
       { question: 'Drone é recomendado para o Welucci Kratos?', answer: 'Sim — a escala do espaço e a área externa são ideais para o drone. A perspectiva aérea revela dimensões do espaço que nenhum ângulo no solo captura.' },
       { question: 'O Welucci Kratos fica em qual cidade?', answer: 'O Welucci Kratos fica em Vinhedo, a cerca de 30 minutos de Campinas e Jundiaí. Ivan Dias atende casamentos em toda a região. Veja o guia de casamento no interior de SP.' },
-      { question: 'Quanto custa fotografar no Welucci Kratos?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Kratos?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -6989,12 +6989,12 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias planeja a cobertura na Casa Welucci', content: '<p>Na Casa Welucci, Ivan Dias adota uma postura mais discreta e próxima — câmera sempre pronta, movimentação silenciosa pelos espaços, antecipação dos momentos sem interferência. O objetivo é documentar o casamento como ele realmente foi. <a href="/contato/">Converse sobre a sua data.</a></p>' },
       { h2: 'Serviços disponíveis para a Casa Welucci', content: '<p>Para casamentos na Casa Welucci: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a> e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> nos jardins — especialmente recomendado para criar familiaridade com o espaço antes do dia do evento.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para a Casa Welucci partem de R$ 7.000. Para contexto completo de preços, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">fotógrafo de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.000. Para contexto completo de preços, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">fotógrafo de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos na Casa Welucci?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo a Casa Welucci. Entre em contato para verificar disponibilidade.' },
       { question: 'O jardim da Casa Welucci aparece na cobertura fotográfica?', answer: 'Sim — os jardins são um dos pontos fotográficos mais fortes do espaço. Ivan Dias planeja uma sessão específica no jardim no cronograma de cobertura.' },
-      { question: 'Quanto custa fotografar na Casa Welucci?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Casa Welucci?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7018,13 +7018,13 @@ export const posts: Post[] = [
       },
       { h2: 'Planejamento fotográfico para o Welucci Gardens', content: '<p>Para casamentos no Welucci Gardens, Ivan Dias antecipa a luz natural para posicionar cerimônia e ensaios nos horários mais favoráveis. O fim de tarde, quando a luz dourada atravessa a vegetação, é a janela mais valiosa — e não pode ser desperdiçada. <a href="/contato/">Converse para definir o cronograma ideal.</a></p>' },
       { h2: 'Serviços para casamentos no Welucci Gardens', content: '<p>Para o Welucci Gardens: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/drone/">fotografia com drone</a> — que revela a extensão dos jardins de cima — e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> na vegetação.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Gardens partem de R$ 7.500. Para mais referências de preço, veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">fotógrafo de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.500. Para mais referências de preço, veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">fotógrafo de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Gardens?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Gardens. Entre em contato para verificar disponibilidade.' },
       { question: 'O que torna o Welucci Gardens especial para fotografia?', answer: 'A combinação de vegetação exuberante com o padrão de acabamento Welucci cria um cenário que entrega qualidade visual em todos os ângulos — ao contrário de espaços que têm apenas um ou outro elemento.' },
       { question: 'Drone é recomendado para o Welucci Gardens?', answer: 'Sim — a perspectiva aérea revela a extensão dos jardins de uma forma que nenhum ângulo no solo alcança. Muito recomendado para coberturas que queiram mostrar o espaço em toda a sua beleza.' },
-      { question: 'Quanto custa fotografar no Welucci Gardens?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Gardens?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7048,12 +7048,12 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias planeja a cobertura no Welucci Village', content: '<p>No Village, Ivan Dias mapeia todos os pontos fotográficos antes do evento para criar um roteiro visual — quais cenários usar em cada momento do dia, que luz esperar em cada área, onde posicionar câmeras de cobertura. <a href="/contato/">Converse para planejar.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci Village: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/drone/">fotografia com drone</a> e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> para explorar os cenários com antecedência.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Village partem de R$ 8.000 para coberturas completas. Veja mais em <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa fotógrafo de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.000 para coberturas completas. Veja mais em <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">quanto custa fotógrafo de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Village?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Village. Entre em contato para verificar disponibilidade.' },
       { question: 'O conceito de vilarejo gera fotos variadas?', answer: 'Sim — essa é a maior vantagem fotográfica do Village. Um único evento produz imagens com diversidade de cenários que normalmente exigiria múltiplos locais.' },
-      { question: 'Quanto custa fotografar no Welucci Village?', answer: 'Os pacotes partem de R$ 8.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Village?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7077,13 +7077,13 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias trabalha no Welucci The One', content: '<p>Para coberturas no Welucci The One, Ivan Dias eleva o planejamento ao nível do espaço — mais tempo de reconhecimento prévio, cronograma detalhado, posicionamento calculado para cada momento-chave. O The One pede uma cobertura à altura. <a href="/contato/">Agende uma conversa para planejar.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci The One: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/drone/">fotografia com drone</a> e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a>. Para este espaço, Ivan Dias recomenda especialmente a cobertura com segunda câmera.</p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Welucci The One, os pacotes partem de R$ 9.000 para coberturas completas. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para referências completas.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para referências completas.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci The One?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci The One. Entre em contato para verificar disponibilidade.' },
       { question: 'Por que o Welucci The One é considerado o topo da linha?', answer: 'Pelo conjunto: escala, acabamento, iluminação e infraestrutura. É o espaço onde cada detalhe foi executado no nível mais alto — o que garante que a fotografia reflita essa qualidade em cada frame.' },
       { question: 'Segunda câmera é recomendada para o The One?', answer: 'Sim — a escala do evento e a quantidade de momentos simultâneos tornam a segunda câmera especialmente valiosa. Ivan Dias recomenda esta opção para coberturas no Welucci The One.' },
-      { question: 'Quanto custa fotografar no Welucci The One?', answer: 'Os pacotes partem de R$ 9.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci The One?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7107,13 +7107,13 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias trabalha no Welucci Vila Real', content: '<p>No Vila Real, Ivan Dias equilibra documentação e arte — aproveitando a riqueza cenográfica do espaço para criar imagens com estética própria, sem perder os momentos emocionais espontâneos que são a essência do casamento. <a href="/contato/">Converse para planejar a cobertura.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci Vila Real: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a> e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> — especialmente recomendado para explorar os ângulos com azulejos e arcos com tranquilidade antes do dia.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Vila Real partem de R$ 7.500. Para referências completas, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.500. Para referências completas, consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotografia de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Vila Real?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Vila Real. Entre em contato para verificar disponibilidade.' },
       { question: 'Os azulejos aparecem nas fotos?', answer: 'Sim — e ficam lindos. Ivan Dias usa os azulejos como elemento de composição ativo, não apenas como fundo. O resultado são imagens com identidade visual forte e inconfundível.' },
       { question: 'O Welucci Vila Real é categorizado como campo?', answer: 'Sim — o Vila Real fica em área rural próxima a SP e se enquadra na categoria casamento no campo. Veja o guia de casamento no campo perto de SP.' },
-      { question: 'Quanto custa fotografar no Welucci Vila Real?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Vila Real?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7137,13 +7137,13 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias trabalha no Welucci Fagundes', content: '<p>Para coberturas no Welucci Fagundes, Ivan Dias valoriza a autenticidade histórica do espaço — buscando ângulos que mostrem a textura e o caráter do casarão como contexto da celebração. É o tipo de cobertura que, daqui a vinte anos, vai parecer ainda mais bonita do que no dia. <a href="/contato/">Converse para planejar.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci Fagundes: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a> e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> no casarão — uma experiência única para o casal antes do dia.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Fagundes partem de R$ 7.500. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para mais referências.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.500. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para mais referências.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Fagundes?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Fagundes. Entre em contato para verificar disponibilidade.' },
       { question: 'O casarão colonial aparece nas fotos?', answer: 'Sim — a arquitetura histórica é um dos elementos centrais da cobertura fotográfica no Fagundes. Ivan Dias usa a textura e o charme do casarão como componente ativo das composições.' },
       { question: 'O casarão colonial do Fagundes tem lago?', answer: 'Sim — o Welucci Fagundes combina casarão colonial com lago, criando cenários com reflexos aquáticos em ambiente de campo. Um dos espaços mais fotogênicos do grupo para registros ao ar livre.' },
-      { question: 'Quanto custa fotografar no Welucci Fagundes?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Fagundes?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7168,14 +7168,14 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias trabalha no Welucci Ocean', content: '<p>Para coberturas no Welucci Ocean, Ivan Dias adapta a edição final das fotos para valorizar a paleta náutica do espaço — realçando os azuis, o branco e os tons de madeira. O resultado são fotos com uma coerência visual que conta a história do casamento com estilo. <a href="/contato/">Agende uma conversa para planejar.</a></p>' },
       { h2: 'Serviços disponíveis', content: '<p>Para casamentos no Welucci Ocean: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> e <a href="/servicos/drone/">fotografia com drone</a> — que captura o conceito náutico de uma perspectiva aérea única.</p>' },
-      { h2: 'Quanto custa', content: '<p>Os pacotes para o Welucci Ocean partem de R$ 7.500. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento em São Paulo</a>.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta.500. Consulte o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento em São Paulo</a>.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Ocean?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Ocean. Entre em contato para verificar disponibilidade.' },
       { question: 'O conceito náutico do Ocean fica evidente nas fotos?', answer: 'Sim — a paleta, os elementos decorativos e a iluminação do espaço criam uma identidade visual muito forte que aparece naturalmente nas fotos, sem precisar de nenhuma produção adicional.' },
       { question: 'Drone é recomendado para o Welucci Ocean?', answer: 'Sim — a perspectiva aérea reforça o conceito náutico e revela dimensões do espaço que os ângulos no chão não capturam.' },
       { question: 'O Welucci Ocean é na praia?', answer: 'Sim — o Welucci Ocean é o único espaço litorâneo do Grupo Welucci. Veja o guia de casamento no litoral de SP para mais opções costeiras.' },
-      { question: 'Quanto custa fotografar no Welucci Ocean?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Ocean?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7200,14 +7200,14 @@ export const posts: Post[] = [
       },
       { h2: 'Como Ivan Dias planeja coberturas no Welucci Canto Verde', content: '<p>Para casamentos no Canto Verde, Ivan Dias aumenta o peso da fotografia externa e dos retratos do casal na natureza — aproveitando o que esse espaço tem de único. O interior do espaço também tem seu valor, mas é no ambiente da serra que as imagens mais memoráveis surgem. <a href="/contato/">Converse para definir o cronograma ideal.</a></p>' },
       { h2: 'Serviços disponíveis para o Welucci Canto Verde', content: '<p>Para casamentos no Welucci Canto Verde: <a href="/servicos/cobertura-completa/">cobertura fotográfica completa</a>, <a href="/servicos/drone/">fotografia com drone</a> — que revela a paisagem da serra de forma espetacular — e <a href="/servicos/pre-wedding/">ensaio pré-wedding</a> na natureza da serra.</p>' },
-      { h2: 'Quanto custa', content: '<p>Para o Welucci Canto Verde, os pacotes partem de R$ 8.000 considerando o deslocamento para a região serrana. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para mais informações.</p>' },
+      { h2: 'Quanto custa', content: '<p>Os valores são sob consulta. Veja o guia de <a href="/blog/quanto-custa-fotografo-casamento-sao-paulo/">preços de fotógrafo de casamento</a> para mais informações.</p>' },
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Welucci Canto Verde?', answer: 'Sim — Ivan Dias atende casamentos em todas as unidades do Grupo Welucci, incluindo o Welucci Canto Verde na serra. Entre em contato para verificar disponibilidade de data.' },
       { question: 'A névoa da serra aparece nas fotos?', answer: 'Quando acontece, sim — e fica absolutamente bonita. A névoa cria uma atmosfera única nas fotos que é impossível de produzir artificialmente. Ivan Dias fica atento a esses momentos durante todo o evento.' },
       { question: 'Drone é recomendado para o Welucci Canto Verde?', answer: 'Sim — é um dos espaços onde o drone entrega o resultado mais impactante. A paisagem serrana de cima é uma das imagens mais marcantes de uma cobertura no Canto Verde.' },
       { question: 'O Canto Verde fica na Serra da Mantiqueira?', answer: 'Sim — o Welucci Canto Verde é o espaço mais verde e serrano do grupo, na Serra da Mantiqueira. Veja o guia de casamento no campo perto de SP.' },
-      { question: 'Quanto custa fotografar no Welucci Canto Verde?', answer: 'Os pacotes partem de R$ 8.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Welucci Canto Verde?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7240,7 +7240,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Espaço Win em Santo André?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Win e em toda a região de Santo André e ABC Paulista. Entre em contato para verificar disponibilidade de data.' },
       { question: 'Quanto tempo de cobertura preciso para um casamento no Espaço Win?', answer: 'Para eventos de grande porte, recomenda-se no mínimo 10 horas de cobertura — garantindo making of completo, cerimônia, recepção e festa sem cortes no registro.' },
       { question: 'Segundo fotógrafo é necessário no Espaço Win?', answer: 'Para eventos acima de 300 convidados, um segundo fotógrafo garante cobertura simultânea de momentos que acontecem em pontos diferentes do salão. Ivan Dias oferece essa opção nos pacotes premium.' },
-      { question: 'Quanto custa fotografar um casamento no Espaço Win?', answer: 'Os pacotes para eventos de grande porte partem de R$ 8.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar um casamento no Espaço Win?', answer: 'Os valores são sob consulta.' },
       { question: 'Drone é permitido no Espaço Win?', answer: 'É necessário confirmar com o espaço a permissão para voo. Em eventos de grande porte, o drone gera imagens aéreas muito impactantes — Ivan Dias verifica essa possibilidade no planejamento prévio.' },
     ],
   },
@@ -7272,7 +7272,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Mezzatorre Eventos?', answer: 'Sim — Ivan Dias atende casamentos no Mezzatorre e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'Drone é recomendado para o Mezzatorre?', answer: 'Sim — especialmente para a cerimônia no jardim. O drone captura a composição do espaço externo de uma perspectiva aérea que nenhum ângulo no chão alcança.' },
       { question: 'Qual o melhor horário para a cerimônia no jardim do Mezzatorre?', answer: 'O fim de tarde, entre 17h e 18h30, proporciona luz dourada e suave que resulta nas fotos mais bonitas da cerimônia externa.' },
-      { question: 'Quanto custa fotografar no Mezzatorre Eventos?', answer: 'Os pacotes partem de R$ 7.000 para coberturas completas. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Mezzatorre Eventos?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7301,7 +7301,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espaço Figueiras?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Figueiras e em toda a região de Santo André. Entre em contato para verificar disponibilidade de data.' },
       { question: 'A cerimônia na capela integrada é fotografada de forma diferente?', answer: 'Sim — a abordagem é mais contemplativa e discreta, respeitando a sacralidade do momento. Ivan Dias usa lentes luminosas e evita flash para preservar a atmosfera da cerimônia.' },
-      { question: 'Quanto custa fotografar no Espaço Figueiras?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Figueiras?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7331,7 +7331,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos na Casa Laranjeira by Maztiga?', answer: 'Sim — Ivan Dias atende casamentos na Casa Laranjeira e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'O casarão histórico aparece nas fotos?', answer: 'Com certeza — a arquitetura histórica é um dos elementos mais valiosos da cobertura. Ivan Dias usa os detalhes originais do casarão como componentes ativos das composições.' },
       { question: 'Pré-wedding na Casa Laranjeira vale a pena?', answer: 'Muito — o ensaio prévio no casarão permite explorar com calma os melhores ângulos e a luz de cada ambiente, criando fotos com uma intimidade que o dia do casamento, com toda a logística, raramente permite.' },
-      { question: 'Quanto custa fotografar na Casa Laranjeira?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Casa Laranjeira?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7359,7 +7359,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espaço Alfarre?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Alfarre e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Espaço Alfarre?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Alfarre?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
       { question: 'Segundo fotógrafo é necessário no Alfarre?', answer: 'Para eventos até 300 convidados em espaço único, um fotógrafo geralmente cobre tudo. O segundo fotógrafo é recomendado quando há cerimônia e festa em ambientes separados simultaneamente.' },
     ],
   },
@@ -7389,7 +7389,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Buffet Status?', answer: 'Sim — Ivan Dias atende casamentos no Buffet Status e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'Segundo fotógrafo é necessário para 650 convidados?', answer: 'Para eventos dessa escala, o segundo fotógrafo é altamente recomendado — garante cobertura simultânea de momentos que acontecem em pontos diferentes do salão, sem furos no registro.' },
-      { question: 'Quanto custa fotografar no Buffet Status?', answer: 'Para eventos de grande porte, os pacotes partem de R$ 8.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Buffet Status?', answer: 'Para eventos de grande porte, Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7418,7 +7418,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Esplannada em Santo André?', answer: 'Sim — Ivan Dias atende casamentos no Esplannada e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'O lustre de cristal aparece nas fotos?', answer: 'Sim — Ivan Dias planeja posicionamentos específicos para incluir o lustre nos frames mais importantes do salão, como entrada dos noivos e primeiro dance.' },
-      { question: 'Quanto custa fotografar no Esplannada?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Esplannada?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7447,7 +7447,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Grande Ville?', answer: 'Sim — Ivan Dias atende casamentos no Grande Ville e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'O estilo chalé aparece nas fotos?', answer: 'Sim — a madeira e as texturas naturais do Grande Ville aparecem naturalmente nas composições. Ivan Dias usa esses elementos para criar fotos com identidade visual forte.' },
-      { question: 'Quanto custa fotografar no Grande Ville?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Grande Ville?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7475,7 +7475,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa mini weddings no Espaço Mônaco?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Mônaco e em toda a região de Santo André. O espaço é ideal para mini weddings com foco em qualidade e intimidade.' },
       { question: 'Quanto tempo de cobertura para um mini wedding no Mônaco?', answer: 'Para eventos intimistas, 5 a 7 horas de cobertura geralmente são suficientes para capturar todos os momentos desde a preparação até o encerramento.' },
-      { question: 'Quanto custa fotografar no Espaço Mônaco?', answer: 'Para mini weddings, os pacotes partem de R$ 4.500. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Espaço Mônaco?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
     ],
   },
 
@@ -7499,7 +7499,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Buffet D\'Matos?', answer: 'Sim — Ivan Dias atende casamentos no Buffet D\'Matos e em toda a região de Santo André. Entre em contato para verificar disponibilidade de data.' },
-      { question: 'Quanto custa fotografar no Buffet D\'Matos?', answer: 'Os pacotes partem de R$ 6.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Buffet D\'Matos?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7523,7 +7523,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espaço Pallazium?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Pallazium e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Espaço Pallazium?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Pallazium?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7551,7 +7551,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Hotel Plaza Mayor?', answer: 'Sim — Ivan Dias atende casamentos no Hotel Plaza Mayor e em toda a região de Santo André. Entre em contato para verificar disponibilidade.' },
       { question: 'O making of no quarto do hotel é incluído?', answer: 'Sim — o making of da noiva no quarto do hotel faz parte da cobertura. A estrutura hoteleira cria um cenário privilegiado para o registro da preparação.' },
-      { question: 'Quanto custa fotografar no Hotel Plaza Mayor?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Hotel Plaza Mayor?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7583,7 +7583,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Espaço Favoritto?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Favoritto e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade de data.' },
       { question: 'Quanto tempo de cobertura para um casamento no Favoritto?', answer: 'Com quatro ambientes integrados, recomenda-se no mínimo 9 horas — para cobrir making of, cerimônia, cocktail no jardim, jantar e festa em todos os espaços sem furos no registro.' },
       { question: 'Drone é permitido no jardim do Favoritto?', answer: 'Confirme com o espaço a permissão de voo — o jardim de preservação é um dos cenários mais impactantes para imagens aéreas e vale verificar essa possibilidade no planejamento.' },
-      { question: 'Quanto custa fotografar no Espaço Favoritto?', answer: 'Os pacotes partem de R$ 7.500 para cobertura completa dos quatro ambientes. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Favoritto?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
       { question: 'Segundo fotógrafo é recomendado no Favoritto?', answer: 'Para eventos com muitos momentos simultâneos nos diferentes ambientes, o segundo fotógrafo garante cobertura sem furos. Ivan Dias oferece essa opção nos pacotes premium.' },
     ],
   },
@@ -7614,7 +7614,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Sítio São Jorge?', answer: 'Sim — Ivan Dias atende casamentos em todos os espaços do Sítio São Jorge e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual espaço do Sítio São Jorge é mais fotogênico?', answer: 'O Jardim Secreto é o ponto de maior potencial fotográfico — com cerimônia ao ar livre e vegetação planejada. Mas cada espaço tem identidade visual própria; a escolha ideal depende do estilo de casamento que o casal quer.' },
       { question: 'Drone é recomendado no Sítio São Jorge?', answer: 'Sim — o complexo de quatro espaços em área aberta é ideal para registros aéreos que mostram toda a extensão do local. Ivan Dias verifica permissão de voo no planejamento.' },
-      { question: 'Quanto custa fotografar no Sítio São Jorge?', answer: 'Os pacotes partem de R$ 7.000, variando conforme o espaço e o porte do evento. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Sítio São Jorge?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
     ],
   },
 
@@ -7641,7 +7641,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Recanto dos Sonhos?', answer: 'Sim — Ivan Dias atende casamentos no Recanto dos Sonhos e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Recanto dos Sonhos?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Recanto dos Sonhos?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7671,7 +7671,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Lago Park?', answer: 'Sim — Ivan Dias atende casamentos no Lago Park e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade.' },
       { question: 'Drone é permitido no Lago Park?', answer: 'Confirme com o espaço — o lago é um dos cenários mais impactantes para imagens aéreas da região e vale verificar essa permissão no planejamento.' },
       { question: 'Qual o melhor horário para fotos à beira do lago?', answer: 'O entardecer, quando o reflexo do céu no lago cria espelhos de cor, é a janela mais valiosa. Ivan Dias planeja o cronograma para estar à beira do lago nesse momento.' },
-      { question: 'Quanto custa fotografar no Lago Park?', answer: 'Os pacotes partem de R$ 7.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Lago Park?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7699,7 +7699,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espelho D\'Água?', answer: 'Sim — Ivan Dias atende casamentos no Espelho D\'Água e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade.' },
       { question: 'A represa aparece nas fotos?', answer: 'Sim — e é um dos elementos mais impactantes do álbum. Ivan Dias planeja composições que incluem a represa como elemento central ou fundo das fotos do casal.' },
-      { question: 'Quanto custa fotografar no Espelho D\'Água?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espelho D\'Água?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7727,7 +7727,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Allegro Buffet?', answer: 'Sim — Ivan Dias atende casamentos nos dois espaços do Allegro Buffet (Venêto e Maranello) e em toda a região de São Bernardo. Entre em contato para verificar disponibilidade.' },
       { question: 'A estética italiana aparece nas fotos?', answer: 'Sim — os arcos, pedras e jardins mediterrâneos são usados por Ivan Dias como elementos ativos de composição, não apenas como fundo. O resultado são imagens com elegância e identidade visual fortes.' },
-      { question: 'Quanto custa fotografar no Allegro Buffet?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Allegro Buffet?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7751,7 +7751,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no PBsom Eventos?', answer: 'Sim — Ivan Dias atende casamentos no PBsom Eventos e em toda a região de São Bernardo do Campo. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no PBsom Eventos?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no PBsom Eventos?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7781,7 +7781,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Buffet 7 Mares?', answer: 'Sim — Ivan Dias atende casamentos no Buffet 7 Mares e em toda a região de São Caetano do Sul. Entre em contato para verificar disponibilidade.' },
       { question: 'Segundo fotógrafo é necessário para 550 convidados?', answer: 'Para eventos dessa escala, o segundo fotógrafo é altamente recomendado — garante cobertura simultânea em diferentes pontos do salão sem furos no registro.' },
-      { question: 'Quanto custa fotografar no Buffet 7 Mares?', answer: 'Para eventos de grande porte, os pacotes partem de R$ 8.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Buffet 7 Mares?', answer: 'Para eventos de grande porte, Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7805,7 +7805,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Cook Hall Buffet?', answer: 'Sim — Ivan Dias atende casamentos no Cook Hall Buffet e em toda a região de São Caetano do Sul. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Cook Hall Buffet?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Cook Hall Buffet?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7829,7 +7829,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Alameda 7?', answer: 'Sim — Ivan Dias atende casamentos no Alameda 7 e em toda a região de São Caetano do Sul. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Alameda 7?', answer: 'Para eventos intimistas, os pacotes partem de R$ 5.000. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Alameda 7?', answer: 'Para eventos intimistas, Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
     ],
   },
 
@@ -7857,7 +7857,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos na Casa Flora Eventos?', answer: 'Sim — Ivan Dias atende casamentos na Casa Flora Eventos e em toda a região de São Caetano do Sul. Entre em contato para verificar disponibilidade.' },
       { question: 'A cenografia floral aparece nas fotos?', answer: 'Sim — e é um dos elementos mais ricos do álbum. Ivan Dias dedica tempo específico a closes florais que capturam a identidade estética do espaço.' },
-      { question: 'Quanto custa fotografar na Casa Flora Eventos?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Casa Flora Eventos?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7881,7 +7881,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Eco Buffet Social?', answer: 'Sim — Ivan Dias atende casamentos no Eco Buffet Social e em toda a região de São Caetano do Sul. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Eco Buffet Social?', answer: 'Os pacotes partem de R$ 6.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Eco Buffet Social?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7915,7 +7915,7 @@ export const posts: Post[] = [
       { question: 'O vagão de trem aparece nas fotos?', answer: 'Sim — o vagão é um dos elementos mais originais do espaço e Ivan Dias inclui fotos do casal no vagão no roteiro fotográfico do casamento.' },
       { question: 'A luz industrial é difícil de fotografar?', answer: 'Exige experiência — luz mista (natural + artificial) em metal e concreto cria desafios técnicos que fotógrafos sem repertório em espaços industriais costumam subestimar. Ivan Dias domina esse tipo de ambiente.' },
       { question: 'Quanto tempo de cobertura preciso na Estação 840?', answer: 'Com dois salões e o vagão VIP, recomenda-se no mínimo 10 horas. Para eventos acima de 500 convidados, o segundo fotógrafo é altamente recomendado.' },
-      { question: 'Quanto custa fotografar na Estação 840?', answer: 'Os pacotes para eventos de grande porte partem de R$ 8.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Estação 840?', answer: 'Os valores são sob consulta.' },
     ],
   },
 
@@ -7939,7 +7939,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Maison Bella Vista?', answer: 'Sim — Ivan Dias atende casamentos no Maison Bella Vista e em toda a região de Osasco. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Maison Bella Vista?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Maison Bella Vista?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7964,7 +7964,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Spazio Valentina?', answer: 'Sim — Ivan Dias atende casamentos no Spazio Valentina e em toda a região de Osasco. Entre em contato para verificar disponibilidade.' },
       { question: 'A estrutura de três pisos aparece nas fotos?', answer: 'Sim — Ivan Dias usa a verticalidade do espaço para criar ângulos e perspectivas que enriquecem muito o álbum, incluindo o mezanino e as escadarias.' },
-      { question: 'Quanto custa fotografar no Spazio Valentina?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Spazio Valentina?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -7988,7 +7988,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espaço Catedral em Osasco?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Catedral e em toda a região de Osasco. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Espaço Catedral?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Catedral?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8012,7 +8012,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Buffet Madeira em Alphaville?', answer: 'Sim — Ivan Dias atende casamentos no Buffet Madeira e em toda a região de Alphaville e Osasco. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Buffet Madeira?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Buffet Madeira?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8046,7 +8046,7 @@ export const posts: Post[] = [
       { question: 'Drone é recomendado no Ravena Garden?', answer: 'É um dos espaços onde o drone entrega o resultado mais impactante da região — 360.000m² de Mata Atlântica vistos de cima são imagens que ficam na memória para sempre.' },
       { question: 'Qual a melhor hora para a cerimônia no bosque?', answer: 'O fim de tarde, quando a luz dourada atravessa a copa das árvores, é a janela mais rica fotograficamente. Ivan Dias planeja o cronograma considerando a posição do sol no bosque na data do casamento.' },
       { question: 'Quanto tempo de cobertura preciso no Ravena Garden?', answer: 'Com bosque, salão e áreas externas, recomenda-se no mínimo 10 horas — para cobrir todos os ambientes sem cortes no registro.' },
-      { question: 'Quanto custa fotografar no Ravena Garden?', answer: 'Para eventos em Mairiporã, os pacotes partem de R$ 8.000 considerando o deslocamento. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Ravena Garden?', answer: 'Para eventos em Mairiporã, Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8074,7 +8074,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa destination weddings no Sítio Florentino?', answer: 'Sim — Ivan Dias atende casamentos no Sítio Florentino e em toda a região de Mairiporã, incluindo destination weddings de fim de semana. Entre em contato para verificar disponibilidade.' },
       { question: 'Cobertura de fim de semana está disponível?', answer: 'Sim — para destination weddings com hospedagem, Ivan Dias oferece cobertura estendida que vai do ensaio no sábado ao café da manhã do domingo. Consulte os detalhes pelo WhatsApp.' },
-      { question: 'Quanto custa fotografar no Sítio Florentino?', answer: 'Para destination weddings, os pacotes partem de R$ 9.000. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar no Sítio Florentino?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
     ],
   },
 
@@ -8104,7 +8104,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos na Quinta da Cantareira?', answer: 'Sim — Ivan Dias atende casamentos na Quinta da Cantareira e em toda a região de Mairiporã. Entre em contato para verificar disponibilidade de data.' },
       { question: 'Fotografar dentro de uma estrutura de vidro é difícil?', answer: 'Exige experiência — reflexos, halos e transparência criam desafios que fotógrafos sem repertório em ambientes envidraçados costumam subestimar. Ivan Dias tem técnica específica para esse tipo de estrutura.' },
       { question: 'Drone é permitido na Quinta da Cantareira?', answer: 'Confirme com o espaço — a propriedade e a Chapel de Cristal vista de cima são cenários aéreos excepcionais. Ivan Dias verifica essa permissão no planejamento prévio.' },
-      { question: 'Quanto custa fotografar na Quinta da Cantareira?', answer: 'Os pacotes partem de R$ 8.000 para eventos em Mairiporã. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Quinta da Cantareira?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8128,7 +8128,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos na Villa Vezzane?', answer: 'Sim — Ivan Dias atende casamentos na Villa Vezzane e em toda a região de Mairiporã. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar na Villa Vezzane?', answer: 'Os pacotes partem de R$ 7.500 para eventos em Mairiporã. Solicite orçamento pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar na Villa Vezzane?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp.' },
     ],
   },
 
@@ -8155,7 +8155,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Mon Chalé?', answer: 'Sim — Ivan Dias atende casamentos no Mon Chalé e em toda a região de Mairiporã. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Mon Chalé?', answer: 'Os pacotes partem de R$ 7.500 para eventos em Mairiporã. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Mon Chalé?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8183,7 +8183,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa mini weddings na Casa Pôr do Sol Cantareira?', answer: 'Sim — Ivan Dias atende casamentos e mini weddings na Casa Pôr do Sol e em toda a região de Mairiporã. Entre em contato para verificar disponibilidade.' },
       { question: 'O pôr do sol sobre a serra aparece nas fotos?', answer: 'Sim — e é o elemento mais marcante do espaço. Ivan Dias planeja o cronograma para estar nos melhores ângulos externos durante o pôr do sol, garantindo as fotos mais impactantes da cobertura.' },
-      { question: 'Quanto custa fotografar na Casa Pôr do Sol?', answer: 'Para mini weddings, os pacotes partem de R$ 6.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Casa Pôr do Sol?', answer: 'Para mini weddings, Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8213,7 +8213,7 @@ export const posts: Post[] = [
     faq: [
       { question: 'Ivan Dias fotografa casamentos na Estância Silvestre?', answer: 'Sim — Ivan Dias atende casamentos na Estância Silvestre e em toda a região de Ribeirão Pires e ABC Paulista. Entre em contato para verificar disponibilidade.' },
       { question: 'Drone é recomendado para casamentos náuticos?', answer: 'Sim — o drone captura a represa e o espaço de uma perspectiva aérea que nenhum ângulo no chão alcança. Para espaços à beira d\'água, o drone entrega imagens excepcionais.' },
-      { question: 'Quanto custa fotografar na Estância Silvestre?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Estância Silvestre?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8240,7 +8240,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos na Chácara Flores em Ribeirão Pires?', answer: 'Sim — Ivan Dias atende casamentos na Chácara Flores e em toda a região de Ribeirão Pires e ABC Paulista. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar na Chácara Flores?', answer: 'Os pacotes partem de R$ 7.000. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Chácara Flores?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8264,7 +8264,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Ivan Dias fotografa casamentos no Espaço Vista Verde?', answer: 'Sim — Ivan Dias atende casamentos no Espaço Vista Verde e em toda a região de Ribeirão Pires e ABC Paulista. Entre em contato para verificar disponibilidade.' },
-      { question: 'Quanto custa fotografar no Espaço Vista Verde?', answer: 'Os pacotes partem de R$ 6.500. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Espaço Vista Verde?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8296,7 +8296,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos na Villa Castanieri em Mogi das Cruzes?', answer: 'Sim — Ivan Dias atende casamentos na Villa Castanieri e na região de Mogi das Cruzes. Entre em contato para verificar disponibilidade de data.' },
       { question: 'Qual salão da Villa Castanieri é mais fotogênico?', answer: 'Cada salão tem pontos fortes diferentes — o Bellagio tem maior capacidade e impacto; o Castanheira e o Paganotti têm atmosfera mais íntima. A escolha ideal depende do porte e do estilo do casamento. Ivan Dias conversa sobre isso no planejamento prévio.' },
       { question: 'Drone é recomendado na Villa Castanieri?', answer: 'Sim — a represa e a propriedade de múltiplos salões vistos de cima criam imagens aéreas muito impactantes.' },
-      { question: 'Quanto custa fotografar na Villa Castanieri?', answer: 'Os pacotes partem de R$ 7.000 para eventos em Mogi das Cruzes. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar na Villa Castanieri?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8408,7 +8408,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos em Ribeirão Pires?', answer: 'Sim — Ivan Dias atende casamentos em Ribeirão Pires e em toda a região do Alto Tietê e ABC Paulista. Entre em contato para verificar disponibilidade para a sua data.' },
       { question: 'Quais são os melhores espaços para casar em Ribeirão Pires?', answer: 'A região tem boas opções com apelo natural: Estância Silvestre, Chácara Flores e Espaço Vista Verde são espaços com características distintas e bom potencial fotográfico. Cada um tem uma identidade visual própria.' },
       { question: 'O drone funciona bem em Ribeirão Pires?', answer: 'Muito bem — a topografia da região, com áreas verdes e propriedades rurais, é excelente para imagens aéreas. O Espaço Vista Verde especialmente tem panoramas abertos que o drone valoriza. Ivan Dias sempre verifica a regulamentação local antes do evento.' },
-      { question: 'Quanto custa um fotógrafo de casamento em Ribeirão Pires?', answer: 'Os valores são equivalentes ao mercado do ABC Paulista — pacotes a partir de R$ 5.500 para cobertura completa. A taxa de deslocamento pode aplicar-se dependendo do horário e duração do evento.' },
+      { question: 'Quanto custa um fotógrafo de casamento em Ribeirão Pires?', answer: 'Os valores são sob consulta. A taxa de deslocamento pode aplicar-se dependendo do horário e duração do evento.' },
     ],
   },
 
@@ -8438,7 +8438,7 @@ export const posts: Post[] = [
       { question: 'Ivan Dias fotografa casamentos no Casarão La Villa?', answer: 'Sim — Ivan Dias atende casamentos no Casarão La Villa e na região de Mogi das Cruzes. Entre em contato para verificar disponibilidade.' },
       { question: 'O Fusca vintage aparece nas fotos?', answer: 'Sim — o Fusca é um dos elementos mais icônicos do espaço e Ivan Dias inclui composições com o carro no roteiro fotográfico do casamento. É garantia de fotos únicas que identificam o espaço instantaneamente.' },
       { question: 'Drone é recomendado para a fazenda?', answer: 'Muito — os campos abertos da fazenda histórica vistos de cima criam imagens aéreas que ficam entre as mais marcantes de qualquer cobertura no Casarão La Villa.' },
-      { question: 'Quanto custa fotografar no Casarão La Villa?', answer: 'Os pacotes partem de R$ 7.000 para eventos em Mogi das Cruzes. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
+      { question: 'Quanto custa fotografar no Casarão La Villa?', answer: 'Os valores são sob consulta. Solicite orçamento pelo WhatsApp — resposta em até 24 horas.' },
     ],
   },
 
@@ -8711,7 +8711,7 @@ export const posts: Post[] = [
       { question: 'A arquitetura histórica aparece nas fotos?', answer: 'Sim — as pinturas internas de 1943 e os elementos arquitetônicos históricos da Matriz são recursos fotográficos que aparecem como elementos de enquadramento e contexto nas fotos. Ivan Dias mapeia os melhores ângulos para aproveitar essa riqueza durante a visita técnica prévia.' },
       { question: 'Ivan Dias fotografa casamentos na Matriz de São Caetano?', answer: 'Ivan Dias atende casamentos em São Caetano do Sul e na região do ABC. Como a Matriz não exige credenciamento de fornecedores, o casal pode contratá-lo diretamente. Entre em contato para verificar disponibilidade.' },
       { question: 'Qual é a capacidade da Matriz Sagrada Família de São Caetano?', answer: 'Consulte a secretaria paroquial para capacidade exata e configurações disponíveis para a cerimônia.' },
-      { question: 'Quanto custa fotografar um casamento na Matriz de São Caetano?', answer: 'Os pacotes de Ivan Dias para casamentos no ABC partem de R$ 5.500 para coberturas completas. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotografar um casamento na Matriz de São Caetano?', answer: 'Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
     ],
   },
 
@@ -8867,7 +8867,7 @@ export const posts: Post[] = [
       { question: 'A fotografia de mini-wedding é diferente da fotografia de casamento grande?', answer: 'Sim — fundamentalmente. Com menos convidados, o fotógrafo tem acesso a cada pessoa durante todo o evento. Isso produz fotos com mais profundidade emocional, rostos expressivos próximos e momentos espontâneos que eventos grandes tornam impossíveis de capturar.' },
       { question: 'Flash é usado na cobertura da célula?', answer: 'Com luz natural disponível e espaço de integração com vegetação, Ivan Dias prioriza a luz natural na cobertura — usando flash apenas quando tecnicamente necessário. A atmosfera rústica do espaço é preservada com essa abordagem.' },
       { question: 'Ivan Dias fotografa casamentos na Capela São Francisco de Assis?', answer: 'Ivan Dias atende casamentos na Vila São Francisco e na região de Osasco. Entre em contato para verificar disponibilidade para a sua data.' },
-      { question: 'Quanto custa a fotografia de um mini-wedding?', answer: 'Mini-weddings têm cobertura naturalmente mais compacta — geralmente de 4 a 6 horas. Os pacotes partem de R$ 4.500. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa a fotografia de um mini-wedding?', answer: 'Mini-weddings têm cobertura naturalmente mais compacta — geralmente de 4 a 6 horas. Os valores são sob consulta. Solicite orçamento personalizado pelo WhatsApp.' },
     ],
   },
 
@@ -8956,10 +8956,10 @@ export const posts: Post[] = [
           caption: 'Casamento no campo — comparativo por região (2025-2026)',
           headers: ['Região', 'Distância de SP', 'Perfil', 'Faixa de preço fotografia'],
           rows: [
-            ['Mairiporã / Cantareira', '30-40 km', 'Mata atlântica, chácaras', 'R$ 5.500-R$ 11.000'],
-            ['Ribeirão Pires', '40 km', 'Rural, vegetação nativa', 'R$ 5.500-R$ 10.000'],
-            ['Mogi das Cruzes', '50-60 km', 'Fazendas históricas, campos', 'R$ 6.000-R$ 11.000'],
-            ['Grupo Quintal (rural)', 'Dentro de SP', 'Farm/Fresh Wedding', 'R$ 6.000-R$ 13.000'],
+            ['Mairiporã / Cantareira', '30-40 km', 'Mata atlântica, chácaras', 'sob consulta'],
+            ['Ribeirão Pires', '40 km', 'Rural, vegetação nativa', 'sob consulta'],
+            ['Mogi das Cruzes', '50-60 km', 'Fazendas históricas, campos', 'sob consulta'],
+            ['Grupo Quintal (rural)', 'Dentro de SP', 'Farm/Fresh Wedding', 'sob consulta'],
           ],
         },
       },
@@ -8970,7 +8970,7 @@ export const posts: Post[] = [
     ],
     faq: [
       { question: 'Quais são os melhores espaços para casamento no campo perto de SP?', answer: 'Mairiporã (Ravena Garden, Sítio Florentino, Quinta da Cantareira, Villa Vezzane, Mon Chalé, Casa Pôr do Sol), Ribeirão Pires (Estância Silvestre, Chácara Flores, Espaço Vista Verde) e Mogi das Cruzes (Villa Castanieri, Casarão La Villa) concentram os melhores espaços a menos de 1 hora de SP.' },
-      { question: 'Quanto custa um fotógrafo para casamento no campo?', answer: 'Os pacotes variam de R$ 5.500 a R$ 13.000 dependendo da região, duração da cobertura e inclusão de drone. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa um fotógrafo para casamento no campo?', answer: 'Os valores são sob consulta.' },
       { question: 'Casamento ao ar livre precisa de plano B para chuva?', answer: 'Sim — todo casamento ao ar livre precisa de plano B definido com o espaço e comunicado ao fotógrafo. Ivan Dias planeja o roteiro fotográfico com alternativas para chuva, garantindo que o álbum não seja prejudicado independentemente do clima.' },
       { question: 'O drone funciona em todos os espaços rurais?', answer: 'Na maioria sim — espaços rurais fora das zonas de restrição aérea dos aeroportos de SP são excelentes para drone. Ivan Dias verifica a regulamentação local antes de cada evento e opera com habilitação ANAC.' },
       { question: 'Qual a melhor época para casamento no campo em SP?', answer: 'Março a maio e setembro a novembro oferecem a melhor combinação de clima, luz e baixo risco de chuva. O inverno tem dias secos mas pode ter neblina matinal. O verão tem risco de chuva no fim de tarde.' },
@@ -9060,11 +9060,11 @@ export const posts: Post[] = [
           caption: 'Casamento na cidade — comparativo por região',
           headers: ['Região', 'Espaços mapeados', 'Perfil', 'Faixa fotografia'],
           rows: [
-            ['Grupo Welucci (SP)', '13 unidades', 'Urbano sofisticado', 'R$ 6.000-R$ 14.000'],
-            ['Santo André', '12 espaços', 'Buffets tradicionais e modernos', 'R$ 5.500-R$ 14.000'],
-            ['São Bernardo', '7 espaços', 'Tradicionais e contemporâneos', 'R$ 5.500-R$ 10.000'],
-            ['São Caetano', '5 espaços', 'Compactos e sofisticados', 'R$ 5.500-R$ 10.000'],
-            ['Osasco / Alphaville', '5 espaços', 'Alto padrão', 'R$ 6.000-R$ 12.000'],
+            ['Grupo Welucci (SP)', '13 unidades', 'Urbano sofisticado', 'sob consulta'],
+            ['Santo André', '12 espaços', 'Buffets tradicionais e modernos', 'sob consulta'],
+            ['São Bernardo', '7 espaços', 'Tradicionais e contemporâneos', 'sob consulta'],
+            ['São Caetano', '5 espaços', 'Compactos e sofisticados', 'sob consulta'],
+            ['Osasco / Alphaville', '5 espaços', 'Alto padrão', 'sob consulta'],
           ],
         },
       },
@@ -9074,7 +9074,7 @@ export const posts: Post[] = [
       { question: 'Casamento na cidade é mais barato que no campo?', answer: 'Não necessariamente — os valores dependem do espaço e do formato do evento, não da localização. Espaços urbanos de alto padrão podem custar mais que chácaras. A vantagem urbana é na logística: sem deslocamento longo e sem dependência de clima.' },
       { question: 'Ivan Dias fotografa casamentos em buffets e espaços de eventos?', answer: 'Sim — com 15 anos de experiência e 700+ casamentos, a maioria em espaços urbanos de SP e ABC. Ivan Dias conhece os principais espaços e seus desafios de iluminação.' },
       { question: 'A iluminação do salão afeta as fotos?', answer: 'Sim — iluminação artificial é o principal desafio técnico de casamentos urbanos. LED colorido, spots direcionais e iluminação mista exigem configurações específicas de câmera. Ivan Dias mapeia a iluminação de cada espaço durante a visita técnica prévia.' },
-      { question: 'Quanto custa fotógrafo para casamento na cidade?', answer: 'Os pacotes variam de R$ 5.500 a R$ 14.000 dependendo da duração da cobertura e dos serviços incluídos. Solicite orçamento personalizado pelo WhatsApp.' },
+      { question: 'Quanto custa fotógrafo para casamento na cidade?', answer: 'Os valores são sob consulta.' },
       { question: 'Vale fazer ensaio externo se o casamento é em buffet?', answer: 'Muito — o ensaio do casal em ambiente externo (parque, rua, cenário urbano) complementa as fotos do espaço fechado e garante variedade visual no álbum. Ivan Dias planeja esse momento no roteiro do dia.' },
     ],
   },
@@ -9132,7 +9132,7 @@ export const posts: Post[] = [
       { question: 'Qual a melhor cidade do interior para casamento?', answer: 'Depende do perfil: Campinas para infraestrutura completa, Jundiaí para vinícolas e sofisticação, Atibaia para clima serrano e natureza, Itu para fazendas históricas. Cada destino tem personalidade fotográfica própria.' },
       { question: 'Vale a pena casar no interior em vez de SP?', answer: 'Para casais que querem cenário natural, custo-benefício e ambiente mais tranquilo, sim. Para quem prioriza acessibilidade e variedade de fornecedores, a capital pode ser mais prática. O resultado fotográfico depende mais do espaço e do fotógrafo do que da localização.' },
       { question: 'O fotógrafo faz visita técnica no interior?', answer: 'Ivan Dias realiza visita técnica em todos os espaços — inclusive no interior. Para destinos mais distantes, a visita pode ser agendada em uma data específica antes do evento.' },
-      { question: 'Quanto custa fotógrafo para casamento no interior de SP?', answer: 'Os pacotes têm a mesma faixa de valores de SP — R$ 5.500 a R$ 14.000 dependendo da duração e dos serviços. A eventual taxa de deslocamento é incluída no orçamento.' },
+      { question: 'Quanto custa fotógrafo para casamento no interior de SP?', answer: 'Os valores são sob consulta.' },
     ],
   },
 ];
