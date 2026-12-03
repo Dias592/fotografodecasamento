@@ -15,6 +15,8 @@ const PAGE_LASTMODS = {
   '/fotografo-de-casamento-santo-andre/': '2026-07-14',
   '/fotografo-de-casamento-sao-bernardo-do-campo/': '2026-07-14',
   '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-07-14',
+  '/fotografo-de-casamento-guaruja/': '2026-12-03',
+  '/fotografo-de-casamento-ilhabela/': '2026-12-03',
 };
 
 module.exports = {
@@ -29,6 +31,8 @@ module.exports = {
     '/blog/fotografo-casamento-pinheiros-sp/',
     '/blog/fotografo-casamento-vila-mariana-sp/',
     '/blog/fotografo-casamento-drone-sp/',
+    '/blog/fotografo-de-casamento-guaruja/',
+    '/blog/fotografo-de-casamento-ilhabela/',
   ],
   transform: async (config, path) => {
     const p = path.replace(/\/+$/, '') || '/';
@@ -53,6 +57,9 @@ module.exports = {
     } else if (p === '/blog') {
       priority = 0.7;
       changefreq = 'weekly';
+    } else if (p.startsWith('/fotografo-de-casamento-')) {
+      priority = 0.8;
+      changefreq = 'monthly';
     } else if (p.startsWith('/servicos/')) {
       priority = 0.8;
       changefreq = 'monthly';

@@ -6,10 +6,10 @@ import { getBreadcrumbListSchema } from '@/lib/schema';
 import { SHIMMER_BLUR_DATA_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Sobre Ivan Dias | Fotógrafo de Casamento São Paulo',
-  description: 'Conheça Ivan Dias, fotógrafo de casamento em São Paulo com mais de 15 anos de experiência e 700 casamentos registrados. Uma história de paixão pela fotografia.',
+  title: 'Sobre Ivan Dias | Wedding Photographer in São Paulo',
+  description: 'Ivan Dias — wedding photographer in São Paulo with 15+ years and 700+ weddings. Fotógrafo de casamento em SP com história de paixão pela fotografia.',
   alternates: { canonical: 'https://ivandiasfotografo.com.br/sobre/' },
-  openGraph: { url: '/sobre/' },
+  openGraph: { url: '/sobre/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
 };
 
 const TIMELINE = [

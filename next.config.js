@@ -89,6 +89,19 @@ const nextConfig = {
         permanent: true,
         statusCode: 301,
       },
+      // Blog posts promovidos a landing pages
+      {
+        source: '/blog/fotografo-de-casamento-guaruja/:path*',
+        destination: '/fotografo-de-casamento-guaruja/',
+        permanent: true,
+        statusCode: 301,
+      },
+      {
+        source: '/blog/fotografo-de-casamento-ilhabela/:path*',
+        destination: '/fotografo-de-casamento-ilhabela/',
+        permanent: true,
+        statusCode: 301,
+      },
     ];
   },
   webpack: (config, { dev }) => {
