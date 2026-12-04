@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   keywords: pageKeywords['fotografo-de-casamento-ilhabela'],
   alternates: { canonical: CANONICAL },
   openGraph: {
+    type: 'website',
     title: 'Fotógrafo de Casamento em Ilhabela | Ivan Dias',
     description:
       'Fotografia de casamento em Ilhabela e litoral norte de SP. Destination wedding na ilha com cobertura completa.',

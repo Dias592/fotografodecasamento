@@ -16,10 +16,11 @@ const CANONICAL = `https://ivandiasfotografo.com.br/${SLUG}/`;
 export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em Santo André | Ivan Dias',
   description:
-    'Ivan Dias, fotógrafo de casamento em Santo André e ABC Paulista. Cobertura completa, pré-wedding e mini wedding com mais de 700 casamentos registrados. Solicite orçamento.',
+    'Fotógrafo de casamento em Santo André e ABC Paulista. 700+ casamentos, cobertura completa, pré-wedding e mini wedding. Ivan Dias — solicite orçamento.',
   keywords: pageKeywords['santo-andre'],
   alternates: { canonical: CANONICAL },
   openGraph: {
+    type: 'website',
     title: 'Fotógrafo de Casamento em Santo André | Ivan Dias',
     description:
       'Fotografia de casamento em Santo André e ABC Paulista. Cobertura completa, pré-wedding e mini wedding.',

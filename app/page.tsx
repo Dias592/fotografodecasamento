@@ -4,7 +4,7 @@ import Hero from '@/components/Hero';
 import IntroMarquee from '@/components/IntroMarquee';
 import About from '@/components/About';
 import SchemaOrg from '@/components/SchemaOrg';
-import { getHomeFAQSchema } from '@/lib/schema';
+import { getHomeFAQSchema, getLocalBusinessSchema } from '@/lib/schema';
 import { posts } from '@/lib/posts';
 import { pageKeywords } from '@/lib/seo-keywords';
 
@@ -19,7 +19,7 @@ const Footer = dynamic(() => import('@/components/Footer'), { ssr: true });
 export const metadata: Metadata = {
   title: 'Ivan Dias | Fotógrafo de Casamento em São Paulo',
   description:
-    'Fotografia de casamento autoral em São Paulo. Mais de 700 casamentos registrados, 15 anos de experiência e cobertura completa, pré-wedding, mini wedding e drone.',
+    'Fotógrafo de casamento em São Paulo. 700+ casamentos, 15 anos de experiência. Cobertura completa, pré-wedding, mini wedding e drone. Solicite orçamento.',
   keywords: pageKeywords['home'],
   alternates: { canonical: '/' },
   openGraph: {
@@ -34,6 +34,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
+      <SchemaOrg schema={getLocalBusinessSchema()} />
       <SchemaOrg schema={getHomeFAQSchema()} />
       <Hero />
       <IntroMarquee />

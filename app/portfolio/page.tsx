@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Portfólio de Casamentos | Ivan Dias Fotógrafo SP',
   description: 'Veja os registros de casamentos, pré-weddings e mini weddings fotografados por Ivan Dias em São Paulo. Mais de 700 casamentos com estilo autoral e emotivo.',
   alternates: { canonical: 'https://ivandiasfotografo.com.br/portfolio/' },
-  openGraph: { url: '/portfolio/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
+  openGraph: { type: 'website', title: 'Portfólio de Casamentos | Ivan Dias Fotógrafo SP', url: '/portfolio/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
 };
 
 export default function PortfolioPage() {

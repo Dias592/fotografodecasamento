@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   keywords: pageKeywords['fotografo-de-casamento-guaruja'],
   alternates: { canonical: CANONICAL },
   openGraph: {
+    type: 'website',
     title: 'Fotógrafo de Casamento no Guarujá | Ivan Dias',
     description:
       'Fotografia de casamento no Guarujá e litoral de SP. Destination wedding na praia com cobertura completa.',

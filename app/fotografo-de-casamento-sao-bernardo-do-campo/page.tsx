@@ -16,10 +16,11 @@ const CANONICAL = `https://ivandiasfotografo.com.br/${SLUG}/`;
 export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em São Bernardo do Campo | Ivan Dias',
   description:
-    'Ivan Dias, fotógrafo de casamento em São Bernardo do Campo e ABC Paulista. Cobertura completa, pré-wedding e mini wedding com mais de 700 casamentos registrados. Solicite orçamento.',
+    'Fotógrafo de casamento em São Bernardo do Campo e ABC Paulista. 700+ casamentos, cobertura completa, pré-wedding e mini wedding. Ivan Dias — solicite orçamento.',
   keywords: pageKeywords['sao-bernardo'],
   alternates: { canonical: CANONICAL },
   openGraph: {
+    type: 'website',
     title: 'Fotógrafo de Casamento em São Bernardo do Campo | Ivan Dias',
     description:
       'Fotografia de casamento em São Bernardo do Campo e ABC Paulista. Cobertura completa, pré-wedding e mini wedding.',
