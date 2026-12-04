@@ -22,6 +22,12 @@ const nextConfig = {
   async headers() {
     return [
       {
+        source: '/',
+        headers: [
+          { key: 'Link', value: '<https://ivandiasfotografo.com.br/llms.txt>; rel="alternate"; type="text/plain"; title="llms.txt"' },
+        ],
+      },
+      {
         source: '/(.*)',
         headers: [
           { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },

@@ -1,0 +1,13 @@
+{
+  "name": "Ivan Dias Fotografia",
+  "version": "1.0.0",
+  "description": "Fotógrafo de casamento em São Paulo — cobertura completa, pré-wedding, mini wedding e drone.",
+  "endpoint": "https://ivandiasfotografo.com.br/",
+  "capabilities": ["read"],
+  "contact": {
+    "email": "contato@ivandiasfotografo.com.br",
+    "url": "https://ivandiasfotografo.com.br/contato/"
+  },
+  "about": "https://ivandiasfotografo.com.br/sobre/",
+  "terms": "https://ivandiasfotografo.com.br/sobre/"
+}

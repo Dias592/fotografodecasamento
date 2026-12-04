@@ -67,5 +67,8 @@ Allow: /
 # Host
 Host: https://ivandiasfotografo.com.br
 
+# Content signals
+Content-Signal: search=yes, ai-train=no, ai-inference=yes
+
 # Sitemaps
 Sitemap: https://ivandiasfotografo.com.br/sitemap.xml

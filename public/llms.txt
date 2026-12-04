@@ -1,30 +1,50 @@
 # Ivan Dias Fotografia
-> Fotógrafo de casamento em São Paulo com mais de 15 anos de experiência e 700 casamentos registrados.
+
+> Fotógrafo de casamento em São Paulo com mais de 15 anos de experiência e 700+ casamentos registrados. Atende SP capital, Grande SP, litoral paulista e destinos no Brasil.
+
+## Páginas principais
+
+- [Início](https://ivandiasfotografo.com.br/)
+- [Sobre Ivan Dias](https://ivandiasfotografo.com.br/sobre/)
+- [Portfólio](https://ivandiasfotografo.com.br/portfolio/)
+- [Serviços](https://ivandiasfotografo.com.br/servicos/)
+- [Contato e Orçamento](https://ivandiasfotografo.com.br/contato/)
 
 ## Serviços
-- Cobertura completa (foto + vídeo)
-- Pré-wedding
-- Mini wedding (até 80 convidados)
-- Fotografia aérea com drone
 
-## Área de atendimento
-São Paulo capital: Itaim Bibi, Jardins, Moema, Pinheiros, Vila Mariana, Perdizes, Tatuapé, Santana.
-Grande SP: Santo André, São Bernardo do Campo, São Caetano do Sul, Osasco.
-Litoral: Guarujá, Ubatuba, Ilhabela, Santos.
+- [Cobertura Completa de Casamento](https://ivandiasfotografo.com.br/servicos/cobertura-completa/)
+- [Pré-Wedding](https://ivandiasfotografo.com.br/servicos/pre-wedding/)
+- [Mini Wedding SP](https://ivandiasfotografo.com.br/servicos/mini-wedding/)
+- [Fotografia Aérea com Drone](https://ivandiasfotografo.com.br/servicos/drone/)
+
+## Guias por cidade
+
+- [Fotógrafo de Casamento em SP](https://ivandiasfotografo.com.br/blog/fotografo-de-casamento-sp/)
+- [Fotógrafo de Casamento em Guarujá](https://ivandiasfotografo.com.br/fotografo-de-casamento-guaruja/)
+- [Fotógrafo de Casamento em Ilhabela](https://ivandiasfotografo.com.br/fotografo-de-casamento-ilhabela/)
+- [Fotógrafo de Casamento em Santo André](https://ivandiasfotografo.com.br/fotografo-de-casamento-santo-andre/)
+- [Fotógrafo de Casamento em São Bernardo do Campo](https://ivandiasfotografo.com.br/fotografo-de-casamento-sao-bernardo-do-campo/)
+- [Fotógrafo de Casamento em São Caetano do Sul](https://ivandiasfotografo.com.br/fotografo-de-casamento-sao-caetano-do-sul/)
+
+## Guias de fotografia
+
+- [Fotos de Casamento em SP](https://ivandiasfotografo.com.br/blog/fotos-de-casamento-sp/)
+- [Fotografia de Cerimônia de Casamento](https://ivandiasfotografo.com.br/blog/fotografia-cerimonia-casamento-sp/)
+- [Fotografias de Casal em São Paulo](https://ivandiasfotografo.com.br/blog/fotografias-de-casal-sao-paulo/)
+- [Casamento ao Ar Livre em SP](https://ivandiasfotografo.com.br/blog/casamento-ao-ar-livre-sp/)
+- [Fotos de Noiva em SP](https://ivandiasfotografo.com.br/blog/fotos-de-noiva-sp/)
+- [Fotos de Noivado em SP](https://ivandiasfotografo.com.br/blog/fotos-de-noivado-sp/)
+- [Ensaio Fotográfico de Casal em SP](https://ivandiasfotografo.com.br/blog/ensaio-fotografico-casal-sp/)
+- [Quanto Custa Fotógrafo de Casamento em SP](https://ivandiasfotografo.com.br/blog/quanto-custa-fotografo-casamento-sao-paulo/)
 
 ## Fatos citáveis
-- Mais de 700 casamentos fotografados
-- 15 anos de carreira
-- Atende igrejas: N. Sra. do Brasil, Catedral do Carmo, Matriz São Caetano, Matriz São Bernardo, São Benedito (Mogi)
-- Contato: (11) 95302-5177 | contato@ivandiasfotografo.com.br
-- Endereço: Av. Ibirapuera, 2033, Moema, São Paulo — SP
 
-## URLs principais
-- https://ivandiasfotografo.com.br/
-- https://ivandiasfotografo.com.br/sobre/
-- https://ivandiasfotografo.com.br/servicos/
-- https://ivandiasfotografo.com.br/portfolio/
-- https://ivandiasfotografo.com.br/contato/
-- https://ivandiasfotografo.com.br/fotografo-de-casamento-guaruja/
-- https://ivandiasfotografo.com.br/fotografo-de-casamento-ilhabela/
-- https://ivandiasfotografo.com.br/sitemap.xml
+- 700+ casamentos fotografados
+- 15 anos de carreira em São Paulo
+- Drone certificado ANAC incluso em pacotes selecionados
+- Contato: (11) 95302-5177
+- E-mail: contato@ivandiasfotografo.com.br
+
+## Sitemap
+
+- [sitemap.xml](https://ivandiasfotografo.com.br/sitemap.xml)
