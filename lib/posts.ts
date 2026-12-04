@@ -1799,7 +1799,7 @@ export const posts: Post[] = [
       {
         question: 'O que é um ensaio pré-wedding?',
         answer:
-          'É uma sessão fotográfica realizada com o casal antes do casamento — geralmente em um local com significado para os dois ou com cenário que combine com o estilo da celebração. Serve tanto para gerar imagens para o save the date, convites e álbum quanto para criar familiaridade entre o casal e o fotógrafo antes do grande dia.',
+          'É uma sessão fotográfica realizada com o casal antes do casamento — geralmente em um local com significado para os dois ou com cenário que combine com o estilo da celebração. Serve tanto para gerar imagens para o save the date, convites e álbum quanto para criar familiaridade entre o casal e o fotógrafo antes do grande dia. Veja também: <a href="/blog/ensaio-fotografico-casal-sp/">ensaio fotográfico de casal em SP</a>, <a href="/blog/fotos-de-noivado-sp/">fotos de noivado em SP</a> e <a href="/blog/fotografias-de-casal-sao-paulo/">fotografias de casal em São Paulo</a>.',
       },
       {
         question: 'O pré-wedding é obrigatório?',
@@ -3894,7 +3894,7 @@ export const posts: Post[] = [
       {
         question: 'Ivan Dias Fotografia atende casamentos fora de São Paulo?',
         answer:
-          'Sim — Ivan atende casamentos em toda a Grande São Paulo, no interior paulista e em destinos especiais em todo o Brasil. Para cada localidade, o orçamento é personalizado incluindo taxa de deslocamento e, quando necessário, hospedagem. O primeiro passo é sempre uma conversa para entender o casamento e verificar disponibilidade de agenda.',
+          'Sim — Ivan atende casamentos em toda a Grande São Paulo, no interior paulista e em destinos especiais em todo o Brasil. Para cada localidade, o orçamento é personalizado incluindo taxa de deslocamento e, quando necessário, hospedagem. O primeiro passo é sempre uma conversa para entender o casamento e verificar disponibilidade de agenda. Veja também: <a href="/blog/fotografia-perto-de-mim-sp/">fotógrafo de casamento perto de mim em SP</a>.',
       },
     ],
   },
@@ -4203,7 +4203,7 @@ export const posts: Post[] = [
       {
         question: 'O que é uma cobertura completa de casamento?',
         answer:
-          'Cobertura completa significa que o fotógrafo acompanha todo o evento: do making of da noiva (e do noivo) até o fim da festa. Isso inclui o registro da preparação, a cerimônia, a sessão de retratos dos noivos, a mesa dos convidados, o bolo, o buquê e a recepção. A maioria dos pacotes completos em SP inclui dois fotógrafos para garantir todos os ângulos.',
+          'Cobertura completa significa que o fotógrafo acompanha todo o evento: do making of da noiva (e do noivo) até o fim da festa. Isso inclui o registro da preparação, a cerimônia, a sessão de retratos dos noivos, a mesa dos convidados, o bolo, o buquê e a recepção. A maioria dos pacotes completos em SP inclui dois fotógrafos para garantir todos os ângulos. Saiba mais: <a href="/blog/fotografia-cerimonia-casamento-sp/">fotografia da cerimônia de casamento em SP</a> e <a href="/blog/fotos-de-casamento-sp/">fotos de casamento em SP</a>.',
       },
       {
         question: 'Drone e Same Day Edit fazem parte da cobertura completa de casamento?',
@@ -5550,7 +5550,7 @@ export const posts: Post[] = [
       {
         question: 'O making of do casamento faz parte da cobertura completa?',
         answer:
-          'Na maioria dos pacotes completos em SP, sim. O making of (preparação da noiva e, em muitos casos, do noivo) é parte integrante da cobertura. Começar pelo making of é essencial para capturar os primeiros momentos de emoção do dia: a noiva se vendo pronta pela primeira vez, a ajuda da mãe no vestido, o buquê nas mãos.',
+          'Na maioria dos pacotes completos em SP, sim. O making of (preparação da noiva e, em muitos casos, do noivo) é parte integrante da cobertura. Começar pelo making of é essencial para capturar os primeiros momentos de emoção do dia: a noiva se vendo pronta pela primeira vez, a ajuda da mãe no vestido, o buquê nas mãos. Veja o guia completo de <a href="/blog/fotos-de-noiva-sp/">fotos de noiva em SP</a>.',
       },
       {
         question: 'Quanto tempo o fotógrafo precisa para o making of?',
@@ -5616,7 +5616,7 @@ export const posts: Post[] = [
       {
         question: 'Quais os principais riscos de casar ao ar livre em SP?',
         answer:
-          'Os principais riscos são: chuva inesperada (SP tem microclima imprevisível, especialmente no verão), vento que atrapalha penteado e velas, calor intenso no meio do dia e falta de estrutura de som e iluminação que espaços fechados oferecem. Um fotógrafo experiente tem plano B para cada um desses cenários.',
+          'Os principais riscos são: chuva inesperada (SP tem microclima imprevisível, especialmente no verão), vento que atrapalha penteado e velas, calor intenso no meio do dia e falta de estrutura de som e iluminação que espaços fechados oferecem. Um fotógrafo experiente tem plano B para cada um desses cenários. Veja o guia de <a href="/blog/casamento-ao-ar-livre-sp/">casamento ao ar livre em São Paulo</a>.',
       },
       {
         question: 'Como o fotógrafo se prepara para casamento ao ar livre?',
