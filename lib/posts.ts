@@ -9197,7 +9197,7 @@ export const posts: Post[] = [
         h3s: [
           { title: 'Making of', content: '<p>A preparação da noiva (e do noivo, quando contratado) é registrada com atenção aos detalhes — vestido, véu, sapatos, buquê, joias — além dos momentos de emoção com família e amigos antes da cerimônia começar.</p>' },
           { title: 'Cerimônia', content: '<p>Entrada, votos, troca de alianças, primeiro beijo como casados — cada momento da cerimônia é coberto com múltiplos ângulos, garantindo que nenhum registro importante se perca. <a href="/blog/fotografia-cerimonia-casamento-sp/">Saiba mais sobre fotografia de cerimônia.</a></p>' },
-          { title: 'Fotos externas do casal', content: '<p>No intervalo entre cerimônia e festa, Ivan conduz uma sessão rápida com o casal em locação externa ou no próprio espaço — 15 a 30 minutos para criar as imagens icônicas do álbum. <a href="/blog/pre-wedding/">Veja o guia de pré-wedding.</a></p>' },
+          { title: 'Fotos externas do casal', content: '<p>No intervalo entre cerimônia e festa, Ivan conduz uma sessão rápida com o casal em locação externa ou no próprio espaço — 15 a 30 minutos para criar as imagens icônicas do álbum. <a href="/blog/ensaio-pre-casamento-fotografo/">Veja o guia de pré-wedding.</a></p>' },
           { title: 'Festa e recepção', content: '<p>Entrada dos noivos, primeiro dance, valsa, brinde, corte do bolo, bouquet toss e os momentos espontâneos na pista de dança. Ivan registra a festa com flash de forma a preservar a atmosfera do espaço.</p>' },
           { title: 'Detalhes', content: '<p>Mesa posta, decoração, convites, lembranças, bolo — os detalhes contam a história do projeto visual do casamento. Ivan reserva tempo específico para esses registros antes dos convidados chegarem.</p>' },
         ],
@@ -9387,8 +9387,8 @@ export const posts: Post[] = [
       {
         h2: 'Tipos de ensaio fotográfico de casal',
         h3s: [
-          { title: 'Pré-wedding', content: '<p>O ensaio feito antes do casamento, que serve tanto como registro do período de noivado quanto como preparação do casal para o dia oficial. <a href="/blog/pre-wedding/">Guia completo de pré-wedding.</a></p>' },
-          { title: 'Pós-wedding', content: '<p>Realizado após o casamento, frequentemente em locação especial ou destino — a lua de mel, por exemplo. Permite mais liberdade criativa sem a pressão do cronograma do casamento. <a href="/blog/pos-wedding/">Saiba mais sobre pós-wedding.</a></p>' },
+          { title: 'Pré-wedding', content: '<p>O ensaio feito antes do casamento, que serve tanto como registro do período de noivado quanto como preparação do casal para o dia oficial. <a href="/blog/ensaio-pre-casamento-fotografo/">Guia completo de pré-wedding.</a></p>' },
+          { title: 'Pós-wedding', content: '<p>Realizado após o casamento, frequentemente em locação especial ou destino — a lua de mel, por exemplo. Permite mais liberdade criativa sem a pressão do cronograma do casamento. <a href="/blog/fotos-casal-apos-casamento/">Saiba mais sobre pós-wedding.</a></p>' },
           { title: 'Trash the dress', content: '<p>Versão radical do pós-wedding: a noiva veste o vestido do casamento em locação inusitada — praia, campo, piscina. Cria imagens icônicas e inesquecíveis.</p>' },
           { title: 'Ensaio de casal sem casamento', content: '<p>Simplesmente um registro profissional de um casal — seja para presentear, decorar a casa, celebrar um aniversário de relacionamento ou preservar um momento da vida a dois.</p>' },
         ],
