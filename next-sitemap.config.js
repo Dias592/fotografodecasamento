@@ -6,15 +6,15 @@ const postDateMap = Object.fromEntries(
 
 // Atualizar manualmente quando o conteúdo da página mudar de fato
 const PAGE_LASTMODS = {
-  '/': '2026-07-14',
-  '/sobre/': '2026-07-14',
-  '/contato/': '2026-07-14',
-  '/portfolio/': '2026-07-14',
-  '/blog/': '2026-07-28',
-  '/servicos/': '2026-07-14',
-  '/fotografo-de-casamento-santo-andre/': '2026-07-14',
-  '/fotografo-de-casamento-sao-bernardo-do-campo/': '2026-07-14',
-  '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-07-14',
+  '/': '2026-12-03',
+  '/sobre/': '2026-12-03',
+  '/contato/': '2026-12-03',
+  '/portfolio/': '2026-12-03',
+  '/blog/': '2026-12-03',
+  '/servicos/': '2026-12-03',
+  '/fotografo-de-casamento-santo-andre/': '2026-12-03',
+  '/fotografo-de-casamento-sao-bernardo-do-campo/': '2026-12-03',
+  '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-12-03',
   '/fotografo-de-casamento-guaruja/': '2026-12-03',
   '/fotografo-de-casamento-ilhabela/': '2026-12-03',
 };

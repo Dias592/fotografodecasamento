@@ -1794,6 +1794,7 @@ export const posts: Post[] = [
     excerpt:
       'O pré-wedding vai muito além de fotos bonitas para o save the date. Veja por que essa sessão pode transformar a experiência fotográfica do casamento — e quando ela faz mais sentido.',
     date: '2025-09-29',
+    updatedDate: '2026-12-04',
     image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-13.webp',
     faq: [
       {
@@ -3864,6 +3865,7 @@ export const posts: Post[] = [
     excerpt:
       'A busca por "fotógrafo de casamento perto de mim" é uma das mais feitas por noivos no Google. Mas a localização deveria ser o último critério na escolha — veja o que realmente importa e como encontrar o fotógrafo certo independentemente de onde ele esteja.',
     date: '2026-04-16',
+    updatedDate: '2026-12-04',
     image: '/images/galeria/festa/casamento-sao-paulo-festa-03.webp',
     faq: [
       {
@@ -4198,6 +4200,7 @@ export const posts: Post[] = [
     excerpt:
       'Cobertura completa vai além de "fotografar o casamento". Veja o que esse tipo de pacote inclui em São Paulo e o que normalmente é cobrado separadamente.',
     date: '2026-06-14',
+    updatedDate: '2026-12-04',
     image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-19.webp',
     faq: [
       {
@@ -5545,6 +5548,7 @@ export const posts: Post[] = [
     excerpt:
       'A preparação da noiva guarda alguns dos momentos mais emocionantes do casamento. Veja por que o making of vale cada clique.',
     date: '2025-01-11',
+    updatedDate: '2026-12-04',
     image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-03.webp',
     faq: [
       {
@@ -5611,6 +5615,7 @@ export const posts: Post[] = [
     excerpt:
       'Chuva, vento e calor: veja os riscos de casar ao ar livre em São Paulo e como um fotógrafo experiente se prepara para eles.',
     date: '2025-01-07',
+    updatedDate: '2026-12-04',
     image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-07.webp',
     faq: [
       {
@@ -9144,7 +9149,7 @@ export const posts: Post[] = [
     excerpt: 'Fotografias de casal que contam uma história real: cada sessão com Ivan Dias começa pelo entendimento de quem são os dois — antes de qualquer pose. O resultado são retratos autênticos, seja em um parque da cidade, na Serra ou em uma rua da capital paulista.',
     date: '2026-12-01',
     updatedDate: '2026-12-01',
-    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-1.webp',
+    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-01.webp',
     sections: [
       {
         h2: 'O que são fotografias de casal e por que fazê-las',
@@ -9220,7 +9225,7 @@ export const posts: Post[] = [
     excerpt: 'A cerimônia é o coração do casamento — e os 20 a 60 minutos que ela dura são irrepetíveis. Ivan Dias registra cada momento com abordagem discreta e documental, sem interromper a emoção do rito para posar os noivos.',
     date: '2026-12-01',
     updatedDate: '2026-12-01',
-    image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-1.webp',
+    image: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-01.webp',
     sections: [
       {
         h2: 'Como Ivan Dias fotografa a cerimônia de casamento',
@@ -9305,7 +9310,7 @@ export const posts: Post[] = [
     excerpt: 'As fotos de noiva no dia do casamento são muito mais que registros de vestido e maquiagem — são a memória viva de horas únicas, compartilhadas com as pessoas mais próximas antes de uma das maiores emoções da vida.',
     date: '2026-12-01',
     updatedDate: '2026-12-01',
-    image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-1.webp',
+    image: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-01.webp',
     sections: [
       {
         h2: 'O making of da noiva: uma das partes mais emocionantes do casamento',
@@ -9341,7 +9346,7 @@ export const posts: Post[] = [
     excerpt: 'O noivado é um período único — de expectativa, planejamento e amor novo confirmado. Fotos de noivado criam um registro dessa fase antes de o casamento absorver toda a atenção. Ivan Dias conduz sessões descontraídas que mostram o casal como realmente é.',
     date: '2026-12-01',
     updatedDate: '2026-12-01',
-    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-5.webp',
+    image: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-05.webp',
     sections: [
       {
         h2: 'O que são fotos de noivado e por que fazê-las',
