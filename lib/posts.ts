@@ -9000,10 +9000,10 @@ export const posts: Post[] = [
       {
         h2: 'Destinos para casamento no litoral de SP',
         h3s: [
-          { title: 'Guarujá', content: '<p>O destino litorâneo mais acessível a partir de SP (85 km via Anchieta). Resorts, praias amplas e infraestrutura completa de eventos. <a href="/blog/fotografo-de-casamento-guaruja/">Guia completo de fotografia no Guarujá.</a></p>' },
+          { title: 'Guarujá', content: '<p>O destino litorâneo mais acessível a partir de SP (85 km via Anchieta). Resorts, praias amplas e infraestrutura completa de eventos. <a href="/fotografo-de-casamento-guaruja/">Guia completo de fotografia no Guarujá.</a></p>' },
           { title: 'Santos', content: '<p>A maior cidade do litoral paulista. Orla urbana com pôr do sol frontal, jardins da praia e centro histórico como cenários complementares. <a href="/blog/fotografo-de-casamento-santos/">Guia completo de Santos.</a></p>' },
           { title: 'Ubatuba', content: '<p>Natureza preservada com mais de 100 praias — das selvagens às acessíveis. Ideal para casamentos intimistas em pousadas pé na areia. <a href="/blog/fotografo-de-casamento-ubatuba/">Guia completo de Ubatuba.</a></p>' },
-          { title: 'Ilhabela', content: '<p>Ilha com cachoeiras, trilhas e praias paradisíacas. O destino mais exclusivo do litoral norte paulista para casamentos. <a href="/blog/fotografo-de-casamento-ilhabela/">Guia completo de Ilhabela.</a></p>' },
+          { title: 'Ilhabela', content: '<p>Ilha com cachoeiras, trilhas e praias paradisíacas. O destino mais exclusivo do litoral norte paulista para casamentos. <a href="/fotografo-de-casamento-ilhabela/">Guia completo de Ilhabela.</a></p>' },
           { title: 'Trancoso (BA)', content: '<p>Para casais que querem o destination wedding no Brasil — Trancoso combina rústico e sofisticado com uma luz que é referência mundial em fotografia. <a href="/blog/fotografo-de-casamento-trancoso/">Guia de Trancoso.</a></p>' },
         ],
       },
@@ -9274,7 +9274,7 @@ export const posts: Post[] = [
         h3s: [
           { title: 'Chácaras e fazendas', content: '<p>Propriedades rurais nos arredores de SP — Cotia, Embu-Guaçu, São Roque, Mairiporã — com área verde generosa, árvores antigas e espaço para tendas e decorações naturais. Ideal para casamentos com identidade rústica ou bohemian. <a href="/blog/casamento-no-campo-perto-de-sao-paulo/">Veja o guia de casamento no campo perto de SP.</a></p>' },
           { title: 'Jardins e espaços de eventos externos', content: '<p>Espaços de eventos com área externa bem estruturada — jardins iluminados, varandas e terraços. Combinam a praticidade de um espaço de eventos com a fotografia de luz natural. São Paulo e Grande SP têm dezenas de opções nesse formato.</p>' },
-          { title: 'Destinos naturais no estado de SP', content: '<p>Serra da Mantiqueira (<a href="/blog/fotografo-casamento-serra-mantiqueira/">guia</a>), litoral paulista (<a href="/blog/fotografo-de-casamento-ubatuba/">Ubatuba</a>, <a href="/blog/fotografo-de-casamento-ilhabela/">Ilhabela</a>, <a href="/blog/fotografo-de-casamento-guaruja/">Guarujá</a>) e interior (<a href="/blog/fotografo-de-casamento-atibaia/">Atibaia</a>) oferecem cenários naturais de alto impacto fotográfico para casamentos ao ar livre.</p>' },
+          { title: 'Destinos naturais no estado de SP', content: '<p>Serra da Mantiqueira (<a href="/blog/fotografo-casamento-serra-mantiqueira/">guia</a>), litoral paulista (<a href="/blog/fotografo-de-casamento-ubatuba/">Ubatuba</a>, <a href="/fotografo-de-casamento-ilhabela/">Ilhabela</a>, <a href="/fotografo-de-casamento-guaruja/">Guarujá</a>) e interior (<a href="/blog/fotografo-de-casamento-atibaia/">Atibaia</a>) oferecem cenários naturais de alto impacto fotográfico para casamentos ao ar livre.</p>' },
         ],
       },
       {
