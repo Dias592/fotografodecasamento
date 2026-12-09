@@ -17,6 +17,7 @@ const PAGE_LASTMODS = {
   '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-12-03',
   '/fotografo-de-casamento-guaruja/': '2026-12-03',
   '/fotografo-de-casamento-ilhabela/': '2026-12-03',
+  '/fotografo-de-casamento-moema/': '2026-12-08',
 };
 
 module.exports = {

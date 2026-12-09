@@ -124,18 +124,29 @@ export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
 
+const SERVICE_SEO: Record<string, { title: string; description: string; ogTitle: string; ogDescription: string }> = {
+  'cobertura-completa': {
+    title: 'Fotografia e Filmagem de Casamento SP | Ivan Dias',
+    description: 'Fotografia e filmagem de casamento em São Paulo. Cobertura completa do making of à festa — foto, vídeo e álbum impresso. 700+ casamentos. Solicite orçamento.',
+    ogTitle: 'Fotografia e Filmagem de Casamento SP | Ivan Dias',
+    ogDescription: 'Cobertura completa em foto e vídeo — making of, cerimônia, recepção e álbum impresso. São Paulo e Grande SP.',
+  },
+};
+
 export function generateMetadata({ params }: Props): Metadata {
   const service = getServiceBySlug(params.slug);
   if (!service) return {};
 
+  const seo = SERVICE_SEO[service.slug];
+
   return {
-    title: service.title,
-    description: service.description,
+    title: seo?.title ?? service.title,
+    description: seo?.description ?? service.description,
     keywords: pageKeywords[service.slug] ?? [],
     alternates: { canonical: `/servicos/${service.slug}/` },
     openGraph: {
-      title: `${service.title} | Ivan Dias Fotografia`,
-      description: service.shortDescription,
+      title: seo?.ogTitle ?? `${service.title} | Ivan Dias Fotografia`,
+      description: seo?.ogDescription ?? service.shortDescription,
       url: `/servicos/${service.slug}/`,
       images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }],
     },
