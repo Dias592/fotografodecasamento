@@ -16,7 +16,7 @@ const CANONICAL = `https://ivandiasfotografo.com.br/${SLUG}/`;
 export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em São Bernardo do Campo | Ivan Dias',
   description:
-    'Fotógrafo de casamento em São Bernardo do Campo e ABC Paulista. 700+ casamentos, cobertura completa, pré-wedding e mini wedding. Ivan Dias — solicite orçamento.',
+    'Fotógrafo de casamento em São Bernardo do Campo. Foto e filmagem, cobertura completa, pré-wedding e mini wedding. 700+ casamentos. Ivan Dias — solicite orçamento.',
   keywords: pageKeywords['sao-bernardo'],
   alternates: { canonical: CANONICAL },
   openGraph: {
@@ -38,12 +38,17 @@ const faqItems = [
   {
     question: 'Quanto custa um fotógrafo de casamento em São Bernardo do Campo?',
     answer:
-      'Os pacotes para casamentos em São Bernardo do Campo partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+      'Os valores variam conforme a cobertura escolhida — foto, filmagem ou pacote completo com making of, cerimônia, recepção e álbum impresso. Solicite um orçamento personalizado pelo WhatsApp.',
   },
   {
     question: 'Você atende mini weddings em São Bernardo do Campo?',
     answer:
       'Sim, atendo mini weddings com até 80 convidados em São Bernardo do Campo e região. Temos pacotes específicos para cerimônias intimistas com o mesmo cuidado fotográfico de uma grande celebração.',
+  },
+  {
+    question: 'Ivan Dias faz filmagem de casamento em São Bernardo do Campo?',
+    answer:
+      'Sim. A cobertura completa inclui foto e filmagem integradas — a mesma equipe registra o casamento do making of à festa, garantindo coerência de estilo entre as imagens e o vídeo entregue em alta resolução.',
   },
   {
     question: 'É possível fazer o ensaio pré-wedding em São Bernardo do Campo?',
