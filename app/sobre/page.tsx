@@ -6,10 +6,10 @@ import { getBreadcrumbListSchema, getFAQPageSchema } from '@/lib/schema';
 import { SHIMMER_BLUR_DATA_URL } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Sobre Ivan Dias | Wedding Photographer in São Paulo',
-  description: 'Ivan Dias — wedding photographer in São Paulo with 15+ years and 700+ weddings. Fotógrafo de casamento em SP com história de paixão pela fotografia.',
+  title: 'Sobre Ivan Dias | Fotógrafo de Casamento em São Paulo',
+  description: 'Ivan Dias — fotógrafo de casamento em São Paulo com mais de 15 anos e 700+ casamentos. Conheça a trajetória e o estilo documental de Ivan Dias.',
   alternates: { canonical: 'https://ivandiasfotografo.com.br/sobre/' },
-  openGraph: { type: 'website', title: 'Sobre Ivan Dias | Wedding Photographer in São Paulo', url: '/sobre/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
+  openGraph: { type: 'website', title: 'Sobre Ivan Dias | Fotógrafo de Casamento em São Paulo', url: '/sobre/', images: [{ url: '/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp', width: 1200, height: 630, alt: 'Ivan Dias - Fotógrafo de Casamento em São Paulo' }] },
 };
 
 const TIMELINE = [
@@ -30,10 +30,10 @@ export default function SobrePage() {
       />
       <SchemaOrg
         schema={getFAQPageSchema([
-          { question: 'Are you available for my wedding date?', answer: 'Dates fill up fast — send a message on WhatsApp or use the contact form and Ivan will confirm availability within 24 hours.' },
-          { question: 'Do you travel outside São Paulo?', answer: 'Yes. Ivan regularly covers weddings in Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso, and other destinations across Brazil.' },
-          { question: 'How do I get a quote?', answer: 'Every wedding is unique, so pricing is custom. Share your date, venue, and what you\'re looking for — Ivan will prepare a personalised proposal.' },
-          { question: 'Wedding photographer near me in São Paulo — is Ivan available?', answer: 'Ivan Dias is based in São Paulo and covers the entire Greater SP area and beyond. Search "wedding photographer near me São Paulo" and you will find him — or contact directly for availability.' },
+          { question: 'Ivan Dias está disponível para a minha data?', answer: 'As datas se esgotam rápido — envie uma mensagem pelo WhatsApp ou pelo formulário de contato e Ivan confirma a disponibilidade em até 24 horas.' },
+          { question: 'Ivan Dias atende fora de São Paulo?', answer: 'Sim. Ivan cobre casamentos em Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso e outros destinos pelo Brasil.' },
+          { question: 'Como solicitar um orçamento?', answer: 'Cada casamento é único, por isso os valores são personalizados. Compartilhe a data, o local e o que você busca — Ivan prepara uma proposta sob medida.' },
+          { question: 'Ivan Dias faz foto e filmagem de casamento?', answer: 'Sim. A cobertura completa inclui foto e filmagem com a mesma equipe, do making of à festa, entregando um resultado coeso e com identidade autoral.' },
         ])}
       />
 
@@ -102,26 +102,24 @@ export default function SobrePage() {
       <section className="bg-cream py-24 md:py-32">
         <div className="mx-auto max-w-4xl px-6 md:px-12">
           <h2 className="font-heading text-3xl font-bold tracking-tightest text-blue-deep md:text-4xl">
-            Wedding Photographer in São Paulo — Found You
+            Perguntas frequentes
           </h2>
-          <p className="mt-6 font-body text-base leading-relaxed text-blue-deep/70 md:text-lg">
-            If you searched for <em>photographer near me</em> or <em>wedding photographer near me</em> and landed here, you&apos;re in the right place. Ivan Dias is based in São Paulo and covers weddings across the entire Greater SP area, the coast, and destination venues throughout Brazil.
-          </p>
-          <p className="mt-4 font-body text-base leading-relaxed text-blue-deep/70 md:text-lg">
-            Proximity matters less than connection. Many couples travel from other states — or countries — to work with Ivan because the style, the story, and the trust are what truly make wedding photos last a lifetime.
-          </p>
           <dl className="mt-10 flex flex-col gap-8">
             <div>
-              <dt className="font-heading text-lg font-bold text-blue-deep">Are you available for my wedding date?</dt>
-              <dd className="mt-2 font-body text-base text-blue-deep/70">Dates fill up fast — send a message on WhatsApp or use the contact form and Ivan will confirm availability within 24 hours.</dd>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Ivan Dias está disponível para a minha data?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">As datas se esgotam rápido — envie uma mensagem pelo WhatsApp ou pelo formulário de contato e Ivan confirma a disponibilidade em até 24 horas.</dd>
             </div>
             <div>
-              <dt className="font-heading text-lg font-bold text-blue-deep">Do you travel outside São Paulo?</dt>
-              <dd className="mt-2 font-body text-base text-blue-deep/70">Yes. Ivan regularly covers weddings in Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso, and other destinations across Brazil.</dd>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Ivan Dias atende fora de São Paulo?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Sim. Ivan cobre casamentos em Santos, Guarujá, Ilhabela, Atibaia, Campos do Jordão, Trancoso e outros destinos pelo Brasil.</dd>
             </div>
             <div>
-              <dt className="font-heading text-lg font-bold text-blue-deep">How do I get a quote?</dt>
-              <dd className="mt-2 font-body text-base text-blue-deep/70">Every wedding is unique, so pricing is custom. Share your date, venue, and what you&apos;re looking for — Ivan will prepare a personalised proposal.</dd>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Como solicitar um orçamento?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Cada casamento é único, por isso os valores são personalizados. Compartilhe a data, o local e o que você busca — Ivan prepara uma proposta sob medida.</dd>
+            </div>
+            <div>
+              <dt className="font-heading text-lg font-bold text-blue-deep">Ivan Dias faz foto e filmagem de casamento?</dt>
+              <dd className="mt-2 font-body text-base text-blue-deep/70">Sim. A cobertura completa inclui foto e filmagem com a mesma equipe, do making of à festa, entregando um resultado coeso e com identidade autoral.</dd>
             </div>
           </dl>
         </div>
