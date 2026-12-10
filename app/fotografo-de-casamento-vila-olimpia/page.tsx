@@ -153,10 +153,10 @@ export default function VilaOlimpiaPage() {
 
         <div className="relative">
           <Image
-            src="/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp"
-            alt="Noivos se abraçando em casamento — Ivan Dias Fotógrafo"
+            src="/images/hero/fotografo-casamento-sao-paulo-noivos-igreja-flores.webp"
+            alt="Noivos em frente à igreja decorada com flores — Ivan Dias Fotógrafo"
             width={1400}
-            height={2172}
+            height={2100}
             sizes="(min-width: 768px) 50vw, 100vw"
             className="block h-auto w-full"
             priority
