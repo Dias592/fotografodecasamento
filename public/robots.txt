@@ -20,6 +20,10 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+# OAI-SearchBot
+User-agent: OAI-SearchBot
+Allow: /
+
 # ChatGPT-User
 User-agent: ChatGPT-User
 Allow: /

@@ -24,7 +24,8 @@ export function getLocalBusinessSchema() {
     url: SITE_URL,
     image: `${SITE_URL}/images/logo/ivan-dias-logo-preto.png`,
     telephone: PHONE,
-    priceRange: '$$$',
+    foundingDate: '2011',
+    priceRange: 'R$ 3.700 – R$ 19.700',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Av. Ibirapuera, 2033',
@@ -52,13 +53,87 @@ export function getLocalBusinessSchema() {
         closes: '14:00',
       },
     ],
-    areaServed: BAIRROS_ATENDIDOS.map((bairro) => ({
-      '@type': 'Place',
-      name: bairro,
-    })),
+    areaServed: [
+      {
+        '@type': 'GeoCircle',
+        geoMidpoint: {
+          '@type': 'GeoCoordinates',
+          latitude: -23.6078,
+          longitude: -46.6664,
+        },
+        geoRadius: '50000',
+        description: 'Atendimento sem taxa de deslocamento até 50 km de Moema, São Paulo',
+      },
+      ...BAIRROS_ATENDIDOS.map((bairro) => ({
+        '@type': 'Place' as const,
+        name: bairro,
+      })),
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Pacotes de Fotografia de Casamento 2027',
+      itemListElement: [
+        {
+          '@type': 'Offer',
+          name: 'Pacote Contando Quilates',
+          description: 'Casamento intimista: 1 fotógrafo, fotos em alta resolução para download.',
+          price: '3700.00',
+          priceCurrency: 'BRL',
+          url: `${SITE_URL}/servicos/`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'Pacote Encantare Mini Wedding',
+          description: 'Mini wedding até 80 convidados: 1 fotógrafo + 1 cinegrafista, vídeo Full HD, álbum 24×30 cm.',
+          price: '6700.00',
+          priceCurrency: 'BRL',
+          url: `${SITE_URL}/servicos/`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'Pacote Felicidade Pura',
+          description: 'Cobertura completa: 2 fotógrafos + 2 cinegrafistas, fotos e vídeo em alta resolução, álbum bônus.',
+          price: '7500.00',
+          priceCurrency: 'BRL',
+          url: `${SITE_URL}/servicos/`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'Pacote Foco no Amor',
+          description: 'Pré-wedding + cobertura completa: 2 fotógrafos + 2 cinegrafistas, fotos e vídeo Full HD, álbum 30×30 cm.',
+          price: '11950.00',
+          priceCurrency: 'BRL',
+          url: `${SITE_URL}/servicos/`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'Pacote Coleção Atemporal',
+          description: 'Pré-wedding + cobertura completa: 2 fotógrafos + 2 cinegrafistas, vídeo 4K, álbum mogno 30×30 cm + kit família.',
+          price: '19700.00',
+          priceCurrency: 'BRL',
+          url: `${SITE_URL}/servicos/`,
+        },
+        {
+          '@type': 'Offer',
+          name: 'Drone para ensaio ou casamento',
+          description: 'Imagens aéreas certificadas ANAC.',
+          price: '2500.00',
+          priceCurrency: 'BRL',
+        },
+        {
+          '@type': 'Offer',
+          name: 'Same Day Edit',
+          description: 'Edição e exibição dos melhores momentos durante a festa.',
+          price: '2700.00',
+          priceCurrency: 'BRL',
+        },
+      ],
+    },
     sameAs: [
       'https://www.instagram.com/ivandiasfotografo',
       'https://www.facebook.com/ivandiasfotografo',
+      'https://www.casamentos.com.br/fotografo-casamento/ivan-dias-fotografo--e209988',
+      'https://ivandiasfoto.com.br/',
     ],
   };
 }
@@ -157,6 +232,38 @@ export function getHomeFAQSchema() {
         acceptedAnswer: {
           '@type': 'Answer',
           text: 'O ideal é contratar com 8 a 12 meses de antecedência para garantir a disponibilidade na sua data, especialmente entre outubro e dezembro.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Quanto custa contratar um fotógrafo de casamento em São Paulo?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Os pacotes de fotografia de casamento em São Paulo com Ivan Dias partem de R$ 3.700 para casamentos intimistas e chegam a R$ 19.700 para cobertura completa em 4K com álbuns exclusivos. Todos os pacotes são parceláveis em até 10x no cartão. Solicite um orçamento personalizado pelo WhatsApp.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Qual o valor de pacote para Mini Wedding em São Paulo?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'O Pacote Encantare Mini Wedding, exclusivo para eventos de até 80 convidados em São Paulo, parte de R$ 6.700 e inclui 1 fotógrafo + 1 cinegrafista, vídeo Full HD, fotos em alta resolução e álbum 24×30 cm. Parcelável em até 10x.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Quanto custa foto e filmagem completa com 2 fotógrafos e 2 cinegrafistas?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'A cobertura completa com equipe de 2 fotógrafos e 2 cinegrafistas (Pacote Felicidade Pura) parte de R$ 7.500 e inclui making of, cerimônia, recepção, fotos em alta resolução, vídeo e álbum bônus. Parcelável em até 10x.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Há cobrança de deslocamento para casamentos fora de São Paulo?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Casamentos em um raio de até 50 km de Moema (São Paulo) — cobrindo SP capital, grande parte do ABC Paulista e Osasco — têm deslocamento isento. Acima de 50 km (Guarujá, Ilhabela, Campos do Jordão, interior), há um adicional calculado conforme a quilometragem e o tamanho da equipe.',
         },
       },
     ],

@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: 'Quanto custa um fotógrafo de casamento no Guarujá?',
     answer:
-      'Os pacotes para casamentos no Guarujá partem de R$ 4.200, incluindo deslocamento, cobertura completa do making of à festa e galeria digital em alta resolução. Solicite orçamento pelo WhatsApp.',
+      'Fotógrafo de casamento no Guarujá: Ivan Dias oferece cobertura completa do making of à festa, galeria digital em alta resolução. Atende o litoral paulista com adicional de deslocamento a partir de 50 km de SP. Solicite orçamento pelo WhatsApp.',
   },
   {
     question: 'Você faz destination wedding na praia do Guarujá?',

@@ -7,6 +7,7 @@ export type Service = {
   description: string;
   features: string[];
   icon: 'camera' | 'heart' | 'sparkles' | 'drone';
+  startingFrom?: string;
 };
 
 export const services: Service[] = [
@@ -27,6 +28,7 @@ export const services: Service[] = [
       'Álbum fotográfico impresso com identidade exclusiva criada por nossa designer',
     ],
     icon: 'camera',
+    startingFrom: 'R$ 7.500',
   },
   {
     id: 'pre-wedding',
@@ -45,6 +47,7 @@ export const services: Service[] = [
       'Possibilidade de álbum exclusivo com identidade gráfica criada por nossa designer',
     ],
     icon: 'heart',
+    startingFrom: 'sob consulta',
   },
   {
     id: 'mini-wedding',
@@ -63,6 +66,7 @@ export const services: Service[] = [
       'Formato pensado para celebrações de até 80 convidados',
     ],
     icon: 'sparkles',
+    startingFrom: 'R$ 6.700',
   },
   {
     id: 'drone',
@@ -81,6 +85,7 @@ export const services: Service[] = [
       'Entrega das imagens aéreas junto da galeria do evento',
     ],
     icon: 'drone',
+    startingFrom: 'R$ 2.500',
   },
 ];
 

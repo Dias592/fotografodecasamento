@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: 'Quanto custa um fotógrafo de casamento em São Caetano do Sul?',
     answer:
-      'Os pacotes para casamentos em São Caetano do Sul partem de R$ 3.200, com cobertura completa do making of à festa, incluindo edição profissional e entrega em galeria digital de alta resolução. Solicite um orçamento personalizado pelo WhatsApp.',
+      'Os pacotes de fotografia de casamento em São Caetano do Sul com Ivan Dias partem de R$ 3.700 para casamentos intimistas e chegam a R$ 19.700 para cobertura completa em 4K. São Caetano está dentro do raio de 50 km de São Paulo — deslocamento sem custo adicional. Solicite orçamento.',
   },
   {
     question: 'Você atende mini weddings em São Caetano do Sul?',

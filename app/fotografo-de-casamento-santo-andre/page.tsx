@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: 'Quanto custa um fotógrafo de casamento em Santo André?',
     answer:
-      'Os valores variam conforme a cobertura escolhida — foto, filmagem ou pacote completo com making of, cerimônia, recepção e álbum impresso. Solicite um orçamento personalizado pelo WhatsApp.',
+      'Os pacotes de fotografia de casamento em Santo André com Ivan Dias partem de R$ 3.700 para casamentos intimistas e chegam a R$ 19.700 para cobertura completa em 4K com álbuns exclusivos. Santo André está dentro do raio de 50 km de São Paulo — deslocamento sem custo adicional. Solicite orçamento personalizado pelo WhatsApp.',
   },
   {
     question: 'Você atende mini weddings em Santo André?',

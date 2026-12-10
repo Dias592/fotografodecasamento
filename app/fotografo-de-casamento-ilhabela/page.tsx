@@ -38,7 +38,7 @@ const faqItems = [
   {
     question: 'Quanto custa um fotógrafo de casamento em Ilhabela?',
     answer:
-      'Os pacotes para casamentos em Ilhabela partem de R$ 4.500, incluindo deslocamento, pernoite quando necessário, cobertura completa e galeria digital em alta resolução. Solicite orçamento pelo WhatsApp.',
+      'Fotógrafo de casamento em Ilhabela: Ivan Dias oferece cobertura completa do making of à festa, galeria digital em alta resolução. Atende o litoral norte com adicional de deslocamento a partir de 50 km de SP. Solicite orçamento pelo WhatsApp.',
   },
   {
     question: 'Você faz destination wedding em Ilhabela?',
