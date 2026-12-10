@@ -12,7 +12,7 @@ const PAGE_LASTMODS = {
   '/portfolio/': '2026-12-03',
   '/blog/': '2026-12-03',
   '/servicos/': '2026-12-03',
-  '/fotografo-de-casamento-santo-andre/': '2026-12-03',
+  '/fotografo-de-casamento-santo-andre/': '2026-12-10',
   '/fotografo-de-casamento-sao-bernardo-do-campo/': '2026-12-10',
   '/fotografo-de-casamento-sao-caetano-do-sul/': '2026-12-03',
   '/fotografo-de-casamento-guaruja/': '2026-12-03',
