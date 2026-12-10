@@ -19,6 +19,9 @@ const PAGE_LASTMODS = {
   '/fotografo-de-casamento-ilhabela/': '2026-12-03',
   '/fotografo-de-casamento-moema/': '2026-12-08',
   '/wedding-photographer-sao-paulo/': '2026-12-10',
+  '/fotografo-de-casamento-vila-olimpia/': '2026-12-10',
+  '/fotografo-de-casamento-itaim-bibi/': '2026-12-10',
+  '/fotografo-de-casamento-pinheiros/': '2026-12-10',
 };
 
 module.exports = {

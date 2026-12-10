@@ -13,10 +13,10 @@ export const pageKeywords: Record<string, string[]> = {
   drone: [...globalKeywords, 'drone casamento São Paulo', 'fotografia aérea casamento SP', 'vídeo drone casamento SP', 'fotógrafo com drone casamento'],
 
   // ── CIDADE / BAIRRO (39) ───────────────────────────────────────
-  'fotografo-de-casamento-itaim-bibi': [...globalKeywords, 'fotógrafo casamento Itaim Bibi', 'casamento Itaim Bibi SP', 'espaços casamento Itaim Bibi', 'ensaio pré-wedding Itaim Bibi'],
+  'fotografo-de-casamento-itaim-bibi': [...globalKeywords, 'fotógrafo casamento Itaim Bibi', 'casamento Itaim Bibi SP', 'filmagem casamento Itaim Bibi', 'espaços casamento Itaim Bibi', 'ensaio pré-wedding Itaim Bibi'],
   'fotografo-de-casamento-jardins': [...globalKeywords, 'fotógrafo casamento Jardins SP', 'casamento Jardim Paulista', 'buffets casamento Jardins', 'ensaio pré-wedding Jardins'],
   'fotografo-de-casamento-moema': [...globalKeywords, 'fotógrafo casamento Moema', 'casamento Moema SP', 'espaços casamento Moema', 'ensaio casal Moema'],
-  'fotografo-de-casamento-pinheiros': [...globalKeywords, 'fotógrafo casamento Pinheiros SP', 'casamento Pinheiros São Paulo', 'espaços casamento Pinheiros'],
+  'fotografo-de-casamento-pinheiros': [...globalKeywords, 'fotógrafo casamento Pinheiros SP', 'casamento Pinheiros São Paulo', 'filmagem casamento Pinheiros', 'espaços casamento Pinheiros'],
   'fotografo-de-casamento-vila-mariana': [...globalKeywords, 'fotógrafo casamento Vila Mariana', 'casamento Vila Mariana SP', 'igreja casamento Vila Mariana'],
   'fotografo-de-casamento-perdizes': [...globalKeywords, 'fotógrafo casamento Perdizes SP', 'casamento Perdizes São Paulo', 'buffets casamento Perdizes'],
   'fotografo-de-casamento-tatuape': [...globalKeywords, 'fotógrafo casamento Tatuapé', 'casamento Zona Leste SP', 'espaços casamento Tatuapé'],
@@ -44,7 +44,7 @@ export const pageKeywords: Record<string, string[]> = {
   'fotografo-de-casamento-ubatuba': [...globalKeywords, 'fotógrafo casamento Ubatuba', 'casamento praia Ubatuba SP', 'ensaio pré-wedding Ubatuba'],
   'fotografo-de-casamento-sao-jose-dos-campos': [...globalKeywords, 'fotógrafo casamento São José dos Campos', 'casamento Vale do Paraíba', 'espaços casamento SJC'],
   'fotografo-de-casamento-mairipora': [...globalKeywords, 'fotógrafo casamento Mairiporã', 'casamento Serra da Cantareira', 'chácara casamento Mairiporã'],
-  'fotografo-de-casamento-vila-olimpia': [...globalKeywords, 'fotógrafo casamento Vila Olímpia', 'casamento Vila Olímpia SP', 'espaços casamento Vila Olímpia'],
+  'fotografo-de-casamento-vila-olimpia': [...globalKeywords, 'fotógrafo casamento Vila Olímpia', 'casamento Vila Olímpia SP', 'filmagem casamento Vila Olímpia', 'espaços casamento Vila Olímpia'],
   'fotografo-de-casamento-brooklin': [...globalKeywords, 'fotógrafo casamento Brooklin SP', 'casamento Brooklin São Paulo', 'espaços casamento Brooklin'],
   'fotografo-de-casamento-diadema': [...globalKeywords, 'fotógrafo casamento Diadema', 'casamento ABCDM Diadema', 'espaços casamento Diadema'],
   'fotografo-de-casamento-maua': [...globalKeywords, 'fotógrafo casamento Mauá', 'casamento Grande ABC Mauá', 'espaços casamento Mauá'],
