@@ -58,13 +58,20 @@ export default function Footer() {
             Bairros
           </h2>
           <ul className="mt-5 flex flex-col gap-3">
-            {posts.slice(0, 6).map((post) => (
-              <li key={post.slug}>
+            {[
+              { label: 'Vila Olímpia', href: '/fotografo-de-casamento-vila-olimpia/' },
+              { label: 'Itaim Bibi', href: '/fotografo-de-casamento-itaim-bibi/' },
+              { label: 'Pinheiros', href: '/fotografo-de-casamento-pinheiros/' },
+              { label: 'Moema', href: '/fotografo-de-casamento-moema/' },
+              { label: 'Jardins', href: '/blog/fotografo-de-casamento-jardins/' },
+              { label: 'Vila Mariana', href: '/blog/fotografo-de-casamento-vila-mariana/' },
+            ].map(({ label, href }) => (
+              <li key={href}>
                 <Link
-                  href={`/blog/${post.slug}/`}
+                  href={href}
                   className="font-body text-sm text-cream/85 transition-colors hover:text-cream focus-visible-ring"
                 >
-                  {post.bairro}
+                  {label}
                 </Link>
               </li>
             ))}

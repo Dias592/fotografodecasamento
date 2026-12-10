@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import Hero from '@/components/Hero';
 import IntroMarquee from '@/components/IntroMarquee';
@@ -53,6 +54,33 @@ export default function HomePage() {
           </h2>
           <div className="mt-14">
             <BlogGrid posts={posts.slice(0, 3)} />
+          </div>
+        </div>
+      </section>
+
+      {/* Bairros — standalone landing pages */}
+      <section className="bg-blue-deep py-14">
+        <div className="mx-auto max-w-7xl px-6 md:px-12">
+          <p className="font-body text-xs font-semibold uppercase tracking-[0.25em] text-brown-light">
+            Fotógrafo de casamento por bairro
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {[
+              { label: 'Vila Olímpia', href: '/fotografo-de-casamento-vila-olimpia/' },
+              { label: 'Itaim Bibi', href: '/fotografo-de-casamento-itaim-bibi/' },
+              { label: 'Pinheiros', href: '/fotografo-de-casamento-pinheiros/' },
+              { label: 'Moema', href: '/fotografo-de-casamento-moema/' },
+              { label: 'Santo André', href: '/fotografo-de-casamento-santo-andre/' },
+              { label: 'São Bernardo do Campo', href: '/fotografo-de-casamento-sao-bernardo-do-campo/' },
+            ].map(({ label, href }) => (
+              <Link
+                key={href}
+                href={href}
+                className="rounded-full border border-cream/20 px-5 py-2 font-body text-sm text-cream/80 transition-colors hover:border-cream/50 hover:text-cream focus-visible-ring"
+              >
+                {label}
+              </Link>
+            ))}
           </div>
         </div>
       </section>
