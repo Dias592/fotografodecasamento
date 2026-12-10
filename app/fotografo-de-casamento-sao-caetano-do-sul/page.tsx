@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em São Caetano do Sul | Ivan Dias',
   description:
     'Fotógrafo de casamento em São Caetano do Sul e ABC Paulista. 700+ casamentos, cobertura completa, pré-wedding e mini wedding. Ivan Dias — solicite orçamento.',
-  keywords: pageKeywords['sao-caetano'],
+  keywords: pageKeywords['fotografo-de-casamento-sao-caetano-do-sul'],
   alternates: { canonical: CANONICAL },
   openGraph: {
     type: 'website',

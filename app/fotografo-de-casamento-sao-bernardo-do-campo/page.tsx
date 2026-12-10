@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em São Bernardo do Campo | Ivan Dias',
   description:
     'Fotógrafo de casamento em São Bernardo do Campo. Foto e filmagem, cobertura completa, pré-wedding e mini wedding. 700+ casamentos. Ivan Dias — solicite orçamento.',
-  keywords: pageKeywords['sao-bernardo'],
+  keywords: pageKeywords['fotografo-de-casamento-sao-bernardo-do-campo'],
   alternates: { canonical: CANONICAL },
   openGraph: {
     type: 'website',
