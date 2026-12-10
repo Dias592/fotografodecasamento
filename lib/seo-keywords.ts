@@ -258,4 +258,5 @@ export const pageKeywords: Record<string, string[]> = {
   'fotos-de-noivado-sp': [...globalKeywords, 'fotos de noivado SP', 'ensaio noivado São Paulo', 'fotografia noivado SP'],
   'ensaio-fotografico-casal-sp': [...globalKeywords, 'ensaio fotográfico casal SP', 'ensaios fotográficos São Paulo', 'sessão foto casal SP'],
   'fotografia-perto-de-mim-sp': [...globalKeywords, 'fotografia perto de mim SP', 'fotógrafo casamento perto de mim São Paulo', 'photography near me São Paulo'],
+  'wedding-photographer-sao-paulo': ['wedding photographer São Paulo', 'wedding photographer near me São Paulo', 'photographer near me São Paulo', 'wedding photography São Paulo Brazil', 'wedding videographer São Paulo', 'destination wedding photographer Brazil'],
 }
