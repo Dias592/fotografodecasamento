@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: 'Fotógrafo de Casamento em Santo André | Ivan Dias',
   description:
     'Fotógrafo de casamento em Santo André. Foto e filmagem, cobertura completa, pré-wedding e mini wedding. 700+ casamentos. Ivan Dias — solicite orçamento.',
-  keywords: pageKeywords['santo-andre'],
+  keywords: pageKeywords['fotografo-de-casamento-santo-andre'],
   alternates: { canonical: CANONICAL },
   openGraph: {
     type: 'website',
@@ -51,9 +51,14 @@ const faqItems = [
       'Sim. A cobertura completa inclui foto e filmagem integradas — a mesma equipe acompanha o casamento do making of à festa, entregando vídeo em alta resolução com o mesmo olhar autoral das fotografias.',
   },
   {
+    question: 'Ivan Dias fotografa casamentos na Catedral do Carmo, Espaço Win e Esplannada em Santo André?',
+    answer:
+      'Sim. Ivan Dias atende os principais espaços de Santo André — Catedral do Carmo, Espaço Win, Esplannada e demais salões do ABC. Conhece a luz, a logística e os melhores ângulos de cada local para garantir um registro completo.',
+  },
+  {
     question: 'É possível fazer o ensaio pré-wedding em Santo André?',
     answer:
-      'Sim, Santo André e o ABC Paulista oferecem cenários variados — desde parques e áreas verdes até espaços urbanos contemporâneos — ideais para ensaios pré-wedding com personalidade.',
+      'Sim. Santo André e o ABC Paulista oferecem cenários variados — desde parques e áreas verdes até espaços urbanos contemporâneos — ideais para ensaios pré-wedding com personalidade.',
   },
 ];
 
@@ -342,28 +347,16 @@ export default function SantoAndrePage() {
         </div>
       </section>
 
-      {/* Cross-domain */}
+      {/* Cross-links */}
       <section className="border-t border-blue-deep/10 bg-cream py-10">
-        <div className="mx-auto max-w-7xl px-6 text-center md:px-12">
-          <p className="font-body text-sm text-blue-deep/60">
-            Outros serviços:{' '}
-            <a
-              href="https://pixiformaturas.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-blue-accent hover:underline"
-            >
-              Pixi Formaturas
-            </a>
+        <div className="mx-auto max-w-7xl px-6 md:px-12">
+          <p className="font-body text-sm text-blue-deep/60 text-center">
+            Leia também:{' '}
+            <Link href="/blog/fotografo-casamento-catedral-do-carmo-santo-andre/" className="font-semibold text-blue-accent hover:underline">Catedral do Carmo — Santo André</Link>
             {' · '}
-            <a
-              href="https://ivandiasfoto.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-blue-accent hover:underline"
-            >
-              Ivan Dias Corporativo
-            </a>
+            <Link href="/fotografo-de-casamento-sao-bernardo-do-campo/" className="font-semibold text-blue-accent hover:underline">São Bernardo do Campo</Link>
+            {' · '}
+            <Link href="/fotografo-de-casamento-sao-caetano-do-sul/" className="font-semibold text-blue-accent hover:underline">São Caetano do Sul</Link>
           </p>
         </div>
       </section>

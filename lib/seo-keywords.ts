@@ -25,7 +25,7 @@ export const pageKeywords: Record<string, string[]> = {
   'fotografo-de-casamento-campinas': [...globalKeywords, 'fotógrafo casamento Campinas', 'casamento Campinas SP', 'buffets casamento Campinas'],
   'fotografo-de-casamento-santos': [...globalKeywords, 'fotógrafo casamento Santos', 'casamento litoral Santos SP', 'ensaio pré-wedding Santos'],
   'fotografo-de-casamento-guarulhos': [...globalKeywords, 'fotógrafo casamento Guarulhos', 'casamento Guarulhos SP', 'buffets casamento Guarulhos'],
-  'fotografo-de-casamento-santo-andre': [...globalKeywords, 'fotógrafo casamento Santo André', 'casamento ABC paulista', 'espaços casamento Santo André', 'fotógrafo casamento ABCD'],
+  'fotografo-de-casamento-santo-andre': [...globalKeywords, 'fotógrafo casamento Santo André', 'filmagem casamento Santo André', 'casamento ABC paulista', 'espaços casamento Santo André', 'fotógrafo casamento ABCD'],
   'fotografo-de-casamento-barueri': [...globalKeywords, 'fotógrafo casamento Barueri', 'casamento Alphaville SP', 'espaços casamento Tamboré'],
   'fotografo-de-casamento-mogi-das-cruzes': [...globalKeywords, 'fotógrafo casamento Mogi das Cruzes', 'casamento Alto Tietê', 'fazenda casamento Mogi'],
   'fotografo-de-casamento-osasco': [...globalKeywords, 'fotógrafo casamento Osasco', 'casamento Osasco SP', 'buffets casamento Osasco'],
