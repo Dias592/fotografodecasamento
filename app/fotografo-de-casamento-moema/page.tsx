@@ -147,7 +147,7 @@ export default function MoemaPage() {
 
         <div className="relative">
           <Image
-            src="/images/hero/fotografo-casamento-sao-paulo-noivos-abraco.webp"
+            src="/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-10.webp"
             alt="Noivos se abraçando em casamento — Ivan Dias Fotógrafo"
             width={1400}
             height={2172}
@@ -167,7 +167,7 @@ export default function MoemaPage() {
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
             {[
               { value: '700+', label: 'Casamentos registrados' },
-              { value: '20+', label: 'Anos de experiência' },
+              { value: '15+', label: 'Anos de experiência' },
               { value: '5★', label: 'Avaliação dos noivos' },
               { value: 'SP', label: 'Capital e Grande SP' },
             ].map(({ value, label }) => (

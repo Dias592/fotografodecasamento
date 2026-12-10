@@ -174,7 +174,7 @@ export default function SaoBernardoPage() {
           <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
             {[
               { value: '700+', label: 'Casamentos registrados' },
-              { value: '20+', label: 'Anos de experiência' },
+              { value: '15+', label: 'Anos de experiência' },
               { value: '5★', label: 'Avaliação dos noivos' },
               { value: 'ABC', label: 'Paulista atendido' },
             ].map(({ value, label }) => (
