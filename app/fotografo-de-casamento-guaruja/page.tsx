@@ -78,19 +78,19 @@ const WHATSAPP_URL =
 
 const GALLERY = [
   {
-    src: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-02.webp',
+    src: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-07.webp',
     alt: 'Noivos durante cerimônia de casamento',
   },
   {
-    src: '/images/galeria/festa/casamento-sao-paulo-festa-06.webp',
+    src: '/images/galeria/festa/casamento-sao-paulo-festa-07.webp',
     alt: 'Momento de festa e alegria no casamento',
   },
   {
-    src: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-05.webp',
+    src: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-04.webp',
     alt: 'Ensaio pré-wedding de casal',
   },
   {
-    src: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-04.webp',
+    src: '/images/galeria/detalhes/casamento-sao-paulo-detalhes-02.webp',
     alt: 'Detalhes da decoração e alianças em casamento',
   },
 ];

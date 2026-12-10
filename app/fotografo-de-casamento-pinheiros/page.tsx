@@ -83,7 +83,7 @@ const WHATSAPP_URL =
 
 const GALLERY = [
   {
-    src: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-02.webp',
+    src: '/images/galeria/cerimonia/casamento-sao-paulo-cerimonia-11.webp',
     alt: 'Cerimônia de casamento em São Paulo — Ivan Dias Fotógrafo',
   },
   {
@@ -91,7 +91,7 @@ const GALLERY = [
     alt: 'Recepção de casamento — Ivan Dias Fotógrafo',
   },
   {
-    src: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-05.webp',
+    src: '/images/galeria/pre-wedding/casamento-sao-paulo-pre-wedding-07.webp',
     alt: 'Ensaio pré-wedding de casal em São Paulo',
   },
   {
